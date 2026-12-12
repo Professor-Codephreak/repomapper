@@ -84,6 +84,24 @@ class Examples(unittest.TestCase):
             shutil.rmtree(tmp)
         self.assertNotIn("theme.css", read(self.out, "index.html"))
 
+    def test_board(self):
+        tmp = tempfile.mkdtemp(prefix="repomapper-board-")
+        try:
+            for name, obj in (("c.json", {"org": "interplanetaryfilesystem", "layout": "board", "categories": [
+                                  {"name": "IPFS", "pattern": "ipfs", "group": "Storage"},
+                                  {"name": "Tokens", "pattern": "nft", "group": "Storage"}]}),
+                              ("site.json", {"snapshots": os.path.join(ROOT, "examples", "snapshots"), "orgs": ["c.json"]})):
+                with open(os.path.join(tmp, name), "w") as f:
+                    json.dump(obj, f)
+            out = build(os.path.join(tmp, "site.json"), log=lambda *a: None)
+            self.assertIn('id="board"', read(out, "interplanetaryfilesystem.html"))
+            self.assertIn('"groups": [{"name": "Storage", "categories": ["IPFS", "Tokens"]}, {"name": "More"',
+                          read(out, "data", "interplanetaryfilesystem.js"))
+            self.assertTrue(os.path.isfile(os.path.join(out, "board.js")))
+        finally:
+            shutil.rmtree(tmp)
+        self.assertFalse(os.path.exists(os.path.join(self.out, "board.js")))
+
     def test_xml_and_llms(self):
         root = ET.parse(os.path.join(self.out, "bankon.xml")).getroot()
         self.assertEqual(root.tag, "bankon")
