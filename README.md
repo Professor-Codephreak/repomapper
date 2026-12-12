@@ -63,6 +63,11 @@ tests/test_examples.py     python3 -m unittest discover -s tests
 Python 3.9+ (standard library only). [GitHub CLI](https://cli.github.com), logged in, to fetch.
 Node 18+ to serve or to use `dapp.mjs` from Node.
 
+## License
+
+[BANKON](LICENSE): repomapper is [MIT](LICENSE.MIT), including the templates copied into the sites it builds.
+The BANKON name and marks are reserved. Mapped repositories keep their own licences.
+
 ---
 
 Maps made with repomapper: [cryptoAGI/bankonme](https://github.com/cryptoAGI/bankonme) ·
