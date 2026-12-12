@@ -109,12 +109,14 @@ An active archive: 77 public repositories from 2022-06-07 on, about IPFS and the
 ```
 ```
 interplanetaryfilesystem: Organization, 77 public repositories
-interplanetaryfilesystem: 77 repositories listed, 1 private left out
+interplanetaryfilesystem: 77 repositories listed
+interplanetaryfilesystem: 1 private left out
 interplanetaryfilesystem: snapshot written to snapshots/interplanetaryfilesystem (4 API calls)
 ```
 
 The account has one private repository. repomapper leaves private repositories out of the snapshot,
-and so out of every map, unless you pass `--include-private`.
+and so out of every map, unless you pass `--include-private`. It also maps only what the account itself
+owns: for a user, GitHub would otherwise add repositories of other accounts the user collaborates on.
 
 **Config**: [`examples/interplanetaryfilesystem/repomapper.json`](examples/interplanetaryfilesystem/repomapper.json)
 sorts by **exact lists** only, which suits a small account you know well:

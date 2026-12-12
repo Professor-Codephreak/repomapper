@@ -2,7 +2,7 @@
 
 Writes <out>/<owner>/:
   owner.json    the account: login, name, description, homepage, created_at, type
-  repos.json    the REST listing of repositories (public only, unless include_private)
+  repos.json    the REST listing of repositories the account owns (public only, unless include_private)
   graph.json    [{name, parent, parent_archived}] from GraphQL: the upstream of every fork
   hidden.json   [{name, status, since}] repositories the REST API lists but GraphQL does not
                 (status "blocked" when GitHub has blocked the repository, with the date)
@@ -37,22 +37,28 @@ class Api:
         return p.returncode, (json.loads(p.stdout) if p.stdout.strip() else None)
 
 
-GRAPH = """query($owner:String!,$after:String){repositoryOwner(login:$owner){repositories(first:100,after:$after){
-pageInfo{hasNextPage endCursor} nodes{name parent{nameWithOwner isArchived}}}}}"""
+# ownerAffiliations OWNER: for a user, GitHub otherwise adds repositories the user only collaborates on.
+GRAPH = """query($owner:String!,$after:String){repositoryOwner(login:$owner){repositories(first:100,after:$after,
+ownerAffiliations:[OWNER]){pageInfo{hasNextPage endCursor} nodes{name isPrivate parent{nameWithOwner isArchived}}}}}"""
 
 
-def fetch(owner, out="snapshots", include_private=False, pace=1.0, log=print):
-    api = Api(pace=pace, log=log)
+def fetch(owner, out="snapshots", include_private=False, pace=1.0, log=print, api=None):
+    api = api or Api(pace=pace, log=log)
     _, acct = api.json(f"users/{owner}")
     kind = "orgs" if acct.get("type") == "Organization" else "users"
     if kind == "orgs":
         _, acct = api.json(f"orgs/{owner}")
     log(f"{owner}: {acct.get('type')}, {acct.get('public_repos')} public repositories")
 
+    # An organization lists all it holds; a user is asked only for repositories it owns ("all" would add
+    # repositories of other accounts). Either way, keep only what this account itself owns.
+    listing = f"orgs/{owner}/repos?type=all" if kind == "orgs" else f"users/{owner}/repos?type=owner"
+    if include_private and kind == "users":
+        listing = "user/repos?affiliation=owner&visibility=all"  # private ones: only for your own account
     repos, page = [], 1
     while True:
-        _, batch = api.json(f"{kind}/{owner}/repos?per_page=100&type=all&page={page}")
-        repos += batch
+        _, batch = api.json(f"{listing}&per_page=100&page={page}")
+        repos += [r for r in batch if r["owner"]["login"].lower() == owner.lower()]
         if len(batch) < 100:
             break
         page += 1
@@ -61,7 +67,7 @@ def fetch(owner, out="snapshots", include_private=False, pace=1.0, log=print):
         repos = [r for r in repos if not r.get("private")]
     for r in repos:
         r.pop("permissions", None)  # the fetching account's own access rights, not part of the map
-    log(f"{owner}: {len(repos)} repositories listed" + (f", {len(private)} private left out" if private and not include_private else ""))
+    log(f"{owner}: {len(repos)} repositories listed")
 
     graph, after = [], None
     while True:
@@ -70,13 +76,19 @@ def fetch(owner, out="snapshots", include_private=False, pace=1.0, log=print):
         conn = res["data"]["repositoryOwner"]["repositories"]
         for n in conn["nodes"]:
             p = n.get("parent") or {}
+            if n.get("isPrivate"):
+                private.append(n["name"])
             graph.append({"name": n["name"], "parent": p.get("nameWithOwner", ""), "parent_archived": bool(p.get("isArchived"))})
         if not conn["pageInfo"]["hasNextPage"]:
             break
         after = conn["pageInfo"]["endCursor"]
     seen = {g["name"] for g in graph}
-    if not include_private:
-        graph = [g for g in graph if g["name"] not in set(private)]
+    # The snapshot names nothing the listing does not: GraphQL may see private repositories too.
+    listed = {r["name"] for r in repos}
+    graph = [g for g in graph if g["name"] in listed]
+    left_out = len(set(private) - listed)
+    if left_out:
+        log(f"{owner}: {left_out} private left out")
 
     hidden = []
     for r in repos:
