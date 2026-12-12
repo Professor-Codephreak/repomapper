@@ -15,6 +15,7 @@ organizations and repositories, and its [page for this account](https://github.c
 | [site/codephreak.xml](site/codephreak.xml) | machines | The catalogue as XML |
 | [site/dapp.mjs](site/dapp.mjs) | programs | ES module: `await loadMap('Professor-Codephreak')` |
 | [site.json](site.json) · [Professor-Codephreak/repomapper.json](Professor-Codephreak/repomapper.json) | repomapper | The configs: title, categories |
+| [ingest.sh](ingest.sh) | people | Saves the account's public profile here as `profile.md` and `profile.json`; `--check` says whether it has moved |
 | [snapshots/](snapshots/) | repomapper | The GitHub API snapshot (public repositories only) |
 
 Rebuild it:

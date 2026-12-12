@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+
+# written by codephreak/ingest.sh
+/codephreak/profile.md
+/codephreak/profile.json
