@@ -1,4 +1,4 @@
-"""Rebuild the two examples from their snapshots and check what USAGE.md says about them.
+"""Rebuild the three examples from their snapshots and check what USAGE.md says about them.
 
 Run: python3 -m unittest discover -s tests      (offline; no API calls)
 """
@@ -23,7 +23,7 @@ class Examples(unittest.TestCase):
         cls.out = tempfile.mkdtemp(prefix="repomapper-test-")
         build(SITE, out=cls.out, log=lambda *a: None)
         cls.data = {o: json.loads(read(cls.out, "data", f"{o}.json"))
-                    for o in ("bankonme", "interplanetaryfilesystem")}
+                    for o in ("bankonme", "interplanetaryfilesystem", "PYTHAI")}
 
     @classmethod
     def tearDownClass(cls):
@@ -33,7 +33,8 @@ class Examples(unittest.TestCase):
         for f in ("index.html", "bankonme.html", "interplanetaryfilesystem.html", "styled.css", "app.js",
                   "dapp.mjs", "server.js", "bankon.xml", "llms.txt", "data/bankonme.js",
                   "bankonme/REPOMAP.md", "bankonme/bankonme-repomap.csv",
-                  "interplanetaryfilesystem/REPOMAP.md"):
+                  "interplanetaryfilesystem/REPOMAP.md", "PYTHAI.html", "PYTHAI/REPOMAP.md",
+                  "gfx/repomapper-logo.svg"):
             self.assertTrue(os.path.isfile(os.path.join(self.out, f)), f)
 
     def test_bankonme(self):
@@ -52,10 +53,21 @@ class Examples(unittest.TestCase):
         self.assertNotIn("gw", {r["n"] for r in rs}, "a private repository leaked into the map")
         self.assertNotIn("Other", {r["c"] for r in rs}, "a repository fell through to the default category")
 
+    def test_pythai_on_hugging_face(self):
+        rs = self.data["PYTHAI"]
+        self.assertEqual([sum(r["t"] == t for r in rs) for t in ("model", "dataset", "space")], [25, 8, 7])
+        self.assertEqual(sum(1 for r in rs if not r["o"]), 20)
+        self.assertNotIn("Other", {r["c"] for r in rs}, "a repository fell through to the default category")
+        granite = next(r for r in rs if r["n"] == "granite-4.2-3b-fork")
+        self.assertEqual((granite["u"], granite["bm"]), ("ibm-granite/granite-4.2-3b", ["ibm-granite/granite-4.1-3b-base"]))
+        text = read(self.out, "PYTHAI", "REPOMAP.md") + read(self.out, "bankon.xml")
+        self.assertIn("https://huggingface.co/spaces/PYTHAI/savante", text)
+        self.assertNotIn("github.com/PYTHAI", text)
+
     def test_xml_and_llms(self):
         root = ET.parse(os.path.join(self.out, "bankon.xml")).getroot()
         self.assertEqual(root.tag, "bankon")
-        self.assertEqual([o.get("repositories") for o in root.findall("organization")], ["452", "77"])
+        self.assertEqual([o.get("repositories") for o in root.findall("organization")], ["452", "77", "40"])
         llms = read(self.out, "llms.txt")
         self.assertTrue(llms.startswith("# bankon repository maps\n"))
         self.assertIn("First repository: bitcoinz, 2014-04-15 16:55:44 UTC", llms)
@@ -68,7 +80,7 @@ class Examples(unittest.TestCase):
                   "const a = await loadAll();"
                   "console.log(JSON.stringify(Object.fromEntries(Object.entries(a).map(([o, m]) => [o, stats(m.repos).repositories]))));")
             res = subprocess.run(["node", "--input-type=module", "-e", js], capture_output=True, text=True, check=True)
-            self.assertEqual(json.loads(res.stdout), {"bankonme": 452, "interplanetaryfilesystem": 77})
+            self.assertEqual(json.loads(res.stdout), {"bankonme": 452, "interplanetaryfilesystem": 77, "PYTHAI": 40})
 
 
 if __name__ == "__main__":

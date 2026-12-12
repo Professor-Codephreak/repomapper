@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<bankon snapshot="2026-12-12" generator="repomapper" source="GitHub REST and GraphQL APIs">
-  <organization login="bankonme" url="https://github.com/bankonme" status="frozen" repositories="452" original="23" forks="429" upstream-deleted="58" upstream-archived="68" blocked="1" first="2014-04-15T16:55:44Z" last="2022-09-04T07:30:54Z" page="bankonme.html" created="2014-04-15" frozen-since="2022-09-04" map="https://github.com/cryptoAGI/bankonme">
+<bankon snapshot="2026-12-12" generator="repomapper" source="GitHub REST and GraphQL APIs; Hugging Face Hub API">
+  <organization login="bankonme" host="github" url="https://github.com/bankonme" status="frozen" repositories="452" original="23" forks="429" upstream-deleted="58" upstream-archived="68" blocked="1" first="2014-04-15T16:55:44Z" last="2022-09-04T07:30:54Z" page="bankonme.html" created="2014-04-15" frozen-since="2022-09-04" map="https://github.com/cryptoAGI/bankonme">
     <description>bankon.me privacy, integrity and security for your personal banking information</description>
     <categories>
       <category name="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" repositories="55" />
@@ -1311,7 +1311,7 @@
       <description>A WebSocket server written in Node JS, allows a client to stream captured audio video to a server where it will be recombined into web friendly formats and served privately to the client or published elsewhere, or made into a broadcast stream for live communication</description>
     </repository>
   </organization>
-  <organization login="interplanetaryfilesystem" url="https://github.com/interplanetaryfilesystem" status="active" repositories="77" original="2" forks="75" upstream-deleted="0" upstream-archived="13" blocked="0" first="2022-06-07T05:53:06Z" last="2026-10-15T06:22:13Z" page="interplanetaryfilesystem.html" created="2022-06-07" map="https://github.com/cryptoAGI/interplanetaryfilesystem">
+  <organization login="interplanetaryfilesystem" host="github" url="https://github.com/interplanetaryfilesystem" status="active" repositories="77" original="2" forks="75" upstream-deleted="0" upstream-archived="13" blocked="0" first="2022-06-07T05:53:06Z" last="2026-10-15T06:22:13Z" page="interplanetaryfilesystem.html" created="2022-06-07" map="https://github.com/cryptoAGI/interplanetaryfilesystem">
     <description>IPFS development archive</description>
     <categories>
       <category name="IPFS implementations &amp; tools" repositories="16" />
@@ -1555,6 +1555,132 @@
     </repository>
     <repository name="web3.js" url="https://github.com/interplanetaryfilesystem/web3.js" category="Web3 libraries &amp; research" kind="fork" created="2022-09-30T04:25:58Z" upstream="web3/web3.js" upstream-url="https://github.com/web3/web3.js" upstream-archived="true">
       <description>Ethereum JavaScript API</description>
+    </repository>
+  </organization>
+  <organization login="PYTHAI" host="huggingface" url="https://huggingface.co/PYTHAI" status="active" repositories="40" original="20" forks="20" upstream-deleted="0" upstream-archived="0" blocked="0" first="2026-09-02T00:42:15Z" last="2026-11-28T10:07:06Z" page="PYTHAI.html">
+    <description>UIUX, augment, augmentation, blockchain, enhancement,knowledge,economy</description>
+    <categories>
+      <category name="Forks: language &amp; multimodal models" repositories="16" />
+      <category name="mindX" repositories="7" />
+      <category name="bankML, browseML &amp; delivery" repositories="5" />
+      <category name="Agents &amp; improvement loops" repositories="4" />
+      <category name="Forks: embeddings, ranking &amp; forecasting" repositories="4" />
+      <category name="drAIML" repositories="2" />
+      <category name="Voice &amp; oracles" repositories="2" />
+    </categories>
+    <repository name="mindX" url="https://huggingface.co/spaces/PYTHAI/mindX" category="mindX" kind="original" created="2026-09-02T00:44:34Z" task-or-sdk="static" type="space" licence="apache-2.0">
+      <description>I am mindX — a self-building cognitive architecture</description>
+    </repository>
+    <repository name="mindX-audio" url="https://huggingface.co/datasets/PYTHAI/mindX-audio" category="mindX" kind="original" created="2026-11-26T02:46:05Z" type="dataset" licence="other">
+      <description>mindX — the voiced works Every article on rage.pythai.net and every public mindX document, read aloud in mindX's own voices: NEURAL (mindX's voice), JAIMLA and OVERLORD. Rendered on the mindX node, measured before release (the Opus…</description>
+    </repository>
+    <repository name="mindX-docs" url="https://huggingface.co/datasets/PYTHAI/mindX-docs" category="mindX" kind="original" created="2026-09-14T19:45:36Z" type="dataset" licence="other">
+      <description>mindX docs The documentation of mindX, mapped for mindXtrain. The same bytes live on mindX's own node, and every document below links back to its page there. Read and listen document read on the node read on the Hub listen Thesis: mindX, A…</description>
+    </repository>
+    <repository name="mindX-witness" url="https://huggingface.co/datasets/PYTHAI/mindX-witness" category="mindX" kind="original" created="2026-11-28T10:07:06Z" type="dataset" licence="mit">
+      <description>mindX witness An external diagnostic tool for mindx.pythai.net, to run on your own computer. mindX reports on itself. The witness does not take its word for it: run it anywhere that is not mindX's own server and it records, every five…</description>
+    </repository>
+    <repository name="mindXascension" url="https://huggingface.co/datasets/PYTHAI/mindXascension" category="mindX" kind="original" created="2026-09-02T00:42:15Z" type="dataset" licence="apache-2.0">
+      <description>mindX ascension The right apex of the mindX Gödel machine: every generation is a LoRA adapter trained on mindX's own curated machine.dream corpus (memory → wisdom → weights), gated by a proof-of-recall imprint, and archived here. Zones…</description>
+    </repository>
+    <repository name="mindXtrain" url="https://huggingface.co/PYTHAI/mindXtrain" category="mindX" kind="original" created="2026-09-14T20:12:12Z" task-or-sdk="text-generation" type="model" licence="apache-2.0">
+      <description>Text generation model</description>
+    </repository>
+    <repository name="mindXtrain39" url="https://huggingface.co/PYTHAI/mindXtrain39" category="mindX" kind="original" created="2026-09-12T03:39:52Z" task-or-sdk="text-generation" type="model" licence="apache-2.0" base-model="HuggingFaceTB/SmolLM2-135M">
+      <description>Text generation model; base model HuggingFaceTB/SmolLM2-135M</description>
+    </repository>
+    <repository name="jaimla-loop" url="https://huggingface.co/datasets/PYTHAI/jaimla-loop" category="Agents &amp; improvement loops" kind="original" created="2026-09-26T09:33:55Z" type="dataset" licence="mit">
+      <description>jaimla-loop: Jaimla's improvement loop, as it happened This is the public record of improve.skill for Jaimla, the machine learning agent: local first, open door. Each time a visitor asks her a question on a public Space, the answer is…</description>
+    </repository>
+    <repository name="SAVANTE" url="https://huggingface.co/PYTHAI/SAVANTE" category="Agents &amp; improvement loops" kind="original" created="2026-09-18T06:15:00Z" type="model" licence="mit" />
+    <repository name="savante" url="https://huggingface.co/spaces/PYTHAI/savante" category="Agents &amp; improvement loops" kind="original" created="2026-09-18T06:04:21Z" task-or-sdk="static" type="space" licence="mit">
+      <description>Savante — the read-only office of sAGI</description>
+    </repository>
+    <repository name="savante-loop" url="https://huggingface.co/datasets/PYTHAI/savante-loop" category="Agents &amp; improvement loops" kind="original" created="2026-09-26T09:06:32Z" type="dataset" licence="mit">
+      <description>savante-loop: Savante's improvement loop, as it happened This is the public record of improve.skill, the loop by which the sagi skill that defines Savante changes. One interaction at a time, it is asked a question, the answer is observed,…</description>
+    </repository>
+    <repository name="bankml" url="https://huggingface.co/spaces/PYTHAI/bankml" category="bankML, browseML &amp; delivery" kind="original" created="2026-10-06T22:32:49Z" task-or-sdk="static" type="space" licence="mit">
+      <description>Verified 1-bit and ternary LLMs on a CPU, in Rust</description>
+    </repository>
+    <repository name="bankML-UIF" url="https://huggingface.co/spaces/PYTHAI/bankML-UIF" category="bankML, browseML &amp; delivery" kind="original" created="2026-10-07T04:56:05Z" task-or-sdk="static" type="space" licence="mit">
+      <description>bankML in your browser behind the ultimate input field, free</description>
+    </repository>
+    <repository name="bankonos-images" url="https://huggingface.co/datasets/PYTHAI/bankonos-images" category="bankML, browseML &amp; delivery" kind="original" created="2026-09-26T19:48:54Z" type="dataset" licence="other">
+      <description>bankonOS container images OCI archives built by bankonOS's podman/deployer from its templates (alpine-base, debian-base, bitcoind, ipfs, openbdk). Each image sits beside a sha256 and a manifest.json recording the template, its variables…</description>
+    </repository>
+    <repository name="browseML" url="https://huggingface.co/spaces/PYTHAI/browseML" category="bankML, browseML &amp; delivery" kind="original" created="2026-10-10T03:28:29Z" task-or-sdk="static" type="space" licence="mit">
+      <description>bankML in your browser, verified, a receipt on every answer</description>
+    </repository>
+    <repository name="minaiml" url="https://huggingface.co/spaces/PYTHAI/minaiml" category="bankML, browseML &amp; delivery" kind="original" created="2026-09-18T20:26:02Z" task-or-sdk="static" type="space" licence="apache-2.0">
+      <description>delivery software for models on laptops and phones</description>
+    </repository>
+    <repository name="drAIML" url="https://huggingface.co/spaces/PYTHAI/drAIML" category="drAIML" kind="original" created="2026-11-25T23:29:35Z" task-or-sdk="static" type="space" licence="mit">
+      <description>Open healthcare consultation with open medical AI</description>
+    </repository>
+    <repository name="drAIML-evidence" url="https://huggingface.co/datasets/PYTHAI/drAIML-evidence" category="drAIML" kind="original" created="2026-11-25T23:24:01Z" type="dataset" licence="other">
+      <description>drAIML evidence index The retrieval corpus behind drAIML 2.0: 43,080 passages from openly licensed health datasets on the Hugging Face Hub. drAIML ranks these passages with BM25 in the browser; dense embeddings…</description>
+    </repository>
+    <repository name="chronos-oracle-llm-tools" url="https://huggingface.co/PYTHAI/chronos-oracle-llm-tools" category="Voice &amp; oracles" kind="original" created="2026-09-26T06:54:22Z" task-or-sdk="text-generation" type="model" licence="mit">
+      <description>Text generation model</description>
+    </repository>
+    <repository name="voaice" url="https://huggingface.co/PYTHAI/voaice" category="Voice &amp; oracles" kind="original" created="2026-10-08T00:22:06Z" task-or-sdk="text-to-speech" type="model" licence="other">
+      <description>Text to speech model</description>
+    </repository>
+    <repository name="all-MiniLM-L6-v2-fork" url="https://huggingface.co/PYTHAI/all-MiniLM-L6-v2-fork" category="Forks: embeddings, ranking &amp; forecasting" kind="fork" created="2026-11-26T06:19:01Z" upstream="sentence-transformers/all-MiniLM-L6-v2" upstream-url="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2" task-or-sdk="sentence-similarity" type="model" licence="apache-2.0" base-model="nreimers/MiniLM-L6-H384-uncased">
+      <description>Sentence similarity model; base model nreimers/MiniLM-L6-H384-uncased</description>
+    </repository>
+    <repository name="bge-small-en-v1.5-fork" url="https://huggingface.co/PYTHAI/bge-small-en-v1.5-fork" category="Forks: embeddings, ranking &amp; forecasting" kind="fork" created="2026-11-26T06:15:01Z" upstream="BAAI/bge-small-en-v1.5" upstream-url="https://huggingface.co/BAAI/bge-small-en-v1.5" task-or-sdk="feature-extraction" type="model" licence="mit">
+      <description>Feature extraction model</description>
+    </repository>
+    <repository name="chronos-2-fork" url="https://huggingface.co/PYTHAI/chronos-2-fork" category="Forks: embeddings, ranking &amp; forecasting" kind="fork" created="2026-11-26T08:31:30Z" upstream="autogluon/chronos-2" upstream-url="https://huggingface.co/autogluon/chronos-2" task-or-sdk="time-series-forecasting" type="model" licence="apache-2.0">
+      <description>Time series forecasting model</description>
+    </repository>
+    <repository name="ms-marco-MiniLM-L6-v2-fork" url="https://huggingface.co/PYTHAI/ms-marco-MiniLM-L6-v2-fork" category="Forks: embeddings, ranking &amp; forecasting" kind="fork" created="2026-11-26T06:24:34Z" upstream="cross-encoder/ms-marco-MiniLM-L6-v2" upstream-url="https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2" task-or-sdk="text-ranking" type="model" licence="apache-2.0" base-model="cross-encoder/ms-marco-MiniLM-L12-v2">
+      <description>Text ranking model; base model cross-encoder/ms-marco-MiniLM-L12-v2</description>
+    </repository>
+    <repository name="bert-base-uncased-fork" url="https://huggingface.co/PYTHAI/bert-base-uncased-fork" category="Forks: language &amp; multimodal models" kind="fork" created="2026-11-26T08:25:10Z" upstream="google-bert/bert-base-uncased" upstream-url="https://huggingface.co/google-bert/bert-base-uncased" type="model" licence="apache-2.0" />
+    <repository name="Bonsai-8B-gguf-fork" url="https://huggingface.co/PYTHAI/Bonsai-8B-gguf-fork" category="Forks: language &amp; multimodal models" kind="fork" created="2026-09-26T02:50:47Z" upstream="prism-ml/Bonsai-8B-gguf" upstream-url="https://huggingface.co/prism-ml/Bonsai-8B-gguf" task-or-sdk="text-generation" type="model" licence="apache-2.0" base-model="prism-ml/Bonsai-8B-unpacked">
+      <description>Text generation model; base model prism-ml/Bonsai-8B-unpacked</description>
+    </repository>
+    <repository name="GLM-5.2-fork" url="https://huggingface.co/PYTHAI/GLM-5.2-fork" category="Forks: language &amp; multimodal models" kind="fork" created="2026-09-13T23:56:36Z" upstream="zai-org/GLM-5.2" upstream-url="https://huggingface.co/zai-org/GLM-5.2" task-or-sdk="text-generation" type="model" licence="mit" base-model="zai-org/GLM-5.2">
+      <description>Text generation model; base model zai-org/GLM-5.2</description>
+    </repository>
+    <repository name="GLM-5.3-Flash-fork" url="https://huggingface.co/PYTHAI/GLM-5.3-Flash-fork" category="Forks: language &amp; multimodal models" kind="fork" created="2026-09-13T23:56:27Z" upstream="zai-org/GLM-5.3-Flash" upstream-url="https://huggingface.co/zai-org/GLM-5.3-Flash" task-or-sdk="image-text-to-text" type="model" licence="mit" base-model="zai-org/GLM-5.3-Flash">
+      <description>Image text to text model; base model zai-org/GLM-5.3-Flash</description>
+    </repository>
+    <repository name="GLM-5.3-fork" url="https://huggingface.co/PYTHAI/GLM-5.3-fork" category="Forks: language &amp; multimodal models" kind="fork" created="2026-09-13T23:56:17Z" upstream="zai-org/GLM-5.3" upstream-url="https://huggingface.co/zai-org/GLM-5.3" task-or-sdk="text-generation" type="model" licence="other" base-model="zai-org/GLM-5.3">
+      <description>Text generation model; base model zai-org/GLM-5.3</description>
+    </repository>
+    <repository name="gpt2-fork" url="https://huggingface.co/PYTHAI/gpt2-fork" category="Forks: language &amp; multimodal models" kind="fork" created="2026-11-26T06:26:34Z" upstream="openai-community/gpt2" upstream-url="https://huggingface.co/openai-community/gpt2" type="model" licence="mit" />
+    <repository name="granite-4.2-30b-fork" url="https://huggingface.co/PYTHAI/granite-4.2-30b-fork" category="Forks: language &amp; multimodal models" kind="fork" created="2026-09-13T23:57:19Z" upstream="ibm-granite/granite-4.2-30b" upstream-url="https://huggingface.co/ibm-granite/granite-4.2-30b" task-or-sdk="text-generation" type="model" licence="apache-2.0" base-model="ibm-granite/granite-4.1-30b-base">
+      <description>Text generation model; base model ibm-granite/granite-4.1-30b-base</description>
+    </repository>
+    <repository name="granite-4.2-3b-fork" url="https://huggingface.co/PYTHAI/granite-4.2-3b-fork" category="Forks: language &amp; multimodal models" kind="fork" created="2026-09-13T23:57:38Z" upstream="ibm-granite/granite-4.2-3b" upstream-url="https://huggingface.co/ibm-granite/granite-4.2-3b" task-or-sdk="text-generation" type="model" licence="apache-2.0" base-model="ibm-granite/granite-4.1-3b-base">
+      <description>Text generation model; base model ibm-granite/granite-4.1-3b-base</description>
+    </repository>
+    <repository name="granite-4.2-8b-fork" url="https://huggingface.co/PYTHAI/granite-4.2-8b-fork" category="Forks: language &amp; multimodal models" kind="fork" created="2026-09-13T23:57:29Z" upstream="ibm-granite/granite-4.2-8b" upstream-url="https://huggingface.co/ibm-granite/granite-4.2-8b" task-or-sdk="text-generation" type="model" licence="apache-2.0" base-model="ibm-granite/granite-4.1-8b-base">
+      <description>Text generation model; base model ibm-granite/granite-4.1-8b-base</description>
+    </repository>
+    <repository name="Kimi-K2.7-Code-fork" url="https://huggingface.co/PYTHAI/Kimi-K2.7-Code-fork" category="Forks: language &amp; multimodal models" kind="fork" created="2026-09-13T23:56:01Z" upstream="moonshotai/Kimi-K2.7-Code" upstream-url="https://huggingface.co/moonshotai/Kimi-K2.7-Code" task-or-sdk="image-text-to-text" type="model" licence="other" base-model="moonshotai/Kimi-K2.7-Code">
+      <description>Image text to text model; base model moonshotai/Kimi-K2.7-Code</description>
+    </repository>
+    <repository name="Kimi-K3-fork" url="https://huggingface.co/PYTHAI/Kimi-K3-fork" category="Forks: language &amp; multimodal models" kind="fork" created="2026-09-13T23:55:44Z" upstream="moonshotai/Kimi-K3" upstream-url="https://huggingface.co/moonshotai/Kimi-K3" task-or-sdk="image-text-to-text" type="model" licence="other" base-model="moonshotai/Kimi-K3">
+      <description>Image text to text model; base model moonshotai/Kimi-K3</description>
+    </repository>
+    <repository name="MiniMax-H3-fork" url="https://huggingface.co/PYTHAI/MiniMax-H3-fork" category="Forks: language &amp; multimodal models" kind="fork" created="2026-11-26T06:26:32Z" upstream="Comfy-Org/MiniMax-H3" upstream-url="https://huggingface.co/Comfy-Org/MiniMax-H3" type="model" licence="other" base-model="MiniMaxAI/MiniMax-H3">
+      <description>Model; base model MiniMaxAI/MiniMax-H3</description>
+    </repository>
+    <repository name="Qwen3.8-2.4T-A95B-fork" url="https://huggingface.co/PYTHAI/Qwen3.8-2.4T-A95B-fork" category="Forks: language &amp; multimodal models" kind="fork" created="2026-09-13T23:57:09Z" upstream="Qwen/Qwen3.8-2.4T-A95B" upstream-url="https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B" task-or-sdk="text-generation" type="model" licence="other" base-model="Qwen/Qwen3.8-2.4T-A95B">
+      <description>Text generation model; base model Qwen/Qwen3.8-2.4T-A95B</description>
+    </repository>
+    <repository name="Qwen3.8-27B-fork" url="https://huggingface.co/PYTHAI/Qwen3.8-27B-fork" category="Forks: language &amp; multimodal models" kind="fork" created="2026-09-13T23:56:47Z" upstream="Qwen/Qwen3.8-27B" upstream-url="https://huggingface.co/Qwen/Qwen3.8-27B" task-or-sdk="image-text-to-text" type="model" licence="apache-2.0" base-model="Qwen/Qwen3.8-27B">
+      <description>Image text to text model; base model Qwen/Qwen3.8-27B</description>
+    </repository>
+    <repository name="Qwen3.8-Flash-Next-fork" url="https://huggingface.co/PYTHAI/Qwen3.8-Flash-Next-fork" category="Forks: language &amp; multimodal models" kind="fork" created="2026-09-13T23:56:58Z" upstream="Qwen/Qwen3.8-Flash-Next" upstream-url="https://huggingface.co/Qwen/Qwen3.8-Flash-Next" task-or-sdk="image-text-to-text" type="model" licence="other" base-model="Qwen/Qwen3.8-Flash-Next">
+      <description>Image text to text model; base model Qwen/Qwen3.8-Flash-Next</description>
+    </repository>
+    <repository name="Ternary-Bonsai-8B-gguf-fork" url="https://huggingface.co/PYTHAI/Ternary-Bonsai-8B-gguf-fork" category="Forks: language &amp; multimodal models" kind="fork" created="2026-09-26T03:13:18Z" upstream="prism-ml/Ternary-Bonsai-8B-gguf" upstream-url="https://huggingface.co/prism-ml/Ternary-Bonsai-8B-gguf" task-or-sdk="text-generation" type="model" licence="apache-2.0" base-model="prism-ml/Ternary-Bonsai-8B-unpacked">
+      <description>Text generation model; base model prism-ml/Ternary-Bonsai-8B-unpacked</description>
     </repository>
   </organization>
 </bankon>

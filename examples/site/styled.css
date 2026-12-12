@@ -63,6 +63,7 @@ td.l,td.y{white-space:nowrap;font-size:14px;color:var(--mute)}
 .tag.g{background:var(--skyl);color:var(--ink)}
 .cat{font-size:13px;color:var(--mute)}
 .empty{padding:28px 0;color:var(--mute)}
+footer .made{float:right;margin:0 0 8px 24px}footer .made img{display:block;border-radius:8px;height:auto}
 footer{font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
 pre,.scroll{overflow-x:auto}html{scroll-padding-top:24px}
 @media(prefers-reduced-motion:reduce){.tiles a{transition:none}}
@@ -84,7 +85,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:24px}
 .card .go{align-self:flex-start;font-weight:600;color:var(--skyd);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
 .card .go:hover{text-decoration:underline}
 .status{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:99px;vertical-align:middle;margin-left:8px;font-family:Inter,sans-serif}
-.status.frozen{background:var(--skyl);color:var(--ink)}.status.active{background:var(--or);color:#10223a}
+.status.host{background:var(--skyl);color:var(--ink)}.status.frozen{background:var(--skyl);color:var(--ink)}.status.active{background:var(--or);color:#10223a}
 .files{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px 28px;margin:14px 0 0;padding:0;list-style:none}
 .files li{border-top:1px solid var(--line);padding:10px 0}
 .files code{font-weight:600}

@@ -8,26 +8,50 @@ Writes <out>/<owner>/:
                 (status "blocked" when GitHub has blocked the repository, with the date)
   snapshot.json {owner, taken (UTC ISO time), api calls, private_included}
 
-Uses the gh CLI (authenticated) for every call. Calls are paced (default 1 s apart) and few:
+Uses the gh CLI (authenticated) for every call. Calls are few and go through the bottleneck in pace.py
+(default mode casual: 2 s apart, half the rate limit left unspent):
 one per 100 repositories for REST, the same for GraphQL, one per hidden repository.
 """
 import datetime, json, os, subprocess, time
 
+from .pace import DEFAULT_MODE, Bottleneck, Reply
+
+
+def parse_gh(out):
+    """Split `gh api -i` output into (status, headers, body)."""
+    head, _, body = out.replace("\r\n", "\n").partition("\n\n")
+    first, *rest = head.split("\n")
+    if not first.startswith("HTTP/"):
+        return 0, {}, out
+    headers = {k.strip().lower(): v.strip() for k, _, v in (x.partition(":") for x in rest)}
+    return int(first.split()[1]), headers, body
+
+
+def _int(v):
+    return int(v) if v is not None and v.isdigit() else None
+
 
 class Api:
-    def __init__(self, pace=1.0, log=print):
-        self.pace, self.log, self.calls, self._last = pace, log, 0, 0.0
+    def __init__(self, pace=None, log=print, mode=DEFAULT_MODE):
+        self.neck = Bottleneck(mode, gap=pace, log=log)
 
-    def _wait(self):
-        gap = time.monotonic() - self._last
-        if self._last and gap < self.pace:
-            time.sleep(self.pace - gap)
-        self._last = time.monotonic()
+    @property
+    def calls(self):
+        return self.neck.calls
 
     def gh(self, *args, ok_codes=(0,)):
-        self._wait()
-        self.calls += 1
-        p = subprocess.run(["gh", "api", *args], capture_output=True, text=True)
+        def request():
+            p = subprocess.run(["gh", "api", "-i", *args], capture_output=True, text=True)
+            status, h, body = parse_gh(p.stdout)
+            p.stdout = body
+            left, reset = _int(h.get("x-ratelimit-remaining")), _int(h.get("x-ratelimit-reset"))
+            # GitHub throttles with 429, with 403, or (GraphQL) with 200 and an error in the body.
+            said = (body + p.stderr).lower()
+            throttled = status == 429 or (p.returncode != 0 and status in (200, 403)
+                                          and (left == 0 or "retry-after" in h or "rate limit" in said))
+            return Reply(p, status, throttled, left, _int(h.get("x-ratelimit-limit")),
+                         max(0, reset - time.time()) if reset else None, _int(h.get("retry-after")))
+        p = self.neck.call("graphql" if args[0] == "graphql" else "core", request).value
         if p.returncode not in ok_codes:
             raise RuntimeError(f"gh api {' '.join(args)}: {p.stderr.strip() or p.stdout.strip()}")
         return p
@@ -42,8 +66,8 @@ GRAPH = """query($owner:String!,$after:String){repositoryOwner(login:$owner){rep
 ownerAffiliations:[OWNER]){pageInfo{hasNextPage endCursor} nodes{name isPrivate parent{nameWithOwner isArchived}}}}}"""
 
 
-def fetch(owner, out="snapshots", include_private=False, pace=1.0, log=print, api=None):
-    api = api or Api(pace=pace, log=log)
+def fetch(owner, out="snapshots", include_private=False, pace=None, log=print, api=None, mode=DEFAULT_MODE):
+    api = api or Api(pace=pace, log=log, mode=mode)
     _, acct = api.json(f"users/{owner}")
     kind = "orgs" if acct.get("type") == "Organization" else "users"
     if kind == "orgs":
