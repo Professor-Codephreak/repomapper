@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <bankon snapshot="2026-12-12" generator="repomapper" source="GitHub REST and GraphQL APIs; Hugging Face Hub API">
-  <organization login="bankonme" host="github" url="https://github.com/bankonme" status="frozen" repositories="452" original="23" forks="429" upstream-deleted="58" upstream-archived="68" blocked="1" first="2014-04-15T16:55:44Z" last="2022-09-04T07:30:54Z" page="bankonme.html" created="2014-04-15" frozen-since="2022-09-04" map="https://github.com/cryptoAGI/bankonme">
+  <organization login="bankonme" host="github" url="https://github.com/bankonme" status="frozen" repositories="452" original="23" forks="429" upstream-deleted="14" upstream-archived="73" blocked="1" first="2014-04-15T16:55:44Z" last="2022-09-04T07:30:54Z" page="bankonme.html" created="2014-04-15" frozen-since="2022-09-04" map="https://github.com/cryptoAGI/bankonme">
     <description>bankon.me privacy, integrity and security for your personal banking information</description>
     <categories>
       <category name="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" repositories="55" />
@@ -112,16 +112,16 @@
     <repository name="validator-registry-webapp" url="https://github.com/bankonme/validator-registry-webapp" category="Ripple / XRP Ledger" kind="fork" created="2015-08-27T21:02:30Z" upstream="ripple/validator-registry-webapp" upstream-url="https://github.com/ripple/validator-registry-webapp" upstream-archived="true" language="JavaScript">
       <description>Human User Interface for Rippled Validator Registry - Angular.js</description>
     </repository>
-    <repository name="bitcointrezor.com" url="https://github.com/bankonme/bitcointrezor.com" category="Trezor / KeepKey / Hardware Wallets" kind="fork" created="2014-10-18T19:15:19Z" upstream="deleted">
+    <repository name="bitcointrezor.com" url="https://github.com/bankonme/bitcointrezor.com" category="Trezor / KeepKey / Hardware Wallets" kind="fork" created="2014-10-18T19:15:19Z" upstream="gone or private: jamiepg1/bitcointrezor.com">
       <description>Static website deployed on bitcointrezor.com</description>
     </repository>
     <repository name="cython-hidapi" url="https://github.com/bankonme/cython-hidapi" category="Trezor / KeepKey / Hardware Wallets" kind="fork" created="2014-10-18T20:04:27Z" upstream="trezor/cython-hidapi" upstream-url="https://github.com/trezor/cython-hidapi">
       <description>Python wrapper for the hidapi</description>
     </repository>
-    <repository name="mytrezor-android" url="https://github.com/bankonme/mytrezor-android" category="Trezor / KeepKey / Hardware Wallets" kind="fork" created="2014-10-18T20:04:04Z" upstream="deleted">
+    <repository name="mytrezor-android" url="https://github.com/bankonme/mytrezor-android" category="Trezor / KeepKey / Hardware Wallets" kind="fork" created="2014-10-18T20:04:04Z" upstream="gone or private: jamiepg1/mytrezor-android">
       <description>TREZOR Wallet for Android</description>
     </repository>
-    <repository name="python-keepkey" url="https://github.com/bankonme/python-keepkey" category="Trezor / KeepKey / Hardware Wallets" kind="fork" created="2015-09-27T02:46:45Z" upstream="deleted" language="Python">
+    <repository name="python-keepkey" url="https://github.com/bankonme/python-keepkey" category="Trezor / KeepKey / Hardware Wallets" kind="fork" created="2015-09-27T02:46:45Z" upstream="keepkey/python-keepkey" upstream-url="https://github.com/keepkey/python-keepkey" forked-from-gone="studio666/python-keepkey" language="Python">
       <description>KeepKey Python client</description>
     </repository>
     <repository name="trezor-android" url="https://github.com/bankonme/trezor-android" category="Trezor / KeepKey / Hardware Wallets" kind="fork" created="2014-10-18T20:00:08Z" upstream="trezor/trezor-android" upstream-url="https://github.com/trezor/trezor-android" upstream-archived="true">
@@ -165,7 +165,7 @@
     <repository name="My-Wallet" url="https://github.com/bankonme/My-Wallet" category="Blockchain.info / My-Wallet" kind="fork" created="2015-02-14T05:30:13Z" upstream="blockchain/unused-My-Wallet" upstream-url="https://github.com/blockchain/unused-My-Wallet" upstream-archived="true" language="JavaScript">
       <description>Blockchain Wallet Javascript Repository</description>
     </repository>
-    <repository name="My-Wallet-Android" url="https://github.com/bankonme/My-Wallet-Android" category="Blockchain.info / My-Wallet" kind="fork" created="2014-10-18T18:42:06Z" upstream="deleted" />
+    <repository name="My-Wallet-Android" url="https://github.com/bankonme/My-Wallet-Android" category="Blockchain.info / My-Wallet" kind="fork" created="2014-10-18T18:42:06Z" upstream="gone or private: jamiepg1/My-Wallet-Android-1" />
     <repository name="My-Wallet-Chrome-Extension" url="https://github.com/bankonme/My-Wallet-Chrome-Extension" category="Blockchain.info / My-Wallet" kind="fork" created="2015-02-14T05:32:34Z" upstream="blockchain/My-Wallet-Chrome-Extension" upstream-url="https://github.com/blockchain/My-Wallet-Chrome-Extension" upstream-archived="true" language="Shell">
       <description>Chrome Extension For Blockchain.info Wallets</description>
     </repository>
@@ -187,7 +187,7 @@
     <repository name="service-my-wallet-v3" url="https://github.com/bankonme/service-my-wallet-v3" category="Blockchain.info / My-Wallet" kind="fork" created="2016-08-15T16:16:51Z" upstream="blockchain/service-my-wallet-v3" upstream-url="https://github.com/blockchain/service-my-wallet-v3" upstream-archived="true" language="JavaScript">
       <description>Blockchain Wallet API V2</description>
     </repository>
-    <repository name="Sharedcoin" url="https://github.com/bankonme/Sharedcoin" category="Blockchain.info / My-Wallet" kind="fork" created="2015-02-14T05:32:09Z" upstream="deleted" language="Java">
+    <repository name="Sharedcoin" url="https://github.com/bankonme/Sharedcoin" category="Blockchain.info / My-Wallet" kind="fork" created="2015-02-14T05:32:09Z" upstream="gone or private: Sahibul/Sharedcoin" language="Java">
       <description>Open source coinjoin implementation. More Info https://sharedcoin.com</description>
     </repository>
     <repository name="angular-bitcore-wallet-client" url="https://github.com/bankonme/angular-bitcore-wallet-client" category="Bitcore / Copay / Insight (BitPay stack)" kind="fork" created="2015-07-31T23:44:33Z" upstream="bitpay/angular-bitcore-wallet-client" upstream-url="https://github.com/bitpay/angular-bitcore-wallet-client" language="JavaScript">
@@ -262,10 +262,10 @@
     <repository name="insight-api" url="https://github.com/bankonme/insight-api" category="Bitcore / Copay / Insight (BitPay stack)" kind="fork" created="2015-07-31T23:41:47Z" upstream="bitpay/insight-api" upstream-url="https://github.com/bitpay/insight-api" language="JavaScript">
       <description>A bitcoin blockchain API for web wallets</description>
     </repository>
-    <repository name="multipaper" url="https://github.com/bankonme/multipaper" category="Bitcore / Copay / Insight (BitPay stack)" kind="fork" created="2015-08-24T05:12:22Z" upstream="deleted" language="HTML">
+    <repository name="multipaper" url="https://github.com/bankonme/multipaper" category="Bitcore / Copay / Insight (BitPay stack)" kind="fork" created="2015-08-24T05:12:22Z" upstream="maraoz/multipaper" upstream-url="https://github.com/maraoz/multipaper" forked-from-gone="studio666/multipaper" language="HTML">
       <description>Multi-signature address (P2SH) paper wallet using bitcore</description>
     </repository>
-    <repository name="bitpay-c-keyutils" url="https://github.com/bankonme/bitpay-c-keyutils" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2015-08-24T04:55:26Z" upstream="deleted" language="C">
+    <repository name="bitpay-c-keyutils" url="https://github.com/bankonme/bitpay-c-keyutils" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2015-08-24T04:55:26Z" upstream="bitpay/bitpay-c-keyutils" upstream-url="https://github.com/bitpay/bitpay-c-keyutils" forked-from-gone="studio666/bitpay-c-keyutils" language="C">
       <description>Provides required cryptographic functions to use the BitPay 2.0 API</description>
     </repository>
     <repository name="bitpay-python" url="https://github.com/bankonme/bitpay-python" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2015-08-24T04:56:15Z" upstream="bitpay/bitpay-python" upstream-url="https://github.com/bitpay/bitpay-python" upstream-archived="true" language="Python">
@@ -278,16 +278,16 @@
     <repository name="coinbase-node" url="https://github.com/bankonme/coinbase-node" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2015-08-24T19:32:03Z" upstream="coinbase/coinbase-node" upstream-url="https://github.com/coinbase/coinbase-node" upstream-archived="true" language="JavaScript">
       <description>The official Node.js library for the Coinbase API.</description>
     </repository>
-    <repository name="coinbase-php" url="https://github.com/bankonme/coinbase-php" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2014-04-18T06:07:00Z" upstream="deleted" language="PHP">
+    <repository name="coinbase-php" url="https://github.com/bankonme/coinbase-php" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2014-04-18T06:07:00Z" upstream="coinbase/coinbase-php" upstream-url="https://github.com/coinbase/coinbase-php" upstream-archived="true" forked-from-gone="studio666/coinbase-php" language="PHP">
       <description>PHP wrapper for the Coinbase API</description>
     </repository>
     <repository name="coinbase-trader" url="https://github.com/bankonme/coinbase-trader" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2015-08-24T19:31:42Z" upstream="martindale/coinbase-trader" upstream-url="https://github.com/martindale/coinbase-trader" language="JavaScript">
       <description>Node.js application to bypass Bitcoin buying limitations on Coinbase.</description>
     </repository>
-    <repository name="CoinCap.io" url="https://github.com/bankonme/CoinCap.io" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2016-05-08T00:48:37Z" upstream="deleted" language="JavaScript">
+    <repository name="CoinCap.io" url="https://github.com/bankonme/CoinCap.io" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2016-05-08T00:48:37Z" upstream="CoinCapDev/CoinCap.io" upstream-url="https://github.com/CoinCapDev/CoinCap.io" forked-from-gone="studio666/CoinCap.io" language="JavaScript">
       <description>API tools and documentation</description>
     </repository>
-    <repository name="coinkite-angular" url="https://github.com/bankonme/coinkite-angular" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2014-11-18T20:11:12Z" upstream="deleted" language="JavaScript">
+    <repository name="coinkite-angular" url="https://github.com/bankonme/coinkite-angular" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2014-11-18T20:11:12Z" upstream="gone or private: jamiepg1/coinkite-angular" language="JavaScript">
       <description>Demo programs using Coinkite's API via AngularJS magic</description>
     </repository>
     <repository name="coinkite-bitcoin-atm" url="https://github.com/bankonme/coinkite-bitcoin-atm" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2014-11-18T20:09:34Z" upstream="andrewtian/coinkite-bitcoin-atm" upstream-url="https://github.com/andrewtian/coinkite-bitcoin-atm" language="JavaScript">
@@ -299,13 +299,13 @@
     <repository name="coinkite-php" url="https://github.com/bankonme/coinkite-php" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2014-11-18T20:06:39Z" upstream="EvanEverest/coinkite-php" upstream-url="https://github.com/EvanEverest/coinkite-php" language="PHP">
       <description>Coinkite Bitcoin API for PHP</description>
     </repository>
-    <repository name="coinkite-python" url="https://github.com/bankonme/coinkite-python" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2014-11-18T20:07:32Z" upstream="deleted" language="Python">
+    <repository name="coinkite-python" url="https://github.com/bankonme/coinkite-python" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2014-11-18T20:07:32Z" upstream="gone or private: jamiepg1/coinkite-python" language="Python">
       <description>Coinkite Bitcoin API for Python (complete library and standalone)</description>
     </repository>
     <repository name="coinkite-real-time-invoice" url="https://github.com/bankonme/coinkite-real-time-invoice" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2014-11-18T20:04:49Z" upstream="petertodd/coinkite-real-time-invoice" upstream-url="https://github.com/petertodd/coinkite-real-time-invoice" language="Python">
       <description>Open Source Bitcoin Checkout and Invoice System</description>
     </repository>
-    <repository name="cryptocap-api" url="https://github.com/bankonme/cryptocap-api" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2016-04-24T20:14:40Z" upstream="deleted" language="HTML">
+    <repository name="cryptocap-api" url="https://github.com/bankonme/cryptocap-api" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2016-04-24T20:14:40Z" upstream="cryptocap/cryptocap-api" upstream-url="https://github.com/cryptocap/cryptocap-api" forked-from-gone="studio666/cryptocap-api" language="HTML">
       <description>Crypto Capital API Documentation and Sample Code</description>
     </repository>
     <repository name="digitalgoods-sample-php" url="https://github.com/bankonme/digitalgoods-sample-php" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2014-07-25T22:27:06Z" upstream="googlearchive/digitalgoods-sample-php" upstream-url="https://github.com/googlearchive/digitalgoods-sample-php" upstream-archived="true">
@@ -332,7 +332,7 @@
     <repository name="gocoin-js-extended" url="https://github.com/bankonme/gocoin-js-extended" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="original" created="2014-09-26T17:58:11Z">
       <description>Extended version of GoCoin-JS</description>
     </repository>
-    <repository name="gocoin-opencart" url="https://github.com/bankonme/gocoin-opencart" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2015-06-22T16:43:18Z" upstream="deleted" language="PHP">
+    <repository name="gocoin-opencart" url="https://github.com/bankonme/gocoin-opencart" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2015-06-22T16:43:18Z" upstream="gone or private: jamiepg1/gocoin-opencart" language="PHP">
       <description>OpenCart plugin for GoCoin Checkout</description>
     </repository>
     <repository name="gocoin-oscommerce" url="https://github.com/bankonme/gocoin-oscommerce" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="original" created="2014-09-26T18:01:24Z" />
@@ -363,7 +363,7 @@
     <repository name="node-bitpay-client" url="https://github.com/bankonme/node-bitpay-client" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2015-08-24T05:00:31Z" upstream="bitpay/node-bitpay-client" upstream-url="https://github.com/bitpay/node-bitpay-client" upstream-archived="true" language="JavaScript">
       <description>A Node.js module and command line client for interacting with BitPay's Cryptographically Secure API</description>
     </repository>
-    <repository name="nodejs-client" url="https://github.com/bankonme/nodejs-client" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2014-05-13T02:36:39Z" upstream="deleted" language="JavaScript">
+    <repository name="nodejs-client" url="https://github.com/bankonme/nodejs-client" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2014-05-13T02:36:39Z" upstream="gone or private: studio666/nodejs-client" language="JavaScript">
       <description>Nodejs library for integrating with the Bitpay.com API</description>
     </repository>
     <repository name="offsite_payments" url="https://github.com/bankonme/offsite_payments" category="BitPay, GoCoin, Coinbase, Coinkite &amp; Payment APIs" kind="fork" created="2014-09-26T17:59:50Z" upstream="activemerchant/offsite_payments" upstream-url="https://github.com/activemerchant/offsite_payments">
@@ -495,10 +495,10 @@
     <repository name="CoiniumServ" url="https://github.com/bankonme/CoiniumServ" category="Mining: Miners, Pools &amp; Stratum" kind="fork" created="2015-09-20T15:37:14Z" upstream="bonesoul/CoiniumServ" upstream-url="https://github.com/bonesoul/CoiniumServ" language="C#">
       <description>Next-gen crypto currency mining pool software</description>
     </repository>
-    <repository name="cpuminer" url="https://github.com/bankonme/cpuminer" category="Mining: Miners, Pools &amp; Stratum" kind="fork" created="2014-05-25T06:07:57Z" upstream="deleted" language="C">
+    <repository name="cpuminer" url="https://github.com/bankonme/cpuminer" category="Mining: Miners, Pools &amp; Stratum" kind="fork" created="2014-05-25T06:07:57Z" upstream="jgarzik/cpuminer" upstream-url="https://github.com/jgarzik/cpuminer" upstream-archived="true" forked-from-gone="studio666/cpuminer" language="C">
       <description>CPU miner for bitcoin</description>
     </repository>
-    <repository name="cpuminer-multi" url="https://github.com/bankonme/cpuminer-multi" category="Mining: Miners, Pools &amp; Stratum" kind="fork" created="2016-04-19T07:32:55Z" upstream="deleted" language="C">
+    <repository name="cpuminer-multi" url="https://github.com/bankonme/cpuminer-multi" category="Mining: Miners, Pools &amp; Stratum" kind="fork" created="2016-04-19T07:32:55Z" upstream="lucasjones/cpuminer-multi" upstream-url="https://github.com/lucasjones/cpuminer-multi" forked-from-gone="studio666/cpuminer-multi" language="C">
       <description>Multi-algo CPUMiner &amp; Reference Cryptonote Miner (JSON-RPC 2.0)</description>
     </repository>
     <repository name="cryptonote-universal-pool" url="https://github.com/bankonme/cryptonote-universal-pool" category="Mining: Miners, Pools &amp; Stratum" kind="fork" created="2015-06-22T22:11:34Z" upstream="fancoder/cryptonote-universal-pool" upstream-url="https://github.com/fancoder/cryptonote-universal-pool" language="JavaScript">
@@ -544,7 +544,7 @@
     <repository name="p2pool-scanner" url="https://github.com/bankonme/p2pool-scanner" category="Mining: Miners, Pools &amp; Stratum" kind="fork" created="2014-07-23T17:53:56Z" upstream="litecoin-project/p2pool-scanner" upstream-url="https://github.com/litecoin-project/p2pool-scanner">
       <description>p2pool mining network public node scanner</description>
     </repository>
-    <repository name="p2pool.org" url="https://github.com/bankonme/p2pool.org" category="Mining: Miners, Pools &amp; Stratum" kind="fork" created="2016-04-15T08:12:56Z" upstream="deleted" language="CSS">
+    <repository name="p2pool.org" url="https://github.com/bankonme/p2pool.org" category="Mining: Miners, Pools &amp; Stratum" kind="fork" created="2016-04-15T08:12:56Z" upstream="Rav3nPL/p2pool.org" upstream-url="https://github.com/Rav3nPL/p2pool.org" forked-from-gone="studio666/p2pool.org" language="CSS">
       <description>P2Pool.org - Informational site for P2Pool Bitcoin Mining</description>
     </repository>
     <repository name="P2PoolExtendedFrontEnd" url="https://github.com/bankonme/P2PoolExtendedFrontEnd" category="Mining: Miners, Pools &amp; Stratum" kind="fork" created="2014-11-25T19:37:53Z" upstream="hardcpp/P2PoolExtendedFrontEnd" upstream-url="https://github.com/hardcpp/P2PoolExtendedFrontEnd">
@@ -590,13 +590,13 @@
     <repository name="btcLiveTools" url="https://github.com/bankonme/btcLiveTools" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-24T02:12:17Z" upstream="bitmagi/btcLiveTools" upstream-url="https://github.com/bitmagi/btcLiveTools" language="Shell">
       <description>Bash script to quickly setup Debian live cd/usb for Bitcoin use</description>
     </repository>
-    <repository name="compiz" url="https://github.com/bankonme/compiz" category="Live Linux / Secure OS Builds" kind="fork" created="2015-06-22T17:03:39Z" upstream="deleted" language="Shell">
+    <repository name="compiz" url="https://github.com/bankonme/compiz" category="Live Linux / Secure OS Builds" kind="fork" created="2015-06-22T17:03:39Z" upstream="pld-linux/compiz" upstream-url="https://github.com/pld-linux/compiz" forked-from-gone="studio666/compiz" language="Shell">
       <description>OpenGL window and compositing manager</description>
     </repository>
     <repository name="cust-live-deb" url="https://github.com/bankonme/cust-live-deb" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-24T02:07:06Z" upstream="xuanngo2001/cust-live-deb" upstream-url="https://github.com/xuanngo2001/cust-live-deb" language="Python">
       <description>Custom Live Debian System</description>
     </repository>
-    <repository name="CustomDebian" url="https://github.com/bankonme/CustomDebian" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-24T02:05:09Z" upstream="deleted" language="Shell">
+    <repository name="CustomDebian" url="https://github.com/bankonme/CustomDebian" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-24T02:05:09Z" upstream="Oros42/CustomDebian" upstream-url="https://github.com/Oros42/CustomDebian" forked-from-gone="studio666/CustomDebian" language="Shell">
       <description>script to build your custom live Debian</description>
     </repository>
     <repository name="debian-live-buildscripts" url="https://github.com/bankonme/debian-live-buildscripts" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-24T02:01:04Z" upstream="bauritcs/debian-live-buildscripts" upstream-url="https://github.com/bauritcs/debian-live-buildscripts" language="Shell">
@@ -617,13 +617,13 @@
     <repository name="linux" url="https://github.com/bankonme/linux" category="Live Linux / Secure OS Builds" kind="fork" created="2014-04-15T18:13:31Z" upstream="torvalds/linux" upstream-url="https://github.com/torvalds/linux" language="C">
       <description>Linux kernel source tree</description>
     </repository>
-    <repository name="linuxdeploy" url="https://github.com/bankonme/linuxdeploy" category="Live Linux / Secure OS Builds" kind="fork" created="2021-01-21T05:40:59Z" upstream="deleted">
+    <repository name="linuxdeploy" url="https://github.com/bankonme/linuxdeploy" category="Live Linux / Secure OS Builds" kind="fork" created="2021-01-21T05:40:59Z" upstream="meefik/linuxdeploy" upstream-url="https://github.com/meefik/linuxdeploy" forked-from-gone="codewhorehouse/linuxdeploy">
       <description>Install and run GNU/Linux on Android</description>
     </repository>
-    <repository name="live-installer-1" url="https://github.com/bankonme/live-installer-1" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-24T04:36:33Z" upstream="deleted" language="HTML">
+    <repository name="live-installer-1" url="https://github.com/bankonme/live-installer-1" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-24T04:36:33Z" upstream="gone or private: studio666/live-installer-1" language="HTML">
       <description>Debian Live Installer</description>
     </repository>
-    <repository name="live-magic" url="https://github.com/bankonme/live-magic" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-24T01:59:20Z" upstream="deleted" language="Python">
+    <repository name="live-magic" url="https://github.com/bankonme/live-magic" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-24T01:59:20Z" upstream="gone or private: studio666/live-magic" language="Python">
       <description>GTK Debian LiveCD creator</description>
     </repository>
     <repository name="livecd-editor" url="https://github.com/bankonme/livecd-editor" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-24T02:11:30Z" upstream="dpc/livecd-editor" upstream-url="https://github.com/dpc/livecd-editor" language="Makefile">
@@ -632,13 +632,13 @@
     <repository name="livemixmaker" url="https://github.com/bankonme/livemixmaker" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-24T02:06:01Z" upstream="razee/livemixmaker" upstream-url="https://github.com/razee/livemixmaker" language="Shell">
       <description>Create LiveUSB (with persistence) Debian-based images</description>
     </repository>
-    <repository name="LUKS" url="https://github.com/bankonme/LUKS" category="Live Linux / Secure OS Builds" kind="fork" created="2014-04-15T18:15:02Z" upstream="deleted" language="Shell">
+    <repository name="LUKS" url="https://github.com/bankonme/LUKS" category="Live Linux / Secure OS Builds" kind="fork" created="2014-04-15T18:15:02Z" upstream="guardianproject/LUKS" upstream-url="https://github.com/guardianproject/LUKS" upstream-archived="true" forked-from-gone="studio666/LUKS" language="Shell">
       <description>secure disk partition</description>
     </repository>
     <repository name="MA-DebianLiveConf" url="https://github.com/bankonme/MA-DebianLiveConf" category="Live Linux / Secure OS Builds" kind="fork" created="2015-04-05T19:35:42Z" upstream="MiWCryptoCurrencyMinerAgent/MA-DebianLiveConf" upstream-url="https://github.com/MiWCryptoCurrencyMinerAgent/MA-DebianLiveConf" language="Shell">
       <description>Debian Live Configuration Scripts and Resources for Miner Agent</description>
     </repository>
-    <repository name="niix-linux" url="https://github.com/bankonme/niix-linux" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-24T02:13:21Z" upstream="deleted" language="Python">
+    <repository name="niix-linux" url="https://github.com/bankonme/niix-linux" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-24T02:13:21Z" upstream="etony/niix-linux" upstream-url="https://github.com/etony/niix-linux" forked-from-gone="studio666/niix-linux" language="Python">
       <description>build a Debian based Live images</description>
     </repository>
     <repository name="pbi" url="https://github.com/bankonme/pbi" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-30T19:15:17Z" upstream="pcbsd/pbi" upstream-url="https://github.com/pcbsd/pbi" language="Shell">
@@ -647,11 +647,11 @@
     <repository name="privcoin" url="https://github.com/bankonme/privcoin" category="Live Linux / Secure OS Builds" kind="original" created="2015-08-24T02:15:59Z" language="Shell">
       <description>A debian-live based linux distribution to do bitcoin transactions</description>
     </repository>
-    <repository name="raspbian-live-build" url="https://github.com/bankonme/raspbian-live-build" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-24T04:38:17Z" upstream="deleted" language="Shell">
+    <repository name="raspbian-live-build" url="https://github.com/bankonme/raspbian-live-build" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-24T04:38:17Z" upstream="simonpoole1/raspbian-live-build" upstream-url="https://github.com/simonpoole1/raspbian-live-build" forked-from-gone="studio666/raspbian-live-build" language="Shell">
       <description>Builds Raspberry PI disk images using debian's live-build tool and the Raspian apt repository.</description>
     </repository>
     <repository name="razor-qt" url="https://github.com/bankonme/razor-qt" category="Live Linux / Secure OS Builds" kind="fork" created="2015-07-15T20:47:16Z" upstream="Razor-qt/razor-qt" upstream-url="https://github.com/Razor-qt/razor-qt" upstream-archived="true" language="C++" />
-    <repository name="tails-greeter" url="https://github.com/bankonme/tails-greeter" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-24T02:14:35Z" upstream="deleted" language="Python">
+    <repository name="tails-greeter" url="https://github.com/bankonme/tails-greeter" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-24T02:14:35Z" upstream="rescatux/tails-greeter" upstream-url="https://github.com/rescatux/tails-greeter" forked-from-gone="studio666/tails-greeter" language="Python">
       <description>Tails greeter aimed at Debian Live and Rescatux</description>
     </repository>
     <repository name="thermal_daemon" url="https://github.com/bankonme/thermal_daemon" category="Live Linux / Secure OS Builds" kind="fork" created="2014-11-22T02:31:17Z" upstream="intel/thermal_daemon" upstream-url="https://github.com/intel/thermal_daemon" language="C++">
@@ -660,7 +660,7 @@
     <repository name="Tomb" url="https://github.com/bankonme/Tomb" category="Live Linux / Secure OS Builds" kind="fork" created="2014-04-18T05:28:46Z" upstream="dyne/tomb" upstream-url="https://github.com/dyne/tomb" language="Shell">
       <description>the Crypto Undertaker</description>
     </repository>
-    <repository name="torouter-live" url="https://github.com/bankonme/torouter-live" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-24T02:07:59Z" upstream="deleted" language="Shell">
+    <repository name="torouter-live" url="https://github.com/bankonme/torouter-live" category="Live Linux / Secure OS Builds" kind="fork" created="2015-08-24T02:07:59Z" upstream="ffiiccuuss/torouter-live" upstream-url="https://github.com/ffiiccuuss/torouter-live" forked-from-gone="studio666/torouter-live" language="Shell">
       <description>new debian-live based image build system</description>
     </repository>
     <repository name="unetbootin" url="https://github.com/bankonme/unetbootin" category="Live Linux / Secure OS Builds" kind="fork" created="2017-08-01T18:14:44Z" upstream="unetbootin/unetbootin" upstream-url="https://github.com/unetbootin/unetbootin" language="C++">
@@ -676,7 +676,7 @@
     <repository name="zenity" url="https://github.com/bankonme/zenity" category="Live Linux / Secure OS Builds" kind="fork" created="2017-08-11T16:12:39Z" upstream="GNOME/zenity" upstream-url="https://github.com/GNOME/zenity" language="C">
       <description>zenity</description>
     </repository>
-    <repository name="zfs" url="https://github.com/bankonme/zfs" category="Live Linux / Secure OS Builds" kind="fork" created="2018-09-14T05:17:50Z" upstream="deleted" language="C">
+    <repository name="zfs" url="https://github.com/bankonme/zfs" category="Live Linux / Secure OS Builds" kind="fork" created="2018-09-14T05:17:50Z" upstream="openzfs/zfs" upstream-url="https://github.com/openzfs/zfs" forked-from-gone="bkonme/zfs" language="C">
       <description>ZFS on Linux - the official OpenZFS implementation for Linux.</description>
     </repository>
     <repository name="zuluCrypt" url="https://github.com/bankonme/zuluCrypt" category="Live Linux / Secure OS Builds" kind="fork" created="2015-06-05T21:19:34Z" upstream="mhogomchungu/zuluCrypt" upstream-url="https://github.com/mhogomchungu/zuluCrypt" language="C">
@@ -685,7 +685,7 @@
     <repository name="bitmask_client" url="https://github.com/bankonme/bitmask_client" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2014-07-23T05:22:42Z" upstream="leapcode/bitmask_client" upstream-url="https://github.com/leapcode/bitmask_client">
       <description>Desktop client application for the LEAP platform, supporting encrypted internet proxy, secure email, and secure chat (coming soon). The client is written in Python, runs on Linux, Mac, and Windows, and is licensed under the GPLv3.</description>
     </repository>
-    <repository name="cjdns" url="https://github.com/bankonme/cjdns" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-08-24T05:11:07Z" upstream="deleted" language="Assembly">
+    <repository name="cjdns" url="https://github.com/bankonme/cjdns" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-08-24T05:11:07Z" upstream="cjdelisle/cjdns" upstream-url="https://github.com/cjdelisle/cjdns" forked-from-gone="studio666/cjdns" language="Assembly">
       <description>non-hierarchical scaling decentralized network</description>
     </repository>
     <repository name="cjdns-openwrt" url="https://github.com/bankonme/cjdns-openwrt" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-08-25T20:30:19Z" upstream="xakep666/cjdns-openwrt" upstream-url="https://github.com/xakep666/cjdns-openwrt" />
@@ -695,7 +695,7 @@
     <repository name="cryptocat" url="https://github.com/bankonme/cryptocat" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-07-05T10:04:31Z" upstream="glamrock/cryptocat" upstream-url="https://github.com/glamrock/cryptocat" language="JavaScript">
       <description>Easy to use encrypted instant messaging built on modern web technologies.</description>
     </repository>
-    <repository name="dnscrypt-proxy" url="https://github.com/bankonme/dnscrypt-proxy" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-09-18T02:32:06Z" upstream="deleted" language="C">
+    <repository name="dnscrypt-proxy" url="https://github.com/bankonme/dnscrypt-proxy" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-09-18T02:32:06Z" upstream="ginhom/dnscrypt-proxy" upstream-url="https://github.com/ginhom/dnscrypt-proxy" forked-from-gone="studio666/dnscrypt-proxy" language="C">
       <description>A tool for securing communications between a client and a DNS resolver</description>
     </repository>
     <repository name="docs-1" url="https://github.com/bankonme/docs-1" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-08-24T05:16:42Z" upstream="hyperboria/docs" upstream-url="https://github.com/hyperboria/docs" language="JavaScript">
@@ -720,7 +720,7 @@
     <repository name="jitsi" url="https://github.com/bankonme/jitsi" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-08-24T05:53:50Z" upstream="pld-linux/jitsi" upstream-url="https://github.com/pld-linux/jitsi" language="Shell">
       <description>Open Source Video Calls and Chat</description>
     </repository>
-    <repository name="letsencrypt" url="https://github.com/bankonme/letsencrypt" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-12-06T07:16:36Z" upstream="deleted" language="Python">
+    <repository name="letsencrypt" url="https://github.com/bankonme/letsencrypt" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-12-06T07:16:36Z" upstream="certbot/certbot" upstream-url="https://github.com/certbot/certbot" forked-from-gone="studio666/letsencrypt" language="Python">
       <description>This Let's Encrypt repo is an ACME client that can obtain certs and extensibly update server configurations (currently supports Apache on .deb based systems, nginx support coming soon)</description>
     </repository>
     <repository name="meshbox" url="https://github.com/bankonme/meshbox" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-09-27T16:48:43Z" upstream="SeattleMeshnet/meshbox" upstream-url="https://github.com/SeattleMeshnet/meshbox" language="Python">
@@ -735,16 +735,16 @@
     <repository name="onionshare" url="https://github.com/bankonme/onionshare" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-11-25T23:48:58Z" upstream="onionshare/onionshare" upstream-url="https://github.com/onionshare/onionshare" language="Python">
       <description>Securely and anonymously share a file of any size</description>
     </repository>
-    <repository name="openpgpjs" url="https://github.com/bankonme/openpgpjs" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-12-10T05:39:41Z" upstream="deleted" language="JavaScript">
+    <repository name="openpgpjs" url="https://github.com/bankonme/openpgpjs" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-12-10T05:39:41Z" upstream="openpgpjs/openpgpjs" upstream-url="https://github.com/openpgpjs/openpgpjs" forked-from-gone="studio666/openpgpjs" language="JavaScript">
       <description>OpenPGP implementation for JavaScript</description>
     </repository>
-    <repository name="openssh" url="https://github.com/bankonme/openssh" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-08-24T04:41:49Z" upstream="deleted" language="Shell">
+    <repository name="openssh" url="https://github.com/bankonme/openssh" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-08-24T04:41:49Z" upstream="pld-linux/openssh" upstream-url="https://github.com/pld-linux/openssh" forked-from-gone="studio666/openssh" language="Shell">
       <description>OpenSSH free Secure Shell (SSH) implementation</description>
     </repository>
-    <repository name="openssh-wrapper" url="https://github.com/bankonme/openssh-wrapper" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-08-24T04:41:03Z" upstream="deleted" language="Python">
+    <repository name="openssh-wrapper" url="https://github.com/bankonme/openssh-wrapper" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-08-24T04:41:03Z" upstream="NetAngels/openssh-wrapper" upstream-url="https://github.com/NetAngels/openssh-wrapper" forked-from-gone="studio666/openssh-wrapper" language="Python">
       <description>Python wrapper around OpenSSH client intended to execute commands on remote servers.</description>
     </repository>
-    <repository name="openssl" url="https://github.com/bankonme/openssl" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2016-04-16T01:11:35Z" upstream="deleted" language="C">
+    <repository name="openssl" url="https://github.com/bankonme/openssl" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2016-04-16T01:11:35Z" upstream="openssl/openssl" upstream-url="https://github.com/openssl/openssl" forked-from-gone="studio666/openssl" language="C">
       <description>TLS/SSL and crypto library</description>
     </repository>
     <repository name="paper_otp" url="https://github.com/bankonme/paper_otp" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2014-11-18T20:05:31Z" upstream="coinkite/paper_otp" upstream-url="https://github.com/coinkite/paper_otp" language="Python">
@@ -762,13 +762,13 @@
     <repository name="python-cjdns" url="https://github.com/bankonme/python-cjdns" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-08-24T05:17:16Z" upstream="hyperboria/python-cjdns" upstream-url="https://github.com/hyperboria/python-cjdns" language="Python">
       <description>A python cjdns admin library, with Python 2 and Python 3 support</description>
     </repository>
-    <repository name="RedPhone" url="https://github.com/bankonme/RedPhone" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2014-07-23T05:24:03Z" upstream="deleted">
+    <repository name="RedPhone" url="https://github.com/bankonme/RedPhone" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2014-07-23T05:24:03Z" upstream="gone or private: signalapp/RedPhone">
       <description>A secure calling app for Android.</description>
     </repository>
     <repository name="rng-test" url="https://github.com/bankonme/rng-test" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2014-10-18T20:05:25Z" upstream="trezor/rng-test" upstream-url="https://github.com/trezor/rng-test">
       <description>Random Number Generator (RNG) tests</description>
     </repository>
-    <repository name="secure-chat" url="https://github.com/bankonme/secure-chat" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-08-24T05:49:27Z" upstream="deleted" language="JavaScript">
+    <repository name="secure-chat" url="https://github.com/bankonme/secure-chat" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-08-24T05:49:27Z" upstream="dhs3000/secure-chat" upstream-url="https://github.com/dhs3000/secure-chat" upstream-archived="true" forked-from-gone="studio666/secure-chat" language="JavaScript">
       <description>Secure chat. Uses public/private key encryption for communication between client (browser) and server.</description>
     </repository>
     <repository name="securedrop" url="https://github.com/bankonme/securedrop" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2014-07-23T05:25:31Z" upstream="freedomofpress/securedrop" upstream-url="https://github.com/freedomofpress/securedrop">
@@ -796,19 +796,19 @@
     <repository name="tutanota" url="https://github.com/bankonme/tutanota" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-07-01T21:09:59Z" upstream="tutao/tutanota" upstream-url="https://github.com/tutao/tutanota" language="JavaScript">
       <description>Tutanota is the end-to-end encrypted mail client that enables you to communicate securely with anyone.</description>
     </repository>
-    <repository name="unindexed" url="https://github.com/bankonme/unindexed" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-03-22T02:05:24Z" upstream="deleted" language="JavaScript">
+    <repository name="unindexed" url="https://github.com/bankonme/unindexed" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-03-22T02:05:24Z" upstream="mroth/unindexed" upstream-url="https://github.com/mroth/unindexed" forked-from-gone="studio666/unindexed" language="JavaScript">
       <description>:mag_right::grey_question: website that irrevocably deletes itself once indexed</description>
     </repository>
     <repository name="urs" url="https://github.com/bankonme/urs" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-08-24T06:45:43Z" upstream="meling/urs" upstream-url="https://github.com/meling/urs" language="Go">
       <description>Unique Ring Signatures to sign messages anonymously</description>
     </repository>
-    <repository name="visiprint" url="https://github.com/bankonme/visiprint" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-08-24T04:43:23Z" upstream="deleted" language="JavaScript">
+    <repository name="visiprint" url="https://github.com/bankonme/visiprint" category="Privacy, Tor, Anonymity &amp; Encrypted Comms" kind="fork" created="2015-08-24T04:43:23Z" upstream="andre-d/visiprint" upstream-url="https://github.com/andre-d/visiprint" forked-from-gone="studio666/visiprint" language="JavaScript">
       <description>javascript implementation of OpenSSH ramdomart</description>
     </repository>
     <repository name="BitExchange" url="https://github.com/bankonme/BitExchange" category="Exchanges &amp; Marketplaces" kind="fork" created="2015-06-22T17:00:22Z" upstream="SterL/BitExchange" upstream-url="https://github.com/SterL/BitExchange" language="JavaScript">
       <description>Compares the going rate for Bitcoin, Litecoin, Peercoin, and Dashcoin in $USD from 3 different exchanges.</description>
     </repository>
-    <repository name="bitsquare" url="https://github.com/bankonme/bitsquare" category="Exchanges &amp; Marketplaces" kind="fork" created="2016-05-06T17:26:36Z" upstream="deleted" language="Java">
+    <repository name="bitsquare" url="https://github.com/bankonme/bitsquare" category="Exchanges &amp; Marketplaces" kind="fork" created="2016-05-06T17:26:36Z" upstream="bisq-network/bisq" upstream-url="https://github.com/bisq-network/bisq" forked-from-gone="studio666/bitsquare" language="Java">
       <description>The decentralized bitcoin exchange</description>
     </repository>
     <repository name="BitWasp" url="https://github.com/bankonme/BitWasp" category="Exchanges &amp; Marketplaces" kind="fork" created="2015-09-20T16:02:30Z" upstream="Bit-Wasp/BitWasp" upstream-url="https://github.com/Bit-Wasp/BitWasp" upstream-archived="true" language="PHP">
@@ -826,7 +826,7 @@
     <repository name="intersango" url="https://github.com/bankonme/intersango" category="Exchanges &amp; Marketplaces" kind="fork" created="2015-09-20T15:59:46Z" upstream="dooglus/intersango" upstream-url="https://github.com/dooglus/intersango" language="PHP">
       <description>bitcoin exchange</description>
     </repository>
-    <repository name="OpenBazaar" url="https://github.com/bankonme/OpenBazaar" category="Exchanges &amp; Marketplaces" kind="fork" created="2015-08-24T06:10:43Z" upstream="deleted" language="Python">
+    <repository name="OpenBazaar" url="https://github.com/bankonme/OpenBazaar" category="Exchanges &amp; Marketplaces" kind="fork" created="2015-08-24T06:10:43Z" upstream="gone or private: OpenBazaar/OpenBazaar" language="Python">
       <description>A decentralized marketplace</description>
     </repository>
     <repository name="OpenBazaar-Client" url="https://github.com/bankonme/OpenBazaar-Client" category="Exchanges &amp; Marketplaces" kind="fork" created="2015-08-24T06:19:52Z" upstream="OpenBazaar/OpenBazaar-Client" upstream-url="https://github.com/OpenBazaar/OpenBazaar-Client" upstream-archived="true" language="HTML">
@@ -847,7 +847,7 @@
     <repository name="OpenExchange" url="https://github.com/bankonme/OpenExchange" category="Exchanges &amp; Marketplaces" kind="fork" created="2015-08-27T21:16:24Z" upstream="sb-/OpenExchange" upstream-url="https://github.com/sb-/OpenExchange" language="Python">
       <description>Open source cryptocurrency exchange</description>
     </repository>
-    <repository name="peatio" url="https://github.com/bankonme/peatio" category="Exchanges &amp; Marketplaces" kind="fork" created="2015-09-20T15:58:37Z" upstream="deleted" language="Ruby">
+    <repository name="peatio" url="https://github.com/bankonme/peatio" category="Exchanges &amp; Marketplaces" kind="fork" created="2015-09-20T15:58:37Z" upstream="hpyhacking/peatio" upstream-url="https://github.com/hpyhacking/peatio" forked-from-gone="studio666/peatio" language="Ruby">
       <description>An open-source, white label cryptocurrency exchange</description>
     </repository>
     <repository name="PHP-btce-api" url="https://github.com/bankonme/PHP-btce-api" category="Exchanges &amp; Marketplaces" kind="fork" created="2014-05-13T01:14:39Z" upstream="tf-redfree/PHP-btce-api" upstream-url="https://github.com/tf-redfree/PHP-btce-api" language="PHP">
@@ -856,10 +856,10 @@
     <repository name="wlox" url="https://github.com/bankonme/wlox" category="Exchanges &amp; Marketplaces" kind="fork" created="2015-04-28T14:30:50Z" upstream="wlox/wlox" upstream-url="https://github.com/wlox/wlox">
       <description>Fully functional multi-currency Bitcoin exchange, adaptable to other cryptocurrencies.</description>
     </repository>
-    <repository name="yagna" url="https://github.com/bankonme/yagna" category="Exchanges &amp; Marketplaces" kind="fork" created="2021-03-17T05:37:06Z" upstream="deleted">
+    <repository name="yagna" url="https://github.com/bankonme/yagna" category="Exchanges &amp; Marketplaces" kind="fork" created="2021-03-17T05:37:06Z" upstream="somerandomusername73/yagna" upstream-url="https://github.com/somerandomusername73/yagna" forked-from-gone="bank2bank/yagna">
       <description>An open platform and marketplace for distributed computations</description>
     </repository>
-    <repository name="bitid" url="https://github.com/bankonme/bitid" category="Namecoin &amp; Blockchain DNS / Identity" kind="fork" created="2016-04-12T20:57:28Z" upstream="deleted">
+    <repository name="bitid" url="https://github.com/bankonme/bitid" category="Namecoin &amp; Blockchain DNS / Identity" kind="fork" created="2016-04-12T20:57:28Z" upstream="bitid/bitid" upstream-url="https://github.com/bitid/bitid" forked-from-gone="studio666/bitid">
       <description>Bitcoin Authentication Open Protocol</description>
     </repository>
     <repository name="blockchain-id" url="https://github.com/bankonme/blockchain-id" category="Namecoin &amp; Blockchain DNS / Identity" kind="fork" created="2015-11-28T20:29:51Z" upstream="stacks-network/stacks" upstream-url="https://github.com/stacks-network/stacks">
@@ -904,14 +904,14 @@
     <repository name="coinomi-android" url="https://github.com/bankonme/coinomi-android" category="Bitcoin Wallets" kind="fork" created="2015-08-01T14:47:55Z" upstream="FuzzyBearBTC/coinomi-android" upstream-url="https://github.com/FuzzyBearBTC/coinomi-android" language="Java">
       <description>Coinomi wallet for Android</description>
     </repository>
-    <repository name="coinpunk" url="https://github.com/bankonme/coinpunk" category="Bitcoin Wallets" kind="fork" created="2015-04-01T06:00:56Z" upstream="deleted" language="JavaScript">
+    <repository name="coinpunk" url="https://github.com/bankonme/coinpunk" category="Bitcoin Wallets" kind="fork" created="2015-04-01T06:00:56Z" upstream="kyledrake/coinpunk" upstream-url="https://github.com/kyledrake/coinpunk" forked-from-gone="studio666/coinpunk" language="JavaScript">
       <description>Open source, self-hosted DIY Bitcoin wallet service</description>
     </repository>
     <repository name="cold-storage" url="https://github.com/bankonme/cold-storage" category="Bitcoin Wallets" kind="original" created="2014-07-29T14:09:17Z">
       <description>A collection of scripts to safely store bitcoin offline</description>
     </repository>
     <repository name="cryptonotewallet" url="https://github.com/bankonme/cryptonotewallet" category="Bitcoin Wallets" kind="fork" created="2015-09-01T08:10:08Z" upstream="cryptonotefoundation/cryptonotewallet" upstream-url="https://github.com/cryptonotefoundation/cryptonotewallet" language="C++" />
-    <repository name="darkwallet" url="https://github.com/bankonme/darkwallet" category="Bitcoin Wallets" kind="fork" created="2015-08-01T15:43:12Z" upstream="deleted" language="JavaScript">
+    <repository name="darkwallet" url="https://github.com/bankonme/darkwallet" category="Bitcoin Wallets" kind="fork" created="2015-08-01T15:43:12Z" upstream="darkwallet/darkwallet" upstream-url="https://github.com/darkwallet/darkwallet" forked-from-gone="studio666/darkwallet" language="JavaScript">
       <description>Your keys. Your privacy. Your sovereignty.</description>
     </repository>
     <repository name="DashcoinWalletGUI" url="https://github.com/bankonme/DashcoinWalletGUI" category="Bitcoin Wallets" kind="fork" created="2015-06-22T17:00:02Z" upstream="pwstegman/DashcoinWalletGUI" upstream-url="https://github.com/pwstegman/DashcoinWalletGUI" language="C++">
@@ -920,7 +920,7 @@
     <repository name="electrum" url="https://github.com/bankonme/electrum" category="Bitcoin Wallets" kind="fork" created="2014-10-18T18:55:01Z" upstream="spesmilo/electrum" upstream-url="https://github.com/spesmilo/electrum">
       <description>Electrum; Bitcoin thin client</description>
     </repository>
-    <repository name="electrum-dash" url="https://github.com/bankonme/electrum-dash" category="Bitcoin Wallets" kind="fork" created="2016-04-13T16:28:38Z" upstream="deleted" language="Python">
+    <repository name="electrum-dash" url="https://github.com/bankonme/electrum-dash" category="Bitcoin Wallets" kind="fork" created="2016-04-13T16:28:38Z" upstream="ibbtco/electrum-dash" upstream-url="https://github.com/ibbtco/electrum-dash" forked-from-gone="studio666/electrum-dash" language="Python">
       <description>Electrum DASH</description>
     </repository>
     <repository name="electrum-server" url="https://github.com/bankonme/electrum-server" category="Bitcoin Wallets" kind="fork" created="2015-02-14T05:35:41Z" upstream="spesmilo/electrum-server" upstream-url="https://github.com/spesmilo/electrum-server" upstream-archived="true" language="Python">
@@ -938,7 +938,7 @@
     <repository name="litecoin-wallet" url="https://github.com/bankonme/litecoin-wallet" category="Bitcoin Wallets" kind="fork" created="2015-06-22T16:50:30Z" upstream="hank/litecoin-wallet" upstream-url="https://github.com/hank/litecoin-wallet" language="Java">
       <description>A Litecoin wallet for Android</description>
     </repository>
-    <repository name="lnwallet-atom" url="https://github.com/bankonme/lnwallet-atom" category="Bitcoin Wallets" kind="fork" created="2018-09-23T01:11:02Z" upstream="deleted" language="Scala">
+    <repository name="lnwallet-atom" url="https://github.com/bankonme/lnwallet-atom" category="Bitcoin Wallets" kind="fork" created="2018-09-23T01:11:02Z" upstream="gone or private: bank2bank/lnwallet-atom" language="Scala">
       <description>Atom Lightning Wallet for Android</description>
     </repository>
     <repository name="masterchain-world" url="https://github.com/bankonme/masterchain-world" category="Bitcoin Wallets" kind="fork" created="2014-05-13T01:46:14Z" upstream="masterchain/masterchain-world" upstream-url="https://github.com/masterchain/masterchain-world" language="JavaScript">
@@ -986,8 +986,8 @@
     <repository name="bitcoin" url="https://github.com/bankonme/bitcoin" category="Bitcoin Core, Libraries &amp; Tools" kind="fork" created="2014-04-15T17:44:05Z" upstream="bitcoin/bitcoin" upstream-url="https://github.com/bitcoin/bitcoin" language="TypeScript">
       <description>Bitcoin Core integration/staging tree</description>
     </repository>
-    <repository name="bitcoin-abc" url="https://github.com/bankonme/bitcoin-abc" category="Bitcoin Core, Libraries &amp; Tools" kind="fork" created="2017-08-06T03:18:30Z" upstream="deleted" language="C++" />
-    <repository name="Bitcoin-Address-Utility" url="https://github.com/bankonme/Bitcoin-Address-Utility" category="Bitcoin Core, Libraries &amp; Tools" kind="fork" created="2016-05-08T00:31:57Z" upstream="deleted" language="C#">
+    <repository name="bitcoin-abc" url="https://github.com/bankonme/bitcoin-abc" category="Bitcoin Core, Libraries &amp; Tools" kind="fork" created="2017-08-06T03:18:30Z" upstream="Bitcoin-ABC/bitcoin-abc" upstream-url="https://github.com/Bitcoin-ABC/bitcoin-abc" forked-from-gone="bankon/bitcoin-abc" language="C++" />
+    <repository name="Bitcoin-Address-Utility" url="https://github.com/bankonme/Bitcoin-Address-Utility" category="Bitcoin Core, Libraries &amp; Tools" kind="fork" created="2016-05-08T00:31:57Z" upstream="casascius/Bitcoin-Address-Utility" upstream-url="https://github.com/casascius/Bitcoin-Address-Utility" forked-from-gone="studio666/Bitcoin-Address-Utility" language="C#">
       <description>Generates Bitcoin addresses, converts between hex/address and public/private keys.</description>
     </repository>
     <repository name="bitcoin-lib-php" url="https://github.com/bankonme/bitcoin-lib-php" category="Bitcoin Core, Libraries &amp; Tools" kind="fork" created="2015-02-28T06:43:52Z" upstream="Bit-Wasp/bitcoin-lib-php" upstream-url="https://github.com/Bit-Wasp/bitcoin-lib-php" language="PHP">
@@ -1050,7 +1050,7 @@
     <repository name="coinwidget.com" url="https://github.com/bankonme/coinwidget.com" category="Bitcoin Core, Libraries &amp; Tools" kind="fork" created="2015-06-22T16:51:12Z" upstream="scottycc/coinwidget.com" upstream-url="https://github.com/scottycc/coinwidget.com" language="PHP">
       <description>The Bitcoin and Litecoin Donation Button</description>
     </repository>
-    <repository name="cosign-old" url="https://github.com/bankonme/cosign-old" category="Bitcoin Core, Libraries &amp; Tools" kind="fork" created="2015-08-24T05:13:04Z" upstream="deleted" language="JavaScript">
+    <repository name="cosign-old" url="https://github.com/bankonme/cosign-old" category="Bitcoin Core, Libraries &amp; Tools" kind="fork" created="2015-08-24T05:13:04Z" upstream="jgarzik/txtool" upstream-url="https://github.com/jgarzik/txtool" upstream-archived="true" forked-from-gone="studio666/cosign-old" language="JavaScript">
       <description>A secure command-line tool for advanced bitcoin transactions</description>
     </repository>
     <repository name="EasyBitcoin-PHP" url="https://github.com/bankonme/EasyBitcoin-PHP" category="Bitcoin Core, Libraries &amp; Tools" kind="fork" created="2014-08-28T16:51:09Z" upstream="aceat64/EasyBitcoin-PHP" upstream-url="https://github.com/aceat64/EasyBitcoin-PHP" upstream-archived="true">
@@ -1160,7 +1160,7 @@
     <repository name="mist" url="https://github.com/bankonme/mist" category="Altcoins, Privacy Coins &amp; Other Chains" kind="fork" created="2016-06-29T03:38:41Z" upstream="cryptocurrent/mist" upstream-url="https://github.com/cryptocurrent/mist" language="JavaScript">
       <description>Mist browser</description>
     </repository>
-    <repository name="monero-gui" url="https://github.com/bankonme/monero-gui" category="Altcoins, Privacy Coins &amp; Other Chains" kind="fork" created="2018-01-18T10:59:44Z" upstream="deleted" language="QML">
+    <repository name="monero-gui" url="https://github.com/bankonme/monero-gui" category="Altcoins, Privacy Coins &amp; Other Chains" kind="fork" created="2018-01-18T10:59:44Z" upstream="monero-project/monero-gui" upstream-url="https://github.com/monero-project/monero-gui" forked-from-gone="bank2bank/monero-gui" language="QML">
       <description>Monero: the secure, private, untraceable cryptocurrency</description>
     </repository>
     <repository name="monero-wallet-generator" url="https://github.com/bankonme/monero-wallet-generator" category="Altcoins, Privacy Coins &amp; Other Chains" kind="fork" created="2016-06-06T16:01:58Z" upstream="moneromooo-monero/monero-wallet-generator" upstream-url="https://github.com/moneromooo-monero/monero-wallet-generator" language="HTML">
@@ -1175,7 +1175,7 @@
     <repository name="OSC" url="https://github.com/bankonme/OSC" category="Altcoins, Privacy Coins &amp; Other Chains" kind="fork" created="2015-08-24T06:47:48Z" upstream="OCoin/OSC" upstream-url="https://github.com/OCoin/OSC" language="OpenEdge ABL">
       <description>OpenSourceCoin CryptoCurrency</description>
     </repository>
-    <repository name="potcoin" url="https://github.com/bankonme/potcoin" category="Altcoins, Privacy Coins &amp; Other Chains" kind="fork" created="2014-07-25T08:57:37Z" upstream="deleted">
+    <repository name="potcoin" url="https://github.com/bankonme/potcoin" category="Altcoins, Privacy Coins &amp; Other Chains" kind="fork" created="2014-07-25T08:57:37Z" upstream="gone or private: icryptic/potcoin">
       <description>potcoin</description>
     </repository>
     <repository name="Potcoin-1" url="https://github.com/bankonme/Potcoin-1" category="Altcoins, Privacy Coins &amp; Other Chains" kind="fork" created="2015-09-18T23:46:59Z" upstream="eljoncurry2/Potcoin" upstream-url="https://github.com/eljoncurry2/Potcoin" language="C++">
@@ -1209,7 +1209,7 @@
     <repository name="zerocash" url="https://github.com/bankonme/zerocash" category="Altcoins, Privacy Coins &amp; Other Chains" kind="fork" created="2015-09-20T16:06:34Z" upstream="marmolejo/zerocash" upstream-url="https://github.com/marmolejo/zerocash" language="C++">
       <description>Zerocash protocol implementation for bitcoin.</description>
     </repository>
-    <repository name="zksync" url="https://github.com/bankonme/zksync" category="Altcoins, Privacy Coins &amp; Other Chains" kind="fork" created="2021-03-22T06:42:40Z" upstream="deleted">
+    <repository name="zksync" url="https://github.com/bankonme/zksync" category="Altcoins, Privacy Coins &amp; Other Chains" kind="fork" created="2021-03-22T06:42:40Z" upstream="matter-labs/zksync" upstream-url="https://github.com/matter-labs/zksync" forked-from-gone="bank2bank/zksync">
       <description>zkSync: trustless scaling and privacy engine for Ethereum</description>
     </repository>
     <repository name="angular-qrcode" url="https://github.com/bankonme/angular-qrcode" category="General Dev Tools &amp; Frameworks" kind="fork" created="2014-09-26T18:04:26Z" upstream="monospaced/angular-qrcode" upstream-url="https://github.com/monospaced/angular-qrcode" upstream-archived="true">
@@ -1224,7 +1224,7 @@
     <repository name="boost" url="https://github.com/bankonme/boost" category="General Dev Tools &amp; Frameworks" kind="fork" created="2015-04-01T05:16:07Z" upstream="boostorg/boost" upstream-url="https://github.com/boostorg/boost" language="HTML">
       <description>Super-project for modularized Boost</description>
     </repository>
-    <repository name="CHIP-SDK" url="https://github.com/bankonme/CHIP-SDK" category="General Dev Tools &amp; Frameworks" kind="fork" created="2015-08-17T15:48:47Z" upstream="deleted" language="Ruby" />
+    <repository name="CHIP-SDK" url="https://github.com/bankonme/CHIP-SDK" category="General Dev Tools &amp; Frameworks" kind="fork" created="2015-08-17T15:48:47Z" upstream="phoenhix/CHIP-SDK" upstream-url="https://github.com/phoenhix/CHIP-SDK" forked-from-gone="bankonmeOS/CHIP-SDK" language="Ruby" />
     <repository name="chrome-connect" url="https://github.com/bankonme/chrome-connect" category="General Dev Tools &amp; Frameworks" kind="fork" created="2015-08-24T05:36:53Z" upstream="taalmahret/chrome-connect" upstream-url="https://github.com/taalmahret/chrome-connect">
       <description>Chrome FTP/SSH Extension based on FireFTP and FireSSH</description>
     </repository>
@@ -1274,7 +1274,7 @@
     <repository name="ionic" url="https://github.com/bankonme/ionic" category="General Dev Tools &amp; Frameworks" kind="fork" created="2015-08-24T05:08:26Z" upstream="ionic-team/ionic-framework" upstream-url="https://github.com/ionic-team/ionic-framework" language="JavaScript">
       <description>Advanced HTML5 Mobile App Framework. A beautiful front-end framework for developing hybrid mobile apps in HTML5. Best friends with AngularJS.</description>
     </repository>
-    <repository name="jade-server" url="https://github.com/bankonme/jade-server" category="General Dev Tools &amp; Frameworks" kind="fork" created="2015-09-16T20:02:25Z" upstream="deleted" language="JavaScript">
+    <repository name="jade-server" url="https://github.com/bankonme/jade-server" category="General Dev Tools &amp; Frameworks" kind="fork" created="2015-09-16T20:02:25Z" upstream="ded/jade-server" upstream-url="https://github.com/ded/jade-server" forked-from-gone="studio666/jade-server" language="JavaScript">
       <description>a basic file server for jade</description>
     </repository>
     <repository name="jansson" url="https://github.com/bankonme/jansson" category="General Dev Tools &amp; Frameworks" kind="fork" created="2016-07-31T16:23:56Z" upstream="akheron/jansson" upstream-url="https://github.com/akheron/jansson" language="C">
@@ -1283,13 +1283,13 @@
     <repository name="javascript-style-guide" url="https://github.com/bankonme/javascript-style-guide" category="General Dev Tools &amp; Frameworks" kind="fork" created="2015-08-27T21:08:49Z" upstream="ripple/javascript-style-guide" upstream-url="https://github.com/ripple/javascript-style-guide" upstream-archived="true">
       <description>JavaScript Style Guide</description>
     </repository>
-    <repository name="motion" url="https://github.com/bankonme/motion" category="General Dev Tools &amp; Frameworks" kind="fork" created="2017-11-04T23:39:06Z" upstream="deleted" language="C">
+    <repository name="motion" url="https://github.com/bankonme/motion" category="General Dev Tools &amp; Frameworks" kind="fork" created="2017-11-04T23:39:06Z" upstream="Motion-Project/motion" upstream-url="https://github.com/Motion-Project/motion" forked-from-gone="xxxbsd/motion" language="C">
       <description>Motion, a software motion detector.</description>
     </repository>
     <repository name="node-torrent" url="https://github.com/bankonme/node-torrent" category="General Dev Tools &amp; Frameworks" kind="fork" created="2015-08-24T05:33:06Z" upstream="fent/node-torrent" upstream-url="https://github.com/fent/node-torrent" language="JavaScript">
       <description>Fully featured torrent reader, writer, and hash checker for node.</description>
     </repository>
-    <repository name="OpenCL-Headers" url="https://github.com/bankonme/OpenCL-Headers" category="General Dev Tools &amp; Frameworks" kind="fork" created="2016-04-14T04:06:07Z" upstream="deleted" language="C">
+    <repository name="OpenCL-Headers" url="https://github.com/bankonme/OpenCL-Headers" category="General Dev Tools &amp; Frameworks" kind="fork" created="2016-04-14T04:06:07Z" upstream="KhronosGroup/OpenCL-Headers" upstream-url="https://github.com/KhronosGroup/OpenCL-Headers" forked-from-gone="studio666/OpenCL-Headers" language="C">
       <description>Khronos OpenCL-Headers</description>
     </repository>
     <repository name="openface" url="https://github.com/bankonme/openface" category="General Dev Tools &amp; Frameworks" kind="fork" created="2015-10-27T08:04:04Z" upstream="eXcomm/openface" upstream-url="https://github.com/eXcomm/openface" language="Lua">

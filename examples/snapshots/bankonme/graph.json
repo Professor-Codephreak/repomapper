@@ -26,8 +26,9 @@
  },
  {
   "name": "LUKS",
-  "parent": "",
-  "parent_archived": false
+  "parent": "guardianproject/LUKS",
+  "parent_archived": true,
+  "via": "studio666/LUKS"
  },
  {
   "name": "cgminer",
@@ -61,8 +62,9 @@
  },
  {
   "name": "coinbase-php",
-  "parent": "",
-  "parent_archived": false
+  "parent": "coinbase/coinbase-php",
+  "parent_archived": true,
+  "via": "studio666/coinbase-php"
  },
  {
   "name": "stripe-php",
@@ -117,7 +119,8 @@
  {
   "name": "nodejs-client",
   "parent": "",
-  "parent_archived": false
+  "parent_archived": false,
+  "lost": "studio666/nodejs-client"
  },
  {
   "name": "oscommerce-plugin",
@@ -156,8 +159,9 @@
  },
  {
   "name": "cpuminer",
-  "parent": "",
-  "parent_archived": false
+  "parent": "jgarzik/cpuminer",
+  "parent_archived": true,
+  "via": "studio666/cpuminer"
  },
  {
   "name": "bitmask_client",
@@ -167,7 +171,8 @@
  {
   "name": "RedPhone",
   "parent": "",
-  "parent_archived": false
+  "parent_archived": false,
+  "lost": "signalapp/RedPhone"
  },
  {
   "name": "securedrop",
@@ -187,7 +192,8 @@
  {
   "name": "potcoin",
   "parent": "",
-  "parent_archived": false
+  "parent_archived": false,
+  "lost": "icryptic/potcoin"
  },
  {
   "name": "darkcoin",
@@ -427,7 +433,8 @@
  {
   "name": "My-Wallet-Android",
   "parent": "",
-  "parent_archived": false
+  "parent_archived": false,
+  "lost": "jamiepg1/My-Wallet-Android-1"
  },
  {
   "name": "bitcoin-wallet",
@@ -472,7 +479,8 @@
  {
   "name": "bitcointrezor.com",
   "parent": "",
-  "parent_archived": false
+  "parent_archived": false,
+  "lost": "jamiepg1/bitcointrezor.com"
  },
  {
   "name": "trezor.js",
@@ -532,7 +540,8 @@
  {
   "name": "mytrezor-android",
   "parent": "",
-  "parent_archived": false
+  "parent_archived": false,
+  "lost": "jamiepg1/mytrezor-android"
  },
  {
   "name": "cython-hidapi",
@@ -577,7 +586,8 @@
  {
   "name": "coinkite-python",
   "parent": "",
-  "parent_archived": false
+  "parent_archived": false,
+  "lost": "jamiepg1/coinkite-python"
  },
  {
   "name": "coinkite-javascript",
@@ -592,7 +602,8 @@
  {
   "name": "coinkite-angular",
   "parent": "",
-  "parent_archived": false
+  "parent_archived": false,
+  "lost": "jamiepg1/coinkite-angular"
  },
  {
   "name": "thermal_daemon",
@@ -677,7 +688,8 @@
  {
   "name": "Sharedcoin",
   "parent": "",
-  "parent_archived": false
+  "parent_archived": false,
+  "lost": "Sahibul/Sharedcoin"
  },
  {
   "name": "My-Wallet-Chrome-Extension",
@@ -741,8 +753,9 @@
  },
  {
   "name": "unindexed",
-  "parent": "",
-  "parent_archived": false
+  "parent": "mroth/unindexed",
+  "parent_archived": false,
+  "via": "studio666/unindexed"
  },
  {
   "name": "node-open-mining-portal",
@@ -776,8 +789,9 @@
  },
  {
   "name": "coinpunk",
-  "parent": "",
-  "parent_archived": false
+  "parent": "kyledrake/coinpunk",
+  "parent_archived": false,
+  "via": "studio666/coinpunk"
  },
  {
   "name": "sph-sgminer_x11mod",
@@ -942,7 +956,8 @@
  {
   "name": "gocoin-opencart",
   "parent": "",
-  "parent_archived": false
+  "parent_archived": false,
+  "lost": "jamiepg1/gocoin-opencart"
  },
  {
   "name": "gocoinbase",
@@ -1041,8 +1056,9 @@
  },
  {
   "name": "compiz",
-  "parent": "",
-  "parent_archived": false
+  "parent": "pld-linux/compiz",
+  "parent_archived": false,
+  "via": "studio666/compiz"
  },
  {
   "name": "gnome-shell-extensions",
@@ -1176,8 +1192,9 @@
  },
  {
   "name": "darkwallet",
-  "parent": "",
-  "parent_archived": false
+  "parent": "darkwallet/darkwallet",
+  "parent_archived": false,
+  "via": "studio666/darkwallet"
  },
  {
   "name": "aptly",
@@ -1186,8 +1203,9 @@
  },
  {
   "name": "CHIP-SDK",
-  "parent": "",
-  "parent_archived": false
+  "parent": "phoenhix/CHIP-SDK",
+  "parent_archived": false,
+  "via": "bankonmeOS/CHIP-SDK"
  },
  {
   "name": "freecoin",
@@ -1212,7 +1230,8 @@
  {
   "name": "live-magic",
   "parent": "",
-  "parent_archived": false
+  "parent_archived": false,
+  "lost": "studio666/live-magic"
  },
  {
   "name": "debian-live-with-luks",
@@ -1226,8 +1245,9 @@
  },
  {
   "name": "CustomDebian",
-  "parent": "",
-  "parent_archived": false
+  "parent": "Oros42/CustomDebian",
+  "parent_archived": false,
+  "via": "studio666/CustomDebian"
  },
  {
   "name": "livemixmaker",
@@ -1241,8 +1261,9 @@
  },
  {
   "name": "torouter-live",
-  "parent": "",
-  "parent_archived": false
+  "parent": "ffiiccuuss/torouter-live",
+  "parent_archived": false,
+  "via": "studio666/torouter-live"
  },
  {
   "name": "BitSafe",
@@ -1266,8 +1287,9 @@
  },
  {
   "name": "niix-linux",
-  "parent": "",
-  "parent_archived": false
+  "parent": "etony/niix-linux",
+  "parent_archived": false,
+  "via": "studio666/niix-linux"
  },
  {
   "name": "electrum-live-cd-amd64",
@@ -1276,8 +1298,9 @@
  },
  {
   "name": "tails-greeter",
-  "parent": "",
-  "parent_archived": false
+  "parent": "rescatux/tails-greeter",
+  "parent_archived": false,
+  "via": "studio666/tails-greeter"
  },
  {
   "name": "hacker-laptop",
@@ -1292,27 +1315,32 @@
  {
   "name": "live-installer-1",
   "parent": "",
-  "parent_archived": false
+  "parent_archived": false,
+  "lost": "studio666/live-installer-1"
  },
  {
   "name": "raspbian-live-build",
-  "parent": "",
-  "parent_archived": false
+  "parent": "simonpoole1/raspbian-live-build",
+  "parent_archived": false,
+  "via": "studio666/raspbian-live-build"
  },
  {
   "name": "openssh-wrapper",
-  "parent": "",
-  "parent_archived": false
+  "parent": "NetAngels/openssh-wrapper",
+  "parent_archived": false,
+  "via": "studio666/openssh-wrapper"
  },
  {
   "name": "openssh",
-  "parent": "",
-  "parent_archived": false
+  "parent": "pld-linux/openssh",
+  "parent_archived": false,
+  "via": "studio666/openssh"
  },
  {
   "name": "visiprint",
-  "parent": "",
-  "parent_archived": false
+  "parent": "andre-d/visiprint",
+  "parent_archived": false,
+  "via": "studio666/visiprint"
  },
  {
   "name": "Bitcoin-JavaScript-Miner",
@@ -1381,8 +1409,9 @@
  },
  {
   "name": "bitpay-c-keyutils",
-  "parent": "",
-  "parent_archived": false
+  "parent": "bitpay/bitpay-c-keyutils",
+  "parent_archived": false,
+  "via": "studio666/bitpay-c-keyutils"
  },
  {
   "name": "bitpay-python",
@@ -1431,18 +1460,21 @@
  },
  {
   "name": "cjdns",
-  "parent": "",
-  "parent_archived": false
+  "parent": "cjdelisle/cjdns",
+  "parent_archived": false,
+  "via": "studio666/cjdns"
  },
  {
   "name": "multipaper",
-  "parent": "",
-  "parent_archived": false
+  "parent": "maraoz/multipaper",
+  "parent_archived": false,
+  "via": "studio666/multipaper"
  },
  {
   "name": "cosign-old",
-  "parent": "",
-  "parent_archived": false
+  "parent": "jgarzik/txtool",
+  "parent_archived": true,
+  "via": "studio666/cosign-old"
  },
  {
   "name": "wally",
@@ -1531,8 +1563,9 @@
  },
  {
   "name": "secure-chat",
-  "parent": "",
-  "parent_archived": false
+  "parent": "dhs3000/secure-chat",
+  "parent_archived": true,
+  "via": "studio666/secure-chat"
  },
  {
   "name": "Websocket-Server",
@@ -1582,7 +1615,8 @@
  {
   "name": "OpenBazaar",
   "parent": "",
-  "parent_archived": false
+  "parent_archived": false,
+  "lost": "OpenBazaar/OpenBazaar"
  },
  {
   "name": "OpenBazaar-Server",
@@ -1916,8 +1950,9 @@
  },
  {
   "name": "jade-server",
-  "parent": "",
-  "parent_archived": false
+  "parent": "ded/jade-server",
+  "parent_archived": false,
+  "via": "studio666/jade-server"
  },
  {
   "name": "gpg4usb",
@@ -1931,8 +1966,9 @@
  },
  {
   "name": "dnscrypt-proxy",
-  "parent": "",
-  "parent_archived": false
+  "parent": "ginhom/dnscrypt-proxy",
+  "parent_archived": false,
+  "via": "studio666/dnscrypt-proxy"
  },
  {
   "name": "Potcoin-1",
@@ -1956,8 +1992,9 @@
  },
  {
   "name": "peatio",
-  "parent": "",
-  "parent_archived": false
+  "parent": "hpyhacking/peatio",
+  "parent_archived": false,
+  "via": "studio666/peatio"
  },
  {
   "name": "intersango",
@@ -2001,8 +2038,9 @@
  },
  {
   "name": "python-keepkey",
-  "parent": "",
-  "parent_archived": false
+  "parent": "keepkey/python-keepkey",
+  "parent_archived": false,
+  "via": "studio666/python-keepkey"
  },
  {
   "name": "udev-rules",
@@ -2066,13 +2104,15 @@
  },
  {
   "name": "letsencrypt",
-  "parent": "",
-  "parent_archived": false
+  "parent": "certbot/certbot",
+  "parent_archived": false,
+  "via": "studio666/letsencrypt"
  },
  {
   "name": "openpgpjs",
-  "parent": "",
-  "parent_archived": false
+  "parent": "openpgpjs/openpgpjs",
+  "parent_archived": false,
+  "via": "studio666/openpgpjs"
  },
  {
   "name": "bitcoinbook",
@@ -2091,8 +2131,9 @@
  },
  {
   "name": "bitid",
-  "parent": "",
-  "parent_archived": false
+  "parent": "bitid/bitid",
+  "parent_archived": false,
+  "via": "studio666/bitid"
  },
  {
   "name": "btcquote",
@@ -2101,8 +2142,9 @@
  },
  {
   "name": "electrum-dash",
-  "parent": "",
-  "parent_archived": false
+  "parent": "ibbtco/electrum-dash",
+  "parent_archived": false,
+  "via": "studio666/electrum-dash"
  },
  {
   "name": "cannabiscoin-inactive",
@@ -2111,43 +2153,51 @@
  },
  {
   "name": "OpenCL-Headers",
-  "parent": "",
-  "parent_archived": false
+  "parent": "KhronosGroup/OpenCL-Headers",
+  "parent_archived": false,
+  "via": "studio666/OpenCL-Headers"
  },
  {
   "name": "p2pool.org",
-  "parent": "",
-  "parent_archived": false
+  "parent": "Rav3nPL/p2pool.org",
+  "parent_archived": false,
+  "via": "studio666/p2pool.org"
  },
  {
   "name": "openssl",
-  "parent": "",
-  "parent_archived": false
+  "parent": "openssl/openssl",
+  "parent_archived": false,
+  "via": "studio666/openssl"
  },
  {
   "name": "cpuminer-multi",
-  "parent": "",
-  "parent_archived": false
+  "parent": "lucasjones/cpuminer-multi",
+  "parent_archived": false,
+  "via": "studio666/cpuminer-multi"
  },
  {
   "name": "cryptocap-api",
-  "parent": "",
-  "parent_archived": false
+  "parent": "cryptocap/cryptocap-api",
+  "parent_archived": false,
+  "via": "studio666/cryptocap-api"
  },
  {
   "name": "bitsquare",
-  "parent": "",
-  "parent_archived": false
+  "parent": "bisq-network/bisq",
+  "parent_archived": false,
+  "via": "studio666/bitsquare"
  },
  {
   "name": "Bitcoin-Address-Utility",
-  "parent": "",
-  "parent_archived": false
+  "parent": "casascius/Bitcoin-Address-Utility",
+  "parent_archived": false,
+  "via": "studio666/Bitcoin-Address-Utility"
  },
  {
   "name": "CoinCap.io",
-  "parent": "",
-  "parent_archived": false
+  "parent": "CoinCapDev/CoinCap.io",
+  "parent_archived": false,
+  "via": "studio666/CoinCap.io"
  },
  {
   "name": "monero-wallet-generator",
@@ -2196,8 +2246,9 @@
  },
  {
   "name": "bitcoin-abc",
-  "parent": "",
-  "parent_archived": false
+  "parent": "Bitcoin-ABC/bitcoin-abc",
+  "parent_archived": false,
+  "via": "bankon/bitcoin-abc"
  },
  {
   "name": "zenity",
@@ -2211,23 +2262,27 @@
  },
  {
   "name": "motion",
-  "parent": "",
-  "parent_archived": false
+  "parent": "Motion-Project/motion",
+  "parent_archived": false,
+  "via": "xxxbsd/motion"
  },
  {
   "name": "monero-gui",
-  "parent": "",
-  "parent_archived": false
+  "parent": "monero-project/monero-gui",
+  "parent_archived": false,
+  "via": "bank2bank/monero-gui"
  },
  {
   "name": "zfs",
-  "parent": "",
-  "parent_archived": false
+  "parent": "openzfs/zfs",
+  "parent_archived": false,
+  "via": "bkonme/zfs"
  },
  {
   "name": "lnwallet-atom",
   "parent": "",
-  "parent_archived": false
+  "parent_archived": false,
+  "lost": "bank2bank/lnwallet-atom"
  },
  {
   "name": "gradle",
@@ -2236,18 +2291,21 @@
  },
  {
   "name": "linuxdeploy",
-  "parent": "",
-  "parent_archived": false
+  "parent": "meefik/linuxdeploy",
+  "parent_archived": false,
+  "via": "codewhorehouse/linuxdeploy"
  },
  {
   "name": "yagna",
-  "parent": "",
-  "parent_archived": false
+  "parent": "somerandomusername73/yagna",
+  "parent_archived": false,
+  "via": "bank2bank/yagna"
  },
  {
   "name": "zksync",
-  "parent": "",
-  "parent_archived": false
+  "parent": "matter-labs/zksync",
+  "parent_archived": false,
+  "via": "bank2bank/zksync"
  },
  {
   "name": "quorum",

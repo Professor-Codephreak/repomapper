@@ -42,7 +42,7 @@ cd examples
 ```
 
 ```
-bankonme: 452 repositories, 23 original, 58 upstream deleted, 68 upstream archived, 1 blocked, 16 categories, frozen
+bankonme: 452 repositories, 23 original, 14 upstream deleted, 73 upstream archived, 1 blocked, 16 categories, frozen
 interplanetaryfilesystem: 77 repositories, 2 original, 0 upstream deleted, 13 upstream archived, 0 blocked, 10 categories, active
 PYTHAI: 40 repositories, 20 original, 0 upstream gone, 0 upstream archived, 0 blocked, 7 categories, active
 built site: index.html, bankonme.html, interplanetaryfilesystem.html, PYTHAI.html, bankon.xml, llms.txt, dapp.mjs, server.js
@@ -65,7 +65,7 @@ built site: index.html, bankonme.html, interplanetaryfilesystem.html, PYTHAI.htm
 
 A frozen archive: 452 repositories, 2014-04-15 to 2022-09-04, gathered as the source library of bankonmeOS.
 
-**Fetch** (about 13 API calls):
+**Fetch** (73 API calls, about three minutes in casual mode):
 
 ```bash
 ../repomapper.py fetch bankonme --out snapshots
@@ -73,8 +73,9 @@ A frozen archive: 452 repositories, 2014-04-15 to 2022-09-04, gathered as the so
 ```
 bankonme: Organization, 452 public repositories
 bankonme: 452 repositories listed
+bankonme: 58 forks of a repository that is gone: the original project remains for 44
 bankonme: cgminer-binaries is blocked since 2016-03-07
-bankonme: snapshot written to snapshots/bankonme (13 API calls)
+bankonme: snapshot written to snapshots/bankonme (73 API calls)
 ```
 
 repomapper noticed on its own that `cgminer-binaries` is listed by the REST API but missing from GraphQL,
@@ -101,7 +102,8 @@ with **patterns**: regular expressions tried in order against each repository's 
 `"repos"` pins exact names to a category, ahead of every pattern.
 
 **Result**: 16 categories; `bitcoinz` (2014-04-15 16:55:44 UTC) is the first repository and `quorum`
-(2022-09-04) the last; 58 forks have outlived their upstream.
+(2022-09-04) the last; 14 forks have outlived their upstream. Another 44 were forked from a copy that is
+gone, but the original project remains, and the map links to that.
 
 ## Example 2: interplanetaryfilesystem
 
@@ -251,7 +253,8 @@ Build as often as you edit: only `fetch` uses the network.
 
 Repository fields in the data: `n` name, `c` category, `d` description, `o` original, `u` upstream
 `owner/name`, `l` language, `cr` created date, `ts` created time, `p` last push, `s` stars,
-`b` date GitHub blocked it, `a` upstream archived. Hugging Face adds `t` type, `li` licence, `bm` base models,
+`b` date GitHub blocked it, `a` upstream archived, `v` the repository it was forked from when that one is gone (`u` is then
+the original project), `w` an upstream that is gone. Hugging Face adds `t` type, `li` licence, `bm` base models,
 `dl` downloads in the last 30 days, `g` gated, and `w`, the upstream a copy names that is gone or private (`true` when its
 card names none); there `l` is the task or SDK, `s` is likes and `p` the last change.
 
@@ -303,7 +306,7 @@ kept free needs the first three.
 ## Fetching gently
 
 Calls are few. **GitHub**: one REST call per 100 repositories, one GraphQL call per 100, one per repository GraphQL leaves
-out, and two for the account; bankonme's 452 repositories took 13. **Hugging Face**: one call per 100 models, datasets or
+out, one per fork whose parent is gone, and two for the account; bankonme's 452 repositories took 73. **Hugging Face**: one call per 100 models, datasets or
 Spaces, one or two for the account, and two per copy (its card and its upstream).
 
 Every call goes through one bottleneck, one at a time, never in parallel. `--mode` sets how hard it presses:
