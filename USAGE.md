@@ -232,9 +232,10 @@ Build as often as you edit: only `fetch` uses the network.
 | `summary` | One plain sentence for the hub card |
 | `intro`, `footer` | HTML for the page's header and footer |
 | `lead` | A file of HTML (relative to this config) shown under the page's header |
+| `layout` | `board` adds tabs, accordion panels, sorting and a kit to drag tools into, above the tiles. Give each category a `group`: the tab it goes under |
 | `source` | Where the map is kept, linked from the page, the XML and `llms.txt` |
 | `notes` | Extra lines for this account in `llms.txt` |
-| `categories` | In display order: `name`, and any of `pattern` (regex on the lower-cased name, then the description), `describe` (default `true`; `false` keeps the pattern off descriptions), `repos` (exact names, checked first; on Hugging Face also `type/name`) |
+| `categories` | In display order: `name`, and any of `pattern` (regex on the lower-cased name, then the description), `describe` (default `true`; `false` keeps the pattern off descriptions), `group` (its tab on a board), `repos` (exact names, checked first; on Hugging Face also `type/name`) |
 | `default_category` | Where an unmatched repository goes (default `Other`) |
 
 ## What a build writes
@@ -250,6 +251,7 @@ Build as often as you edit: only `fetch` uses the network.
 | `<xml>` | machines | Every catalogue as XML |
 | `data/<org>.json` | machines | One object per repository |
 | `data/<org>.js` | the pages | The same data as a script, for `file://` |
+| `board.js` | people | The board's script, when a map uses that layout |
 | `gfx/repomapper-logo.svg` | people | The repomapper logo, shown in the footer |
 | `dapp.mjs` | programs | ES module: `loadMap`, `loadAll`, `stats`, `repoURL`, `ORGS`, `SNAPSHOT` |
 | `<org>/REPOMAP.md`, `<org>/<org>-repomap.csv` | people | The map as Markdown and as a spreadsheet |

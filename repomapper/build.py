@@ -154,6 +154,9 @@ STACK = ("<script>new MutationObserver(()=>{for(const c of document.querySelecto
          "while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent"
          ".replace(/[↑↓]/g,'').trim()||''}}).observe(document,{childList:true,subtree:true})</script>")
 esc = html.escape
+BOARD = ('<section class="band" id="tools"><div class="in">\n<h2>The tools</h2>\n'
+         '<div id="board"></div>\n</div></section>\n')
+BOARD_JS = '\n<script src="board.js"></script>'
 THEME = '\n<link rel="stylesheet" href="theme.css">'
 LOGO = ('<a class="made" href="https://github.com/cryptoAGI/repomapper"><img src="gfx/repomapper-logo.svg" alt="repomapper" '
         'width="210" height="135" loading="lazy"></a>')
@@ -192,6 +195,7 @@ def menu(site, here, orgs):
 def org_page(site, cfg, rs, orgs, snapshot):
     org, key, host = cfg["org"], cfg["key"], HOSTS[cfg["host"]]
     hf = cfg["host"] == "huggingface"
+    board = cfg.get("layout") == "board"
     s = stats(rs)
     status = cfg["_status"]
     yrs = f"{s['first']['cr'][:4]} to {s['last']['cr'][:4]}"
@@ -208,7 +212,7 @@ def org_page(site, cfg, rs, orgs, snapshot):
 <p>{intro}</p>
 <div class="figs" id="figs"></div>
 </div></header>
-{cfg["_lead"]}<section class="band" id="stacks"><div class="in">
+{cfg["_lead"]}{BOARD if board else ""}<section class="band" id="stacks"><div class="in">
 <h2>The stacks</h2>
 <div class="key"><span><s class="o"></s>Original</span><span><s></s>Fork, upstream on {host['name']}</span><span id="key-a"><s class="a"></s>Fork, upstream archived</span><span id="key-g"><s class="g"></s>Fork, {"upstream gone, private or not named" if hf else "upstream deleted or blocked"}</span><span>Click a category to filter the catalogue below.</span></div>
 <div class="map" id="map"><p class="empty">Loading the repository list…</p></div>
@@ -228,7 +232,7 @@ def org_page(site, cfg, rs, orgs, snapshot):
 <footer class="band"><div class="in">{LOGO}{footer}<br>{state} Snapshot of the {host['name']} API taken {snapshot}. Data: <a href="data/{esc(key)}.json">data/{esc(key)}.json</a> · <a href="{esc(site['xml'])}">{esc(site['xml'])}</a> · <a href="llms.txt">llms.txt</a>. Made with repomapper.</div></footer>
 <div id="tip" role="tooltip"></div>
 <script src="data/{esc(key)}.js"></script>
-<script src="app.js"></script>
+<script src="app.js"></script>{BOARD_JS if board else ""}
 </body>
 </html>
 """
@@ -403,6 +407,15 @@ def types(rs):
     return ", ".join(f"{n[t]} {t}{'s' if n[t] != 1 else ''}" for t in ("model", "dataset", "space") if n[t])
 
 
+def groups(cfg, order):
+    """The board's tabs: the categories in use, under the "group" each one names."""
+    of = {c["name"]: c.get("group", "More") for c in cfg.get("categories", [])}
+    out = {}
+    for c in order:
+        out.setdefault(of.get(c, "More"), []).append(c)
+    return [{"name": g, "categories": cs} for g, cs in out.items()]
+
+
 def anchor(t):
     return re.sub(r"[^a-z0-9 -]", "", t.lower()).replace(" ", "-")
 
@@ -533,6 +546,8 @@ def build(site_path, out=None, log=print):
                 "status": cfg["_status"], "frozenSince": s["last"]["cr"] if cfg["_status"] == "frozen" else None,
                 "page": f"{key}.html", "data": f"data/{key}.json", "source": cfg.get("source", ""),
                 "repos": len(rs), "snapshot": snapshot}
+        if cfg.get("layout") == "board":
+            meta["groups"] = groups(cfg, orders[key])
         cfg["_meta"] = meta
         body = "[\n" + ",\n".join(json.dumps(x, ensure_ascii=False) for x in rs) + "\n]"
         with open(os.path.join(out, "data", f"{key}.json"), "w") as f:
@@ -546,7 +561,7 @@ def build(site_path, out=None, log=print):
 
     with open(os.path.join(out, "index.html"), "w") as f:
         f.write(hub_page(site, cfgs, snapshot))
-    for name in ("styled.css", "app.js", "server.js"):
+    for name in ("styled.css", "app.js", "server.js") + (("board.js",) if any(c.get("layout") == "board" for c in cfgs) else ()):
         shutil.copyfile(os.path.join(TEMPLATES, name), os.path.join(out, name))
     if site.get("theme"):
         shutil.copyfile(os.path.join(base, site["theme"]), os.path.join(out, "theme.css"))
