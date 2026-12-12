@@ -1,0 +1,69 @@
+{
+  "org": "PYTHAI",
+  "host": "huggingface",
+  "status": "active",
+  "summary": "PYTHAI on Hugging Face: the models, datasets and Spaces of mindX, bankML, browseML, drAIML and the agents, with pinned forks of open models.",
+  "intro": "Every public model, dataset and Space in <a href=\"https://huggingface.co/PYTHAI\">huggingface.co/PYTHAI</a>: mindX, bankML, browseML, drAIML and the agents, with pinned forks of open models. Tiles are repositories; orange tiles are its own.",
+  "footer": "Source: <a href=\"https://huggingface.co/PYTHAI\">huggingface.co/PYTHAI</a> · <a href=\"https://pythai.net\">pythai.net</a>.",
+  "notes": [
+    "A fork's upstream is read from its model card; base_model is kept apart, because it names what a model was trained from"
+  ],
+  "default_category": "Other",
+  "categories": [
+    {
+      "name": "mindX",
+      "repos": [
+        "mindX",
+        "mindXtrain",
+        "mindXtrain39",
+        "mindXascension",
+        "mindX-docs",
+        "mindX-audio",
+        "mindX-witness"
+      ]
+    },
+    {
+      "name": "Agents & improvement loops",
+      "repos": [
+        "model/SAVANTE",
+        "space/savante",
+        "savante-loop",
+        "jaimla-loop"
+      ]
+    },
+    {
+      "name": "bankML, browseML & delivery",
+      "repos": [
+        "bankml",
+        "bankML-UIF",
+        "browseML",
+        "minaiml",
+        "bankonos-images"
+      ]
+    },
+    {
+      "name": "drAIML",
+      "repos": [
+        "drAIML",
+        "drAIML-evidence"
+      ]
+    },
+    {
+      "name": "Voice & oracles",
+      "repos": [
+        "voaice",
+        "chronos-oracle-llm-tools"
+      ]
+    },
+    {
+      "name": "Forks: embeddings, ranking & forecasting",
+      "pattern": "^(bge|all-minilm|ms-marco|chronos-2).*-fork$",
+      "describe": false
+    },
+    {
+      "name": "Forks: language & multimodal models",
+      "pattern": "-fork$",
+      "describe": false
+    }
+  ]
+}

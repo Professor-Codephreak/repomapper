@@ -22,7 +22,7 @@ Rebuild it:
 
 ```bash
 cd codephreak
-../repomapper.py fetch Professor-Codephreak --out snapshots --pace 2   # optional: a new snapshot
+../repomapper.py fetch Professor-Codephreak --out snapshots   # optional: a new snapshot
 ../repomapper.py build site.json
 ../repomapper.py serve site
 ```

@@ -1,0 +1,122 @@
+[
+ {
+  "type": "model",
+  "name": "all-MiniLM-L6-v2-fork",
+  "parent": "sentence-transformers/all-MiniLM-L6-v2",
+  "parent_status": "found"
+ },
+ {
+  "type": "model",
+  "name": "bert-base-uncased-fork",
+  "parent": "google-bert/bert-base-uncased",
+  "parent_status": "found"
+ },
+ {
+  "type": "model",
+  "name": "bge-small-en-v1.5-fork",
+  "parent": "BAAI/bge-small-en-v1.5",
+  "parent_status": "found"
+ },
+ {
+  "type": "model",
+  "name": "Bonsai-8B-gguf-fork",
+  "parent": "prism-ml/Bonsai-8B-gguf",
+  "parent_status": "found"
+ },
+ {
+  "type": "model",
+  "name": "chronos-2-fork",
+  "parent": "autogluon/chronos-2",
+  "parent_status": "found"
+ },
+ {
+  "type": "model",
+  "name": "GLM-5.2-fork",
+  "parent": "zai-org/GLM-5.2",
+  "parent_status": "found"
+ },
+ {
+  "type": "model",
+  "name": "GLM-5.3-Flash-fork",
+  "parent": "zai-org/GLM-5.3-Flash",
+  "parent_status": "found"
+ },
+ {
+  "type": "model",
+  "name": "GLM-5.3-fork",
+  "parent": "zai-org/GLM-5.3",
+  "parent_status": "found"
+ },
+ {
+  "type": "model",
+  "name": "gpt2-fork",
+  "parent": "openai-community/gpt2",
+  "parent_status": "found"
+ },
+ {
+  "type": "model",
+  "name": "granite-4.2-30b-fork",
+  "parent": "ibm-granite/granite-4.2-30b",
+  "parent_status": "found"
+ },
+ {
+  "type": "model",
+  "name": "granite-4.2-3b-fork",
+  "parent": "ibm-granite/granite-4.2-3b",
+  "parent_status": "found"
+ },
+ {
+  "type": "model",
+  "name": "granite-4.2-8b-fork",
+  "parent": "ibm-granite/granite-4.2-8b",
+  "parent_status": "found"
+ },
+ {
+  "type": "model",
+  "name": "Kimi-K2.7-Code-fork",
+  "parent": "moonshotai/Kimi-K2.7-Code",
+  "parent_status": "found"
+ },
+ {
+  "type": "model",
+  "name": "Kimi-K3-fork",
+  "parent": "moonshotai/Kimi-K3",
+  "parent_status": "found"
+ },
+ {
+  "type": "model",
+  "name": "MiniMax-H3-fork",
+  "parent": "Comfy-Org/MiniMax-H3",
+  "parent_status": "found"
+ },
+ {
+  "type": "model",
+  "name": "ms-marco-MiniLM-L6-v2-fork",
+  "parent": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "parent_status": "found"
+ },
+ {
+  "type": "model",
+  "name": "Qwen3.8-2.4T-A95B-fork",
+  "parent": "Qwen/Qwen3.8-2.4T-A95B",
+  "parent_status": "found"
+ },
+ {
+  "type": "model",
+  "name": "Qwen3.8-27B-fork",
+  "parent": "Qwen/Qwen3.8-27B",
+  "parent_status": "found"
+ },
+ {
+  "type": "model",
+  "name": "Qwen3.8-Flash-Next-fork",
+  "parent": "Qwen/Qwen3.8-Flash-Next",
+  "parent_status": "found"
+ },
+ {
+  "type": "model",
+  "name": "Ternary-Bonsai-8B-gguf-fork",
+  "parent": "prism-ml/Ternary-Bonsai-8B-gguf",
+  "parent_status": "found"
+ }
+]

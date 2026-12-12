@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <codephreak snapshot="2026-12-12" generator="repomapper" source="GitHub REST and GraphQL APIs">
-  <organization login="Professor-Codephreak" url="https://github.com/Professor-Codephreak" status="active" repositories="109" original="34" forks="75" upstream-deleted="0" upstream-archived="4" blocked="0" first="2023-07-28T21:13:25Z" last="2026-12-12T02:43:27Z" page="Professor-Codephreak.html" created="2023-07-28" map="https://github.com/Professor-Codephreak/repomapper">
+  <organization login="Professor-Codephreak" host="github" url="https://github.com/Professor-Codephreak" status="active" repositories="109" original="34" forks="75" upstream-deleted="0" upstream-archived="4" blocked="0" first="2023-07-28T21:13:25Z" last="2026-12-12T02:43:27Z" page="Professor-Codephreak.html" created="2023-07-28" map="https://github.com/Professor-Codephreak/repomapper">
     <categories>
       <category name="Codephreak, aGLM &amp; mindX" repositories="20" />
       <category name="Coding agents &amp; developer tools" repositories="15" />

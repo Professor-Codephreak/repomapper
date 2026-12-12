@@ -10,12 +10,17 @@
 // Each repository: n name, c category, d description, o original (true) or fork, u upstream owner/name
 // (empty when deleted or blocked), l language, cr created (YYYY-MM-DD), ts created (UTC ISO time), p last push
 // (inherited from upstream for forks), s stars, b date GitHub blocked it, a upstream archived.
+// Hugging Face maps (meta.host === 'huggingface') add t type (model, dataset, space), li licence, bm base models,
+// dl downloads, g gated, w the upstream a copy names that is gone or private (true when its card names none);
+// there l is the task or SDK and s is likes.
 
 export const SNAPSHOT = "2026-12-12";
 
 export const ORGS = Object.freeze({
   "bankonme": {
     "login": "bankonme",
+    "host": "github",
+    "base": "https://github.com/",
     "url": "https://github.com/bankonme",
     "description": "bankon.me privacy, integrity and security for your personal banking information",
     "created": "2014-04-15",
@@ -29,6 +34,8 @@ export const ORGS = Object.freeze({
   },
   "interplanetaryfilesystem": {
     "login": "interplanetaryfilesystem",
+    "host": "github",
+    "base": "https://github.com/",
     "url": "https://github.com/interplanetaryfilesystem",
     "description": "IPFS development archive",
     "created": "2022-06-07",
@@ -38,6 +45,21 @@ export const ORGS = Object.freeze({
     "data": "data/interplanetaryfilesystem.json",
     "source": "https://github.com/cryptoAGI/interplanetaryfilesystem",
     "repos": 77,
+    "snapshot": "2026-12-12"
+  },
+  "PYTHAI": {
+    "login": "PYTHAI",
+    "host": "huggingface",
+    "base": "https://huggingface.co/",
+    "url": "https://huggingface.co/PYTHAI",
+    "description": "UIUX, augment, augmentation, blockchain, enhancement,knowledge,economy",
+    "created": "",
+    "status": "active",
+    "frozenSince": null,
+    "page": "PYTHAI.html",
+    "data": "data/PYTHAI.json",
+    "source": "",
+    "repos": 40,
     "snapshot": "2026-12-12"
   }
 });
@@ -52,7 +74,7 @@ async function readJSON(url) {
   return res.json();
 }
 
-/** Load one organization's map: { meta, repos }. */
+/** Load one account's map: { meta, repos }. */
 export async function loadMap(org) {
   const meta = ORGS[org];
   if (!meta) throw new Error(`unknown organization: ${org}; known: ${Object.keys(ORGS).join(', ')}`);
@@ -79,7 +101,7 @@ export function stats(repos) {
     repositories: repos.length,
     original: repos.filter((r) => r.o).length,
     forks: repos.filter((r) => !r.o).length,
-    upstreamDeleted: repos.filter((r) => !r.o && !r.u && !r.b).length,
+    upstreamDeleted: repos.filter((r) => !r.o && !r.u && !r.b && r.w !== true).length,
     upstreamArchived: repos.filter((r) => r.a).length,
     blocked: repos.filter((r) => r.b).length,
     years,
@@ -87,5 +109,8 @@ export function stats(repos) {
   };
 }
 
-/** The GitHub URL of a repository in an organization. */
-export const repoURL = (org, r) => `https://github.com/${org}/${r.n}`;
+/** The address of a repository of a map, on GitHub or Hugging Face. */
+export const repoURL = (org, r) => {
+  const { base = 'https://github.com/', login = org } = ORGS[org] || {};
+  return `${base}${{ dataset: 'datasets/', space: 'spaces/' }[r.t] || ''}${login}/${r.n}`;
+};

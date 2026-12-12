@@ -1,13 +1,14 @@
 {
   "title": "bankon repository maps",
-  "intro": "Complete maps of two GitHub organizations of the bankon estate, read from the GitHub API: every repository, its category, and the project it came from.",
-  "llms_summary": "Complete maps of two GitHub organizations of the bankon estate: bankonme (frozen), the source archive behind bankonmeOS and bankonOS, and interplanetaryfilesystem (IPFS development archive, active).",
+  "intro": "Complete maps of three accounts of the bankon estate: every repository, its category, and the project it came from. Two are GitHub organizations, read from the GitHub API; PYTHAI is on Hugging Face, read from the Hub API.",
+  "llms_summary": "Complete maps of three accounts of the bankon estate: bankonme (GitHub, frozen), the source archive behind bankonmeOS and bankonOS; interplanetaryfilesystem (GitHub, active), the IPFS development archive; and PYTHAI (Hugging Face, active), its models, datasets and Spaces.",
   "xml": "bankon.xml",
   "xml_root": "bankon",
   "snapshots": "snapshots",
   "out": "site",
   "orgs": [
     "bankonme/repomapper.json",
-    "interplanetaryfilesystem/repomapper.json"
+    "interplanetaryfilesystem/repomapper.json",
+    "PYTHAI/repomapper.json"
   ]
 }
