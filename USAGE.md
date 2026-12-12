@@ -19,6 +19,7 @@ The three examples below are real and included in this repository, snapshots and
 - [Configs](#configs)
 - [What a build writes](#what-a-build-writes)
 - [Using the output](#using-the-output)
+- [As a Python module](#as-a-python-module)
 - [Fetching gently](#fetching-gently)
 
 ## Requirements
@@ -245,7 +246,7 @@ Build as often as you edit: only `fetch` uses the network.
 | `data/<org>.json` | machines | One object per repository |
 | `data/<org>.js` | the pages | The same data as a script, for `file://` |
 | `gfx/repomapper-logo.svg` | people | The repomapper logo, shown in the footer |
-| `dapp.mjs` | programs | ES module: `loadMap`, `loadAll`, `stats`, `ORGS`, `SNAPSHOT` |
+| `dapp.mjs` | programs | ES module: `loadMap`, `loadAll`, `stats`, `repoURL`, `ORGS`, `SNAPSHOT` |
 | `<org>/REPOMAP.md`, `<org>/<org>-repomap.csv` | people | The map as Markdown and as a spreadsheet |
 
 Repository fields in the data: `n` name, `c` category, `d` description, `o` original, `u` upstream
@@ -268,6 +269,36 @@ console.log(meta.status, stats(repos));   // active { repositories: 77, original
 ```
 
 **Feed** it to machines: point them at `llms.txt` first; it names every other file.
+
+## As a Python module
+
+With the checkout on `PYTHONPATH`, the commands are also functions:
+
+| Function | Does |
+|---|---|
+| `repomapper.fetch.fetch(owner, out="snapshots", include_private=False, pace=None, log=print, mode="casual")` | Snapshot a GitHub account; returns the snapshot's folder |
+| `repomapper.hf.fetch(...)`, same arguments | Snapshot a Hugging Face account |
+| `repomapper.build.build(site_path, out=None, log=print)` | Build a site; returns its folder |
+
+`log` takes one line of text at a time: pass `lambda *a: None` for silence. A fetch that fails raises `RuntimeError`;
+its subclass `repomapper.pace.Throttled` means the host asked for a longer wait than the mode allows.
+
+The bottleneck works for any other API. Give it a function that makes one request and returns a `Reply`:
+
+```python
+from repomapper.pace import Bottleneck, Reply
+
+neck = Bottleneck("casual")
+
+def request():
+    res = my_client.get("/things")
+    return Reply(res.json(), res.status, throttled=res.status == 429)
+
+things = neck.call("things", request).value      # "things" names the rate limit the call counts against
+```
+
+`Reply` also takes `remaining`, `limit`, `reset_in` and `retry_after` (in seconds) when the host gives them; the share
+kept free needs the first three.
 
 ## Fetching gently
 

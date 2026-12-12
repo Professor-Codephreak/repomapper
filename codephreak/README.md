@@ -10,7 +10,7 @@ organizations and repositories, and its [page for this account](https://github.c
 | File | For | What it is |
 |---|---|---|
 | [REPOMAP.md](REPOMAP.md) | people | The map as Markdown: every repository, its category and its upstream |
-| [site/](site/) | people | The browsable map: `index.html`, `Professor-Codephreak.html`, `styled.css`, `app.js`; view with `node site/server.js` |
+| [site/](site/) | people | The browsable map: `index.html`, `Professor-Codephreak.html`, `styled.css`, `app.js` and the logo in `gfx/`; view with `node site/server.js` |
 | [site/llms.txt](site/llms.txt) | machines | The reference for machines |
 | [site/codephreak.xml](site/codephreak.xml) | machines | The catalogue as XML |
 | [site/dapp.mjs](site/dapp.mjs) | programs | ES module: `await loadMap('Professor-Codephreak')` |

@@ -23,7 +23,7 @@ category, a searchable catalogue, and the same map for machines and programs.
 
 | For | Files |
 |---|---|
-| people | `index.html` (hub) · `<org>.html` (one map each) · `styled.css` · `app.js` · `server.js` |
+| people | `index.html` (hub) · `<org>.html` (one map each) · `styled.css` · `app.js` · `gfx/` · `server.js` |
 | machines | `llms.txt` · an XML catalogue (e.g. `bankon.xml`) · `data/<org>.json` |
 | programs | `dapp.mjs`, an ES module for browsers and Node: `await loadMap('<org>')` |
 | documents | `<org>/REPOMAP.md` · `<org>/<org>-repomap.csv` |
@@ -48,7 +48,7 @@ fetch.fetch("Professor-Codephreak", out="snapshots", mode="casual")    # GitHub,
 build("site.json")                                                     # the maps, offline
 ```
 
-`repomapper.pace.Bottleneck` is the bottleneck on its own, for any other API.
+`repomapper.pace.Bottleneck` is the bottleneck on its own, for any other API. Reference: [USAGE.md](USAGE.md#as-a-python-module).
 
 ## Modes
 
