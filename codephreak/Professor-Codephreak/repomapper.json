@@ -1,0 +1,175 @@
+{
+  "org": "Professor-Codephreak",
+  "status": "active",
+  "summary": "Professor Codephreak's own repositories: aGLM, automind and mindX, the Jaimla and Faicey personas, voice and document readers, and the language-model, agent and blockchain projects they build on.",
+  "intro": "Every public repository of <a href=\"https://github.com/Professor-Codephreak\">github.com/Professor-Codephreak</a>: aGLM, automind and mindX, the Jaimla and Faicey personas, voice and document readers, and the language-model, agent and blockchain projects they build on. Tiles are repositories; orange tiles are Professor Codephreak's own.",
+  "footer": "Source: <a href=\"https://github.com/Professor-Codephreak\">github.com/Professor-Codephreak</a> · <a href=\"https://ai.pythai.net\">ai.pythai.net</a> · Map kept at <a href=\"https://github.com/Professor-Codephreak/repomapper\">github.com/Professor-Codephreak/repomapper</a>.",
+  "source": "https://github.com/Professor-Codephreak/repomapper",
+  "default_category": "Other",
+  "categories": [
+    {
+      "name": "Codephreak, aGLM & mindX",
+      "repos": [
+        "Professor-Codephreak",
+        "Professor-Codephreak-automagic",
+        "automind",
+        "memory",
+        "agi",
+        "feedme.md",
+        "blessed_are_the_bytes",
+        "DAIO",
+        "mindXtrain",
+        "gitmind",
+        "mindX-obsidian",
+        "orgmap",
+        "repomapper",
+        "prompt.prompt",
+        "parse-agent",
+        "contextual",
+        "curlllama",
+        "deeprage",
+        "DeepSeekRAGE",
+        "MULTAIR"
+      ]
+    },
+    {
+      "name": "Jaimla, Faicey & personas",
+      "repos": [
+        ".github",
+        ".jaimla",
+        "Jaimla",
+        "faicey",
+        "facerig",
+        "aivatar",
+        "text-generation-webui-extensions"
+      ]
+    },
+    {
+      "name": "Voice, audio & reading aloud",
+      "repos": [
+        "voaice",
+        "ataraxia",
+        "docsreader",
+        "docplayer",
+        "playdocs",
+        "elevenlabs-python",
+        "pyttsx3",
+        "pydub"
+      ]
+    },
+    {
+      "name": "LLM inference & training",
+      "repos": [
+        "llama",
+        "llama.cpp",
+        "llama2.c",
+        "llama-cpp-python",
+        "ollama",
+        "vllm",
+        "transformers",
+        "pytorch",
+        "AutoGPTQ",
+        "TensorRT",
+        "nsight-vscode-edition",
+        "CodeUp",
+        "cube"
+      ]
+    },
+    {
+      "name": "Agents, reasoning & interpretability",
+      "repos": [
+        "superagiToolKitBuilder",
+        "agentspeak-Py4J",
+        "AIML-2.1-Spec",
+        "gpbot",
+        "tree-of-thought-llm",
+        "MemGPT",
+        "llama_index",
+        "openhands-aci",
+        "automated-interpretability",
+        "summarize-from-feedback"
+      ]
+    },
+    {
+      "name": "Coding agents & developer tools",
+      "repos": [
+        "opencode",
+        "opencode-antigravity-auth",
+        "open-antigravity",
+        "antigravity-workspace-template",
+        "void",
+        "gradio",
+        "python-fire",
+        "python-dotenv",
+        "conda",
+        "FPreloader",
+        "textual-ui-example",
+        "xterm.js",
+        "progressbar",
+        "binarytotext",
+        "stablelib"
+      ]
+    },
+    {
+      "name": "Blockchain, tokens & governance",
+      "repos": [
+        "SoulBadger",
+        "NeuralNode",
+        "bitvector",
+        "S.M.A.I.R.T",
+        "GovernanceERC20",
+        "zodiac-module-bridge",
+        "nft_voting_tool",
+        "whitepaper",
+        "trustassets",
+        "wallet-utils",
+        "qubic-cli",
+        "moonbeam-docs",
+        "rainbow-chart"
+      ]
+    },
+    {
+      "name": "Obsidian & writing",
+      "repos": [
+        "obsidian-ollama",
+        "obsidian-skills",
+        "tiptap",
+        "ultimate-input-field"
+      ]
+    },
+    {
+      "name": "Security & secure shells",
+      "repos": [
+        "Tomb",
+        "gnutomb",
+        "firessh",
+        "ice"
+      ]
+    },
+    {
+      "name": "heads, the libre Linux",
+      "repos": [
+        "linux-heads",
+        "build-system",
+        "rootfs-overlay",
+        "amprolla",
+        "heads-keyring",
+        "tor-browser-bin",
+        "wmutils",
+        "libwm",
+        "web",
+        "talks",
+        "bugtracker"
+      ]
+    },
+    {
+      "name": "Interfaces, XR & visuals",
+      "repos": [
+        "matrix",
+        "BinaryClock",
+        "qrious",
+        "webxr-ar-module"
+      ]
+    }
+  ]
+}

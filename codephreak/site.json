@@ -1,0 +1,12 @@
+{
+  "title": "Professor Codephreak repository map",
+  "intro": "Every public repository Professor Codephreak owns on GitHub, its category, and the project it came from.",
+  "llms_summary": "A complete map of the public repositories owned by the GitHub user Professor-Codephreak (codephreak), creator of aGLM, automind and mindX.",
+  "xml": "codephreak.xml",
+  "xml_root": "codephreak",
+  "snapshots": "snapshots",
+  "out": "site",
+  "orgs": [
+    "Professor-Codephreak/repomapper.json"
+  ]
+}

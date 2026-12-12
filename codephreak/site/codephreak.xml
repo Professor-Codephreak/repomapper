@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<codephreak snapshot="2026-12-12" generator="repomapper" source="GitHub REST and GraphQL APIs">
+  <organization login="Professor-Codephreak" url="https://github.com/Professor-Codephreak" status="active" repositories="109" original="34" forks="75" upstream-deleted="0" upstream-archived="4" blocked="0" first="2023-07-28T21:13:25Z" last="2026-12-12T02:43:27Z" page="Professor-Codephreak.html" created="2023-07-28" map="https://github.com/Professor-Codephreak/repomapper">
+    <categories>
+      <category name="Codephreak, aGLM &amp; mindX" repositories="20" />
+      <category name="Coding agents &amp; developer tools" repositories="15" />
+      <category name="LLM inference &amp; training" repositories="13" />
+      <category name="Blockchain, tokens &amp; governance" repositories="13" />
+      <category name="heads, the libre Linux" repositories="11" />
+      <category name="Agents, reasoning &amp; interpretability" repositories="10" />
+      <category name="Voice, audio &amp; reading aloud" repositories="8" />
+      <category name="Jaimla, Faicey &amp; personas" repositories="7" />
+      <category name="Obsidian &amp; writing" repositories="4" />
+      <category name="Security &amp; secure shells" repositories="4" />
+      <category name="Interfaces, XR &amp; visuals" repositories="4" />
+    </categories>
+    <repository name="agi" url="https://github.com/Professor-Codephreak/agi" category="Codephreak, aGLM &amp; mindX" kind="fork" created="2024-06-30T22:44:02Z" upstream="openmindx/agi" upstream-url="https://github.com/openmindx/agi">
+      <description>autonomous general intelligence recursive generator</description>
+    </repository>
+    <repository name="automind" url="https://github.com/Professor-Codephreak/automind" category="Codephreak, aGLM &amp; mindX" kind="original" created="2023-08-12T21:41:06Z" language="Python">
+      <description>codephreak = memory.py + aglm.py + automind.py [codephreak automind has moved to codephreak automindx] https://github.com/pythaiml/automindx</description>
+    </repository>
+    <repository name="blessed_are_the_bytes" url="https://github.com/Professor-Codephreak/blessed_are_the_bytes" category="Codephreak, aGLM &amp; mindX" kind="original" created="2023-09-06T05:23:17Z">
+      <description>"In the name of the source, the byte, and the sacred algorithm, amen"</description>
+    </repository>
+    <repository name="contextual" url="https://github.com/Professor-Codephreak/contextual" category="Codephreak, aGLM &amp; mindX" kind="original" created="2024-11-04T00:35:46Z" language="Python">
+      <description>context aware textual based multi-modal multi-model terminal as utterance</description>
+    </repository>
+    <repository name="curlllama" url="https://github.com/Professor-Codephreak/curlllama" category="Codephreak, aGLM &amp; mindX" kind="original" created="2026-02-25T06:06:55Z" language="Shell">
+      <description>bash script to interact with a llama from curl</description>
+    </repository>
+    <repository name="DAIO" url="https://github.com/Professor-Codephreak/DAIO" category="Codephreak, aGLM &amp; mindX" kind="original" created="2026-02-15T09:10:28Z" language="Python">
+      <description>Decentralized Autonomous Intelligent Organization</description>
+    </repository>
+    <repository name="deeprage" url="https://github.com/Professor-Codephreak/deeprage" category="Codephreak, aGLM &amp; mindX" kind="fork" created="2025-02-07T23:12:55Z" upstream="GATERAGE/deepragetemplate" upstream-url="https://github.com/GATERAGE/deepragetemplate">
+      <description>RAGE local model or multi-model from api point of departure for deeprage</description>
+    </repository>
+    <repository name="DeepSeekRAGE" url="https://github.com/Professor-Codephreak/DeepSeekRAGE" category="Codephreak, aGLM &amp; mindX" kind="fork" created="2025-02-16T16:35:35Z" upstream="GATERAGE/DeepSeekRAGE" upstream-url="https://github.com/GATERAGE/DeepSeekRAGE" language="Python">
+      <description>Retrieval Augmented Generative Engine with DeepSeek RAGE ollama version</description>
+    </repository>
+    <repository name="feedme.md" url="https://github.com/Professor-Codephreak/feedme.md" category="Codephreak, aGLM &amp; mindX" kind="original" created="2023-11-05T09:22:57Z">
+      <description>manifest instantiation</description>
+    </repository>
+    <repository name="gitmind" url="https://github.com/Professor-Codephreak/gitmind" category="Codephreak, aGLM &amp; mindX" kind="original" created="2026-06-24T03:28:20Z" language="Python">
+      <description>Git state monitor + multi-source backup &amp; rollback for self-modifying systems. Records rollbacks/self-rollbacks; replicates the repo as git bundles to local/IPFS/Arweave. MIT, model-agnostic (GLM/Llama/Qwen/Claude).</description>
+    </repository>
+    <repository name="memory" url="https://github.com/Professor-Codephreak/memory" category="Codephreak, aGLM &amp; mindX" kind="fork" created="2023-08-13T02:28:12Z" upstream="AUTOMINDx/memory" upstream-url="https://github.com/AUTOMINDx/memory" language="Python">
+      <description>scripts to create long term memory contextual storage in for a language model</description>
+    </repository>
+    <repository name="mindX-obsidian" url="https://github.com/Professor-Codephreak/mindX-obsidian" category="Codephreak, aGLM &amp; mindX" kind="original" created="2026-09-16T20:26:06Z" language="TypeScript">
+      <description>Moved to openmindx/mindX-obsidian — mindX for Obsidian</description>
+    </repository>
+    <repository name="mindXtrain" url="https://github.com/Professor-Codephreak/mindXtrain" category="Codephreak, aGLM &amp; mindX" kind="original" created="2026-05-10T11:01:57Z" language="Python">
+      <description>Production training framework for AMD MI300X with 60-second AOT autotune. AMD x lablab.ai hackathon, May 4-10 2026 tested on CPU for coach and imprint from training in classroom</description>
+    </repository>
+    <repository name="MULTAIR" url="https://github.com/Professor-Codephreak/MULTAIR" category="Codephreak, aGLM &amp; mindX" kind="original" created="2025-02-28T20:11:01Z" language="JavaScript">
+      <description>Multipart Upload Layer Transfer Architecture for Intelligent Routing</description>
+    </repository>
+    <repository name="orgmap" url="https://github.com/Professor-Codephreak/orgmap" category="Codephreak, aGLM &amp; mindX" kind="original" created="2026-09-29T01:11:18Z" language="Python">
+      <description>The organizations and repositories of Professor Codephreak</description>
+    </repository>
+    <repository name="parse-agent" url="https://github.com/Professor-Codephreak/parse-agent" category="Codephreak, aGLM &amp; mindX" kind="original" created="2026-05-04T06:02:35Z" language="TypeScript">
+      <description>Exported from Caffeine project: parse.agent</description>
+    </repository>
+    <repository name="Professor-Codephreak" url="https://github.com/Professor-Codephreak/Professor-Codephreak" category="Codephreak, aGLM &amp; mindX" kind="original" created="2023-07-28T21:35:04Z">
+      <description>Config files for my GitHub profile.</description>
+    </repository>
+    <repository name="Professor-Codephreak-automagic" url="https://github.com/Professor-Codephreak/Professor-Codephreak-automagic" category="Codephreak, aGLM &amp; mindX" kind="original" created="2023-08-21T02:22:30Z" />
+    <repository name="prompt.prompt" url="https://github.com/Professor-Codephreak/prompt.prompt" category="Codephreak, aGLM &amp; mindX" kind="original" created="2025-04-02T22:47:48Z" language="Python">
+      <description>prompt.prompt prompt lanuage for .prompt .agent .action from rules.prompt</description>
+    </repository>
+    <repository name="repomapper" url="https://github.com/Professor-Codephreak/repomapper" category="Codephreak, aGLM &amp; mindX" kind="fork" created="2026-12-12T02:43:27Z" upstream="cryptoAGI/repomapper" upstream-url="https://github.com/cryptoAGI/repomapper">
+      <description>Map every repository of a GitHub organization or user: tiles by category, a searchable catalogue, llms.txt, XML and an ES module. Examples: bankonme, interplanetaryfilesystem</description>
+    </repository>
+    <repository name=".github" url="https://github.com/Professor-Codephreak/.github" category="Jaimla, Faicey &amp; personas" kind="fork" created="2024-01-31T21:13:07Z" upstream="Faicey/.github" upstream-url="https://github.com/Faicey/.github">
+      <description>development environment to create a Face for AI code-named Faicey</description>
+    </repository>
+    <repository name=".jaimla" url="https://github.com/Professor-Codephreak/.jaimla" category="Jaimla, Faicey &amp; personas" kind="fork" created="2024-01-31T21:22:52Z" upstream="Jaimla/.github" upstream-url="https://github.com/Jaimla/.github">
+      <description>Jaimla "I am the machine learning agent"</description>
+    </repository>
+    <repository name="aivatar" url="https://github.com/Professor-Codephreak/aivatar" category="Jaimla, Faicey &amp; personas" kind="original" created="2026-07-14T00:02:07Z" language="JavaScript">
+      <description>aivatar — the definitive .persona creation tool. A person's AI model that looks (faicey), speaks (voaice), rigs (facerig) and thinks. Earned fidelity tiers: basic / professional / scientific (realism + hyperrealism), with consent, custody chain and signed provenance.</description>
+    </repository>
+    <repository name="facerig" url="https://github.com/Professor-Codephreak/facerig" category="Jaimla, Faicey &amp; personas" kind="original" created="2026-07-17T04:32:39Z" language="TypeScript">
+      <description>facerig — the canonical wireframe FACE engine + Tauri rigging app. TypeScript, vendored three.js (no CDN), the Faice facet→FACE identity mapping. The RIG peer of faicey (face) and voaice (voice); composed by aivatar.</description>
+    </repository>
+    <repository name="faicey" url="https://github.com/Professor-Codephreak/faicey" category="Jaimla, Faicey &amp; personas" kind="original" created="2026-01-20T22:17:25Z" language="JavaScript">
+      <description>The face of AI</description>
+    </repository>
+    <repository name="Jaimla" url="https://github.com/Professor-Codephreak/Jaimla" category="Jaimla, Faicey &amp; personas" kind="original" created="2025-04-08T18:03:46Z">
+      <description>I am the machine learning agent</description>
+    </repository>
+    <repository name="text-generation-webui-extensions" url="https://github.com/Professor-Codephreak/text-generation-webui-extensions" category="Jaimla, Faicey &amp; personas" kind="fork" created="2024-01-31T21:24:12Z" upstream="Jaimla/text-generation-webui-extensions" upstream-url="https://github.com/Jaimla/text-generation-webui-extensions">
+      <description>text-generation-webui-extension long term memory</description>
+    </repository>
+    <repository name="ataraxia" url="https://github.com/Professor-Codephreak/ataraxia" category="Voice, audio &amp; reading aloud" kind="original" created="2026-01-19T06:14:09Z" language="TypeScript">
+      <description>audio book creation software voicey project voice to audiobook creation</description>
+    </repository>
+    <repository name="docplayer" url="https://github.com/Professor-Codephreak/docplayer" category="Voice, audio &amp; reading aloud" kind="original" created="2026-09-02T21:05:17Z" language="Python">
+      <description>Two players for reading a document aloud, by the same author under opposite constraints: mindX renders to .ogg on a service; the DeltaVerse reads the page in the browser with no backend at all. neural is the immutable reference and every other voice is a ratio of it.</description>
+    </repository>
+    <repository name="docsreader" url="https://github.com/Professor-Codephreak/docsreader" category="Voice, audio &amp; reading aloud" kind="original" created="2026-09-02T20:46:11Z" language="JavaScript">
+      <description>The mindX and DeltaVerse document readers — speak a page aloud and light the words as they go</description>
+    </repository>
+    <repository name="elevenlabs-python" url="https://github.com/Professor-Codephreak/elevenlabs-python" category="Voice, audio &amp; reading aloud" kind="fork" created="2023-07-28T21:13:25Z" upstream="elevenlabs/elevenlabs-python" upstream-url="https://github.com/elevenlabs/elevenlabs-python">
+      <description>The official Python API for ElevenLabs text-to-speech.</description>
+    </repository>
+    <repository name="playdocs" url="https://github.com/Professor-Codephreak/playdocs" category="Voice, audio &amp; reading aloud" kind="original" created="2026-09-03T23:56:22Z" language="JavaScript">
+      <description>An instrument with a document inside it: point it at any URL, hear it read in the DeltaVerse cast, and zoom the waveform to the individual sample the way Audacity does. Substrate ground and border, a DreamKnob deck that owns no state, and four declared scope states — it will not draw a voice that is not there.</description>
+    </repository>
+    <repository name="pydub" url="https://github.com/Professor-Codephreak/pydub" category="Voice, audio &amp; reading aloud" kind="fork" created="2023-07-30T22:47:42Z" upstream="jiaaro/pydub" upstream-url="https://github.com/jiaaro/pydub">
+      <description>Manipulate audio with a simple and easy high level interface</description>
+    </repository>
+    <repository name="pyttsx3" url="https://github.com/Professor-Codephreak/pyttsx3" category="Voice, audio &amp; reading aloud" kind="fork" created="2023-07-30T22:44:26Z" upstream="nateshmbhat/pyttsx3" upstream-url="https://github.com/nateshmbhat/pyttsx3">
+      <description>Offline Text To Speech synthesis for python</description>
+    </repository>
+    <repository name="voaice" url="https://github.com/Professor-Codephreak/voaice" category="Voice, audio &amp; reading aloud" kind="original" created="2026-07-13T23:34:54Z" language="JavaScript">
+      <description>voaice — the VOICE of an AI service. In-house DSP, 18-dp scientific + forensic voiceprints, non-destructive editor, quality-tiered WAV/OGG export, torch-free neural TTS + zero-shot cloning. Peer of faicey: together, aivatar.</description>
+    </repository>
+    <repository name="AutoGPTQ" url="https://github.com/Professor-Codephreak/AutoGPTQ" category="LLM inference &amp; training" kind="fork" created="2023-07-30T22:49:17Z" upstream="AutoGPTQ/AutoGPTQ" upstream-url="https://github.com/AutoGPTQ/AutoGPTQ" upstream-archived="true">
+      <description>An easy-to-use LLMs quantization package with user-friendly apis, based on GPTQ algorithm.</description>
+    </repository>
+    <repository name="CodeUp" url="https://github.com/Professor-Codephreak/CodeUp" category="LLM inference &amp; training" kind="fork" created="2023-08-02T20:53:46Z" upstream="juyongjiang/CodeUp" upstream-url="https://github.com/juyongjiang/CodeUp">
+      <description>CodeUp: A Multilingual Code Generation Llama2 Model with Parameter-Efficient Instruction-Tuning on a Single RTX 3090</description>
+    </repository>
+    <repository name="cube" url="https://github.com/Professor-Codephreak/cube" category="LLM inference &amp; training" kind="fork" created="2025-03-24T22:04:03Z" upstream="Roblox/cube" upstream-url="https://github.com/Roblox/cube">
+      <description>Roblox Foundation Model for 3D Intelligence</description>
+    </repository>
+    <repository name="llama" url="https://github.com/Professor-Codephreak/llama" category="LLM inference &amp; training" kind="fork" created="2023-07-30T22:50:29Z" upstream="meta-llama/llama" upstream-url="https://github.com/meta-llama/llama">
+      <description>Inference code for LLaMA models</description>
+    </repository>
+    <repository name="llama-cpp-python" url="https://github.com/Professor-Codephreak/llama-cpp-python" category="LLM inference &amp; training" kind="fork" created="2023-07-30T22:47:12Z" upstream="abetlen/llama-cpp-python" upstream-url="https://github.com/abetlen/llama-cpp-python">
+      <description>Python bindings for llama.cpp</description>
+    </repository>
+    <repository name="llama.cpp" url="https://github.com/Professor-Codephreak/llama.cpp" category="LLM inference &amp; training" kind="fork" created="2023-10-18T23:21:27Z" upstream="ggml-org/llama.cpp" upstream-url="https://github.com/ggml-org/llama.cpp">
+      <description>Port of Facebook's LLaMA model in C/C++</description>
+    </repository>
+    <repository name="llama2.c" url="https://github.com/Professor-Codephreak/llama2.c" category="LLM inference &amp; training" kind="fork" created="2023-08-17T18:12:21Z" upstream="ggerganov/llama2.c" upstream-url="https://github.com/ggerganov/llama2.c">
+      <description>Inference Llama 2 in one file of pure C</description>
+    </repository>
+    <repository name="nsight-vscode-edition" url="https://github.com/Professor-Codephreak/nsight-vscode-edition" category="LLM inference &amp; training" kind="fork" created="2024-02-02T19:53:06Z" upstream="NVIDIA/nsight-vscode-edition" upstream-url="https://github.com/NVIDIA/nsight-vscode-edition">
+      <description>A Visual Studio Code extension for building and debugging CUDA applications.</description>
+    </repository>
+    <repository name="ollama" url="https://github.com/Professor-Codephreak/ollama" category="LLM inference &amp; training" kind="fork" created="2024-09-14T22:14:22Z" upstream="ollama/ollama" upstream-url="https://github.com/ollama/ollama">
+      <description>run with Llama 3.1, Mistral, Gemma 2 and other custom models</description>
+    </repository>
+    <repository name="pytorch" url="https://github.com/Professor-Codephreak/pytorch" category="LLM inference &amp; training" kind="fork" created="2024-02-02T19:49:11Z" upstream="pytorch/pytorch" upstream-url="https://github.com/pytorch/pytorch">
+      <description>Tensors and Dynamic neural networks in Python with strong GPU acceleration</description>
+    </repository>
+    <repository name="TensorRT" url="https://github.com/Professor-Codephreak/TensorRT" category="LLM inference &amp; training" kind="fork" created="2023-07-31T00:06:34Z" upstream="NVIDIA/TensorRT" upstream-url="https://github.com/NVIDIA/TensorRT">
+      <description>NVIDIA® TensorRT™, an SDK for high-performance deep learning inference, includes a deep learning inference optimizer and runtime that delivers low latency and high throughput for inference applications.</description>
+    </repository>
+    <repository name="transformers" url="https://github.com/Professor-Codephreak/transformers" category="LLM inference &amp; training" kind="fork" created="2023-07-30T22:48:11Z" upstream="huggingface/transformers" upstream-url="https://github.com/huggingface/transformers">
+      <description>🤗 Transformers: State-of-the-art Machine Learning for Pytorch, TensorFlow, and JAX.</description>
+    </repository>
+    <repository name="vllm" url="https://github.com/Professor-Codephreak/vllm" category="LLM inference &amp; training" kind="fork" created="2026-03-31T22:19:18Z" upstream="AIONMCP/vllm" upstream-url="https://github.com/AIONMCP/vllm">
+      <description>A high-throughput and memory-efficient inference and serving engine for LLMs</description>
+    </repository>
+    <repository name="agentspeak-Py4J" url="https://github.com/Professor-Codephreak/agentspeak-Py4J" category="Agents, reasoning &amp; interpretability" kind="fork" created="2023-08-21T08:45:27Z" upstream="aindilis/jason" upstream-url="https://github.com/aindilis/jason">
+      <description>Jason is a fully-fledged interpreter for an extended version of AgentSpeak, a BDI agent-oriented logic programming language.</description>
+    </repository>
+    <repository name="AIML-2.1-Spec" url="https://github.com/Professor-Codephreak/AIML-2.1-Spec" category="Agents, reasoning &amp; interpretability" kind="fork" created="2023-08-12T04:52:07Z" upstream="webmindml/AIML-2.1-Spec" upstream-url="https://github.com/webmindml/AIML-2.1-Spec">
+      <description>The XML dialect called AIML was developed by Richard Wallace and a worldwide free software community between 1995 and 2002</description>
+    </repository>
+    <repository name="automated-interpretability" url="https://github.com/Professor-Codephreak/automated-interpretability" category="Agents, reasoning &amp; interpretability" kind="fork" created="2023-08-26T00:48:15Z" upstream="openai/automated-interpretability" upstream-url="https://github.com/openai/automated-interpretability" upstream-archived="true">
+      <description>neuron modelling for automated interpretability</description>
+    </repository>
+    <repository name="gpbot" url="https://github.com/Professor-Codephreak/gpbot" category="Agents, reasoning &amp; interpretability" kind="fork" created="2023-08-10T21:19:11Z" upstream="terrablue/gpbot" upstream-url="https://github.com/terrablue/gpbot">
+      <description>Great programmers bot</description>
+    </repository>
+    <repository name="llama_index" url="https://github.com/Professor-Codephreak/llama_index" category="Agents, reasoning &amp; interpretability" kind="fork" created="2024-09-14T22:16:22Z" upstream="run-llama/llama_index" upstream-url="https://github.com/run-llama/llama_index">
+      <description>LlamaIndex is the data framework for LLM applications</description>
+    </repository>
+    <repository name="MemGPT" url="https://github.com/Professor-Codephreak/MemGPT" category="Agents, reasoning &amp; interpretability" kind="fork" created="2023-10-21T16:39:16Z" upstream="letta-ai/letta" upstream-url="https://github.com/letta-ai/letta">
+      <description>Teaching LLMs memory management for unbounded context 📚🦙</description>
+    </repository>
+    <repository name="openhands-aci" url="https://github.com/Professor-Codephreak/openhands-aci" category="Agents, reasoning &amp; interpretability" kind="fork" created="2025-01-10T09:33:32Z" upstream="OpenHands/openhands-aci" upstream-url="https://github.com/OpenHands/openhands-aci" upstream-archived="true">
+      <description>Agent computer interface for AI software engineer.</description>
+    </repository>
+    <repository name="summarize-from-feedback" url="https://github.com/Professor-Codephreak/summarize-from-feedback" category="Agents, reasoning &amp; interpretability" kind="fork" created="2023-08-26T00:51:35Z" upstream="openai/summarize-from-feedback" upstream-url="https://github.com/openai/summarize-from-feedback" upstream-archived="true">
+      <description>Code for "Learning to summarize from human feedback"</description>
+    </repository>
+    <repository name="superagiToolKitBuilder" url="https://github.com/Professor-Codephreak/superagiToolKitBuilder" category="Agents, reasoning &amp; interpretability" kind="original" created="2023-08-21T05:18:58Z" language="Python" />
+    <repository name="tree-of-thought-llm" url="https://github.com/Professor-Codephreak/tree-of-thought-llm" category="Agents, reasoning &amp; interpretability" kind="fork" created="2023-08-17T18:11:01Z" upstream="princeton-nlp/tree-of-thought-llm" upstream-url="https://github.com/princeton-nlp/tree-of-thought-llm">
+      <description>Official Implementation of "Tree of Thoughts: Deliberate Problem Solving with Large Language Models"</description>
+    </repository>
+    <repository name="antigravity-workspace-template" url="https://github.com/Professor-Codephreak/antigravity-workspace-template" category="Coding agents &amp; developer tools" kind="fork" created="2026-01-19T08:43:30Z" upstream="study8677/repobrain" upstream-url="https://github.com/study8677/repobrain">
+      <description>🪐 The ultimate starter kit for Google Antigravity IDE. Optimized for Gemini 3 Agentic Workflows, "Deep Think" mode, and auto-configuring .cursorrules.</description>
+    </repository>
+    <repository name="binarytotext" url="https://github.com/Professor-Codephreak/binarytotext" category="Coding agents &amp; developer tools" kind="original" created="2025-01-18T09:20:49Z" language="JavaScript">
+      <description>Text ↔ binary converter: terminal UI (xterm.js) + Python CLIs. Companion to BinaryClock — live demo https://binaryclock.pythai.net</description>
+    </repository>
+    <repository name="conda" url="https://github.com/Professor-Codephreak/conda" category="Coding agents &amp; developer tools" kind="fork" created="2023-07-31T00:09:41Z" upstream="conda/conda" upstream-url="https://github.com/conda/conda">
+      <description>A system-level, binary package and environment manager running on all major operating systems and platforms.</description>
+    </repository>
+    <repository name="FPreloader" url="https://github.com/Professor-Codephreak/FPreloader" category="Coding agents &amp; developer tools" kind="fork" created="2023-08-06T18:15:45Z" upstream="FartyPants/FPreloader" upstream-url="https://github.com/FartyPants/FPreloader">
+      <description>Hard Reload oobabooga text WebUI extensions</description>
+    </repository>
+    <repository name="gradio" url="https://github.com/Professor-Codephreak/gradio" category="Coding agents &amp; developer tools" kind="fork" created="2023-07-30T22:28:39Z" upstream="gradio-app/gradio" upstream-url="https://github.com/gradio-app/gradio" language="Python">
+      <description>Design and Develop UIUX for your machine learning model using Python</description>
+    </repository>
+    <repository name="open-antigravity" url="https://github.com/Professor-Codephreak/open-antigravity" category="Coding agents &amp; developer tools" kind="fork" created="2026-01-19T08:42:10Z" upstream="ishandutta2007/Velocity" upstream-url="https://github.com/ishandutta2007/Velocity">
+      <description>👐opensource equivalent of google's antigravity</description>
+    </repository>
+    <repository name="opencode" url="https://github.com/Professor-Codephreak/opencode" category="Coding agents &amp; developer tools" kind="fork" created="2026-02-12T05:26:27Z" upstream="DeltaVML/opencode" upstream-url="https://github.com/DeltaVML/opencode">
+      <description>The open source coding agent,</description>
+    </repository>
+    <repository name="opencode-antigravity-auth" url="https://github.com/Professor-Codephreak/opencode-antigravity-auth" category="Coding agents &amp; developer tools" kind="fork" created="2026-01-19T08:38:35Z" upstream="tctinh/opencode-antigravity-auth" upstream-url="https://github.com/tctinh/opencode-antigravity-auth">
+      <description>Enable Opencode to authenticate against Antigravity (Google's IDE) via OAuth so you can use Antigravity rate limits and access models like gemini-3-pro and claude-opus-4-5-thinking with your Google credentials.</description>
+    </repository>
+    <repository name="progressbar" url="https://github.com/Professor-Codephreak/progressbar" category="Coding agents &amp; developer tools" kind="fork" created="2025-01-19T02:12:35Z" upstream="roddhjav/progressbar" upstream-url="https://github.com/roddhjav/progressbar">
+      <description>A pacman like progress bar in bash</description>
+    </repository>
+    <repository name="python-dotenv" url="https://github.com/Professor-Codephreak/python-dotenv" category="Coding agents &amp; developer tools" kind="fork" created="2023-07-30T22:26:58Z" upstream="theskumar/python-dotenv" upstream-url="https://github.com/theskumar/python-dotenv">
+      <description>Reads key-value pairs from a .env file and can set them as environment variables. It helps in developing applications following the 12-factor principles.</description>
+    </repository>
+    <repository name="python-fire" url="https://github.com/Professor-Codephreak/python-fire" category="Coding agents &amp; developer tools" kind="fork" created="2023-07-30T22:45:48Z" upstream="google/python-fire" upstream-url="https://github.com/google/python-fire">
+      <description>Python Fire is a library for automatically generating command line interfaces (CLIs) from absolutely any Python object.</description>
+    </repository>
+    <repository name="stablelib" url="https://github.com/Professor-Codephreak/stablelib" category="Coding agents &amp; developer tools" kind="fork" created="2026-02-12T04:55:12Z" upstream="StableLib/stablelib" upstream-url="https://github.com/StableLib/stablelib">
+      <description>A stable library of useful TypeScript/JavaScript code</description>
+    </repository>
+    <repository name="textual-ui-example" url="https://github.com/Professor-Codephreak/textual-ui-example" category="Coding agents &amp; developer tools" kind="fork" created="2024-10-18T06:34:47Z" upstream="Web3dGuy/textual-ui-example" upstream-url="https://github.com/Web3dGuy/textual-ui-example" />
+    <repository name="void" url="https://github.com/Professor-Codephreak/void" category="Coding agents &amp; developer tools" kind="fork" created="2024-09-19T20:09:10Z" upstream="voideditor/void" upstream-url="https://github.com/voideditor/void">
+      <description>void code completion editor for LLaMa</description>
+    </repository>
+    <repository name="xterm.js" url="https://github.com/Professor-Codephreak/xterm.js" category="Coding agents &amp; developer tools" kind="fork" created="2025-01-18T09:29:42Z" upstream="xtermjs/xterm.js" upstream-url="https://github.com/xtermjs/xterm.js">
+      <description>A terminal for the web</description>
+    </repository>
+    <repository name="bitvector" url="https://github.com/Professor-Codephreak/bitvector" category="Blockchain, tokens &amp; governance" kind="original" created="2025-07-14T02:57:30Z" language="Python">
+      <description>vector search the Bitcoin blockchain proof of concept</description>
+    </repository>
+    <repository name="GovernanceERC20" url="https://github.com/Professor-Codephreak/GovernanceERC20" category="Blockchain, tokens &amp; governance" kind="fork" created="2023-11-26T01:29:53Z" upstream="SekerDAO/GovernanceERC20" upstream-url="https://github.com/SekerDAO/GovernanceERC20">
+      <description>erc-20 goverenance GovernanceERC20</description>
+    </repository>
+    <repository name="moonbeam-docs" url="https://github.com/Professor-Codephreak/moonbeam-docs" category="Blockchain, tokens &amp; governance" kind="fork" created="2026-04-19T21:52:18Z" upstream="moonbeam-foundation/moonbeam-docs" upstream-url="https://github.com/moonbeam-foundation/moonbeam-docs">
+      <description>Documentation for the Moonbeam project</description>
+    </repository>
+    <repository name="NeuralNode" url="https://github.com/Professor-Codephreak/NeuralNode" category="Blockchain, tokens &amp; governance" kind="original" created="2025-07-03T07:52:02Z" language="Solidity">
+      <description>AI-generated social bubbles from on-chain interactions. Dynamic chat, media, and encrypted wallet-to-wallet communication in a sovereign protocol.</description>
+    </repository>
+    <repository name="nft_voting_tool" url="https://github.com/Professor-Codephreak/nft_voting_tool" category="Blockchain, tokens &amp; governance" kind="fork" created="2023-12-20T06:39:41Z" upstream="algorandfoundation/nft_voting_tool" upstream-url="https://github.com/algorandfoundation/nft_voting_tool">
+      <description>nft voting tool Algorand</description>
+    </repository>
+    <repository name="qubic-cli" url="https://github.com/Professor-Codephreak/qubic-cli" category="Blockchain, tokens &amp; governance" kind="fork" created="2025-07-05T04:23:10Z" upstream="qubic/qubic-cli" upstream-url="https://github.com/qubic/qubic-cli">
+      <description>An intermediate tool to communicate to qubic core node.</description>
+    </repository>
+    <repository name="rainbow-chart" url="https://github.com/Professor-Codephreak/rainbow-chart" category="Blockchain, tokens &amp; governance" kind="fork" created="2026-08-08T04:07:12Z" upstream="StephanAkkerman/bitcoin-rainbow-chart" upstream-url="https://github.com/StephanAkkerman/bitcoin-rainbow-chart" language="Python">
+      <description>The popular Bitcoin rainbow price chart open-sourced</description>
+    </repository>
+    <repository name="S.M.A.I.R.T" url="https://github.com/Professor-Codephreak/S.M.A.I.R.T" category="Blockchain, tokens &amp; governance" kind="fork" created="2024-08-09T23:13:26Z" upstream="solidml/presale-contract" upstream-url="https://github.com/solidml/presale-contract" language="Solidity">
+      <description>🚀 S.M.A.I.R.T</description>
+    </repository>
+    <repository name="SoulBadger" url="https://github.com/Professor-Codephreak/SoulBadger" category="Blockchain, tokens &amp; governance" kind="original" created="2025-01-09T23:10:13Z" language="Solidity">
+      <description>erc-5484 based soulbound NFT for creation of a non-transferable identity badge</description>
+    </repository>
+    <repository name="trustassets" url="https://github.com/Professor-Codephreak/trustassets" category="Blockchain, tokens &amp; governance" kind="fork" created="2023-10-26T03:50:50Z" upstream="trustwallet/assets" upstream-url="https://github.com/trustwallet/assets">
+      <description>A comprehensive, up-to-date collection of information about several thousand cryptocurrency tokens collected by trustwallet</description>
+    </repository>
+    <repository name="wallet-utils" url="https://github.com/Professor-Codephreak/wallet-utils" category="Blockchain, tokens &amp; governance" kind="fork" created="2023-11-21T06:42:12Z" upstream="unisat-wallet/wallet-utils-legacy" upstream-url="https://github.com/unisat-wallet/wallet-utils-legacy">
+      <description>unisat ordinal wallet utilities</description>
+    </repository>
+    <repository name="whitepaper" url="https://github.com/Professor-Codephreak/whitepaper" category="Blockchain, tokens &amp; governance" kind="fork" created="2024-08-30T18:48:08Z" upstream="DecentralBank/whitepaper" upstream-url="https://github.com/DecentralBank/whitepaper">
+      <description>Decentralized Banking White Paper and Specs</description>
+    </repository>
+    <repository name="zodiac-module-bridge" url="https://github.com/Professor-Codephreak/zodiac-module-bridge" category="Blockchain, tokens &amp; governance" kind="fork" created="2023-11-26T01:30:45Z" upstream="zodiaceco/zodiac-module-bridge" upstream-url="https://github.com/zodiaceco/zodiac-module-bridge">
+      <description>allows an address on one chain to control an avatar on another chain using an Arbitrary Message Bridge</description>
+    </repository>
+    <repository name="obsidian-ollama" url="https://github.com/Professor-Codephreak/obsidian-ollama" category="Obsidian &amp; writing" kind="fork" created="2023-12-19T22:30:19Z" upstream="hinterdupfinger/obsidian-ollama" upstream-url="https://github.com/hinterdupfinger/obsidian-ollama">
+      <description>obsidian ollama</description>
+    </repository>
+    <repository name="obsidian-skills" url="https://github.com/Professor-Codephreak/obsidian-skills" category="Obsidian &amp; writing" kind="fork" created="2026-01-12T06:24:25Z" upstream="obsidianmd/obsidian-skills" upstream-url="https://github.com/obsidianmd/obsidian-skills">
+      <description>give your Professor Codephreak Agent skills for Obsidian mind mapping</description>
+    </repository>
+    <repository name="tiptap" url="https://github.com/Professor-Codephreak/tiptap" category="Obsidian &amp; writing" kind="fork" created="2026-01-11T08:25:12Z" upstream="ueberdosis/tiptap" upstream-url="https://github.com/ueberdosis/tiptap">
+      <description>The headless rich text editor framework for web artisans.</description>
+    </repository>
+    <repository name="ultimate-input-field" url="https://github.com/Professor-Codephreak/ultimate-input-field" category="Obsidian &amp; writing" kind="original" created="2025-07-06T03:02:29Z" language="TypeScript">
+      <description>ultamite intput field</description>
+    </repository>
+    <repository name="firessh" url="https://github.com/Professor-Codephreak/firessh" category="Security &amp; secure shells" kind="fork" created="2026-06-12T23:40:55Z" upstream="mimecuvalo/firessh" upstream-url="https://github.com/mimecuvalo/firessh">
+      <description>free, cross-platform SSH terminal client for Firefox and Chrome</description>
+    </repository>
+    <repository name="gnutomb" url="https://github.com/Professor-Codephreak/gnutomb" category="Security &amp; secure shells" kind="original" created="2025-04-15T10:16:28Z" language="Python">
+      <description>tomb as a service based on the crypto undertaker project to provide a tomb as a service. this is not actually a tomb</description>
+    </repository>
+    <repository name="ice" url="https://github.com/Professor-Codephreak/ice" category="Security &amp; secure shells" kind="original" created="2026-07-04T01:01:44Z" language="Python">
+      <description>ICE — CPU/temperature + radio 'network wall' controller (GTK3). The wall between the network and the wallet.</description>
+    </repository>
+    <repository name="Tomb" url="https://github.com/Professor-Codephreak/Tomb" category="Security &amp; secure shells" kind="fork" created="2023-12-03T02:22:41Z" upstream="dyne/tomb" upstream-url="https://github.com/dyne/tomb">
+      <description>the Crypto Undertaker</description>
+    </repository>
+    <repository name="amprolla" url="https://github.com/Professor-Codephreak/amprolla" category="heads, the libre Linux" kind="fork" created="2026-03-20T11:36:34Z" upstream="headslive/amprolla" upstream-url="https://github.com/headslive/amprolla">
+      <description>repository merger for apt-based distros</description>
+    </repository>
+    <repository name="bugtracker" url="https://github.com/Professor-Codephreak/bugtracker" category="heads, the libre Linux" kind="fork" created="2026-03-20T11:36:28Z" upstream="headslive/bugtracker" upstream-url="https://github.com/headslive/bugtracker">
+      <description>heads' bugtracker</description>
+    </repository>
+    <repository name="build-system" url="https://github.com/Professor-Codephreak/build-system" category="heads, the libre Linux" kind="fork" created="2026-03-20T11:36:30Z" upstream="headslive/build-system" upstream-url="https://github.com/headslive/build-system">
+      <description>heads' build system</description>
+    </repository>
+    <repository name="heads-keyring" url="https://github.com/Professor-Codephreak/heads-keyring" category="heads, the libre Linux" kind="fork" created="2026-03-20T11:36:35Z" upstream="headslive/heads-keyring" upstream-url="https://github.com/headslive/heads-keyring">
+      <description>heads developers keyring</description>
+    </repository>
+    <repository name="libwm" url="https://github.com/Professor-Codephreak/libwm" category="heads, the libre Linux" kind="fork" created="2026-03-20T11:36:37Z" upstream="headslive/libwm" upstream-url="https://github.com/headslive/libwm">
+      <description>A small library for X windows manipulation</description>
+    </repository>
+    <repository name="linux-heads" url="https://github.com/Professor-Codephreak/linux-heads" category="heads, the libre Linux" kind="fork" created="2026-03-20T11:36:40Z" upstream="headslive/linux-heads" upstream-url="https://github.com/headslive/linux-heads">
+      <description>Linux kernel packaging</description>
+    </repository>
+    <repository name="rootfs-overlay" url="https://github.com/Professor-Codephreak/rootfs-overlay" category="heads, the libre Linux" kind="fork" created="2026-03-20T11:36:32Z" upstream="headslive/rootfs-overlay" upstream-url="https://github.com/headslive/rootfs-overlay">
+      <description>heads' rootfs overlay</description>
+    </repository>
+    <repository name="talks" url="https://github.com/Professor-Codephreak/talks" category="heads, the libre Linux" kind="fork" created="2026-03-20T11:36:33Z" upstream="headslive/talks" upstream-url="https://github.com/headslive/talks">
+      <description>heads' workshop/talk resources</description>
+    </repository>
+    <repository name="tor-browser-bin" url="https://github.com/Professor-Codephreak/tor-browser-bin" category="heads, the libre Linux" kind="fork" created="2026-03-20T11:36:39Z" upstream="headslive/tor-browser-bin" upstream-url="https://github.com/headslive/tor-browser-bin">
+      <description>Binary packaing for the Tor Browser</description>
+    </repository>
+    <repository name="web" url="https://github.com/Professor-Codephreak/web" category="heads, the libre Linux" kind="fork" created="2026-03-20T11:36:29Z" upstream="headslive/web" upstream-url="https://github.com/headslive/web">
+      <description>heads' website (https://heads.dyne.org)</description>
+    </repository>
+    <repository name="wmutils" url="https://github.com/Professor-Codephreak/wmutils" category="heads, the libre Linux" kind="fork" created="2026-03-20T11:36:36Z" upstream="headslive/wmutils" upstream-url="https://github.com/headslive/wmutils">
+      <description>Set of window manipulation tools</description>
+    </repository>
+    <repository name="BinaryClock" url="https://github.com/Professor-Codephreak/BinaryClock" category="Interfaces, XR &amp; visuals" kind="original" created="2025-04-02T20:16:05Z" language="JavaScript">
+      <description>3D binary clock + text↔binary converter as self-contained Web Components — no build, no dependencies. Live: https://binaryclock.pythai.net</description>
+    </repository>
+    <repository name="matrix" url="https://github.com/Professor-Codephreak/matrix" category="Interfaces, XR &amp; visuals" kind="original" created="2026-06-01T05:55:13Z" language="TypeScript">
+      <description>A standalone WebGL Matrix digital-rain entry experience</description>
+    </repository>
+    <repository name="qrious" url="https://github.com/Professor-Codephreak/qrious" category="Interfaces, XR &amp; visuals" kind="fork" created="2023-08-03T05:43:43Z" upstream="airmrcr/qrious" upstream-url="https://github.com/airmrcr/qrious">
+      <description>Pure JavaScript library for QR code generation using canvas</description>
+    </repository>
+    <repository name="webxr-ar-module" url="https://github.com/Professor-Codephreak/webxr-ar-module" category="Interfaces, XR &amp; visuals" kind="fork" created="2026-06-10T23:52:39Z" upstream="deltav-deltaverse/webxr-ar-module" upstream-url="https://github.com/deltav-deltaverse/webxr-ar-module">
+      <description>Repository for the WebXR Augmented Reality Module</description>
+    </repository>
+  </organization>
+</codephreak>

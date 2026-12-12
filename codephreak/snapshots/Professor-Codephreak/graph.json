@@ -1,0 +1,547 @@
+[
+ {
+  "name": "elevenlabs-python",
+  "parent": "elevenlabs/elevenlabs-python",
+  "parent_archived": false
+ },
+ {
+  "name": "Professor-Codephreak",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "python-dotenv",
+  "parent": "theskumar/python-dotenv",
+  "parent_archived": false
+ },
+ {
+  "name": "gradio",
+  "parent": "gradio-app/gradio",
+  "parent_archived": false
+ },
+ {
+  "name": "pyttsx3",
+  "parent": "nateshmbhat/pyttsx3",
+  "parent_archived": false
+ },
+ {
+  "name": "python-fire",
+  "parent": "google/python-fire",
+  "parent_archived": false
+ },
+ {
+  "name": "llama-cpp-python",
+  "parent": "abetlen/llama-cpp-python",
+  "parent_archived": false
+ },
+ {
+  "name": "pydub",
+  "parent": "jiaaro/pydub",
+  "parent_archived": false
+ },
+ {
+  "name": "transformers",
+  "parent": "huggingface/transformers",
+  "parent_archived": false
+ },
+ {
+  "name": "AutoGPTQ",
+  "parent": "AutoGPTQ/AutoGPTQ",
+  "parent_archived": true
+ },
+ {
+  "name": "llama",
+  "parent": "meta-llama/llama",
+  "parent_archived": false
+ },
+ {
+  "name": "TensorRT",
+  "parent": "NVIDIA/TensorRT",
+  "parent_archived": false
+ },
+ {
+  "name": "conda",
+  "parent": "conda/conda",
+  "parent_archived": false
+ },
+ {
+  "name": "CodeUp",
+  "parent": "juyongjiang/CodeUp",
+  "parent_archived": false
+ },
+ {
+  "name": "qrious",
+  "parent": "airmrcr/qrious",
+  "parent_archived": false
+ },
+ {
+  "name": "FPreloader",
+  "parent": "FartyPants/FPreloader",
+  "parent_archived": false
+ },
+ {
+  "name": "gpbot",
+  "parent": "terrablue/gpbot",
+  "parent_archived": false
+ },
+ {
+  "name": "AIML-2.1-Spec",
+  "parent": "webmindml/AIML-2.1-Spec",
+  "parent_archived": false
+ },
+ {
+  "name": "automind",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "memory",
+  "parent": "AUTOMINDx/memory",
+  "parent_archived": false
+ },
+ {
+  "name": "tree-of-thought-llm",
+  "parent": "princeton-nlp/tree-of-thought-llm",
+  "parent_archived": false
+ },
+ {
+  "name": "llama2.c",
+  "parent": "ggerganov/llama2.c",
+  "parent_archived": false
+ },
+ {
+  "name": "Professor-Codephreak-automagic",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "superagiToolKitBuilder",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "agentspeak-Py4J",
+  "parent": "aindilis/jason",
+  "parent_archived": false
+ },
+ {
+  "name": "automated-interpretability",
+  "parent": "openai/automated-interpretability",
+  "parent_archived": true
+ },
+ {
+  "name": "summarize-from-feedback",
+  "parent": "openai/summarize-from-feedback",
+  "parent_archived": true
+ },
+ {
+  "name": "blessed_are_the_bytes",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "llama.cpp",
+  "parent": "ggml-org/llama.cpp",
+  "parent_archived": false
+ },
+ {
+  "name": "MemGPT",
+  "parent": "letta-ai/letta",
+  "parent_archived": false
+ },
+ {
+  "name": "trustassets",
+  "parent": "trustwallet/assets",
+  "parent_archived": false
+ },
+ {
+  "name": "feedme.md",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "wallet-utils",
+  "parent": "unisat-wallet/wallet-utils-legacy",
+  "parent_archived": false
+ },
+ {
+  "name": "GovernanceERC20",
+  "parent": "SekerDAO/GovernanceERC20",
+  "parent_archived": false
+ },
+ {
+  "name": "zodiac-module-bridge",
+  "parent": "zodiaceco/zodiac-module-bridge",
+  "parent_archived": false
+ },
+ {
+  "name": "Tomb",
+  "parent": "dyne/tomb",
+  "parent_archived": false
+ },
+ {
+  "name": "obsidian-ollama",
+  "parent": "hinterdupfinger/obsidian-ollama",
+  "parent_archived": false
+ },
+ {
+  "name": "nft_voting_tool",
+  "parent": "algorandfoundation/nft_voting_tool",
+  "parent_archived": false
+ },
+ {
+  "name": ".github",
+  "parent": "Faicey/.github",
+  "parent_archived": false
+ },
+ {
+  "name": ".jaimla",
+  "parent": "Jaimla/.github",
+  "parent_archived": false
+ },
+ {
+  "name": "text-generation-webui-extensions",
+  "parent": "Jaimla/text-generation-webui-extensions",
+  "parent_archived": false
+ },
+ {
+  "name": "pytorch",
+  "parent": "pytorch/pytorch",
+  "parent_archived": false
+ },
+ {
+  "name": "nsight-vscode-edition",
+  "parent": "NVIDIA/nsight-vscode-edition",
+  "parent_archived": false
+ },
+ {
+  "name": "agi",
+  "parent": "openmindx/agi",
+  "parent_archived": false
+ },
+ {
+  "name": "S.M.A.I.R.T",
+  "parent": "solidml/presale-contract",
+  "parent_archived": false
+ },
+ {
+  "name": "whitepaper",
+  "parent": "DecentralBank/whitepaper",
+  "parent_archived": false
+ },
+ {
+  "name": "ollama",
+  "parent": "ollama/ollama",
+  "parent_archived": false
+ },
+ {
+  "name": "llama_index",
+  "parent": "run-llama/llama_index",
+  "parent_archived": false
+ },
+ {
+  "name": "void",
+  "parent": "voideditor/void",
+  "parent_archived": false
+ },
+ {
+  "name": "textual-ui-example",
+  "parent": "Web3dGuy/textual-ui-example",
+  "parent_archived": false
+ },
+ {
+  "name": "contextual",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "SoulBadger",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "openhands-aci",
+  "parent": "OpenHands/openhands-aci",
+  "parent_archived": true
+ },
+ {
+  "name": "binarytotext",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "xterm.js",
+  "parent": "xtermjs/xterm.js",
+  "parent_archived": false
+ },
+ {
+  "name": "progressbar",
+  "parent": "roddhjav/progressbar",
+  "parent_archived": false
+ },
+ {
+  "name": "deeprage",
+  "parent": "GATERAGE/deepragetemplate",
+  "parent_archived": false
+ },
+ {
+  "name": "DeepSeekRAGE",
+  "parent": "GATERAGE/DeepSeekRAGE",
+  "parent_archived": false
+ },
+ {
+  "name": "MULTAIR",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "cube",
+  "parent": "Roblox/cube",
+  "parent_archived": false
+ },
+ {
+  "name": "BinaryClock",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "prompt.prompt",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "Jaimla",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "gnutomb",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "NeuralNode",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "qubic-cli",
+  "parent": "qubic/qubic-cli",
+  "parent_archived": false
+ },
+ {
+  "name": "ultimate-input-field",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "bitvector",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "tiptap",
+  "parent": "ueberdosis/tiptap",
+  "parent_archived": false
+ },
+ {
+  "name": "obsidian-skills",
+  "parent": "obsidianmd/obsidian-skills",
+  "parent_archived": false
+ },
+ {
+  "name": "ataraxia",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "opencode-antigravity-auth",
+  "parent": "tctinh/opencode-antigravity-auth",
+  "parent_archived": false
+ },
+ {
+  "name": "open-antigravity",
+  "parent": "ishandutta2007/Velocity",
+  "parent_archived": false
+ },
+ {
+  "name": "antigravity-workspace-template",
+  "parent": "study8677/repobrain",
+  "parent_archived": false
+ },
+ {
+  "name": "faicey",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "stablelib",
+  "parent": "StableLib/stablelib",
+  "parent_archived": false
+ },
+ {
+  "name": "opencode",
+  "parent": "DeltaVML/opencode",
+  "parent_archived": false
+ },
+ {
+  "name": "DAIO",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "curlllama",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "bugtracker",
+  "parent": "headslive/bugtracker",
+  "parent_archived": false
+ },
+ {
+  "name": "web",
+  "parent": "headslive/web",
+  "parent_archived": false
+ },
+ {
+  "name": "build-system",
+  "parent": "headslive/build-system",
+  "parent_archived": false
+ },
+ {
+  "name": "rootfs-overlay",
+  "parent": "headslive/rootfs-overlay",
+  "parent_archived": false
+ },
+ {
+  "name": "talks",
+  "parent": "headslive/talks",
+  "parent_archived": false
+ },
+ {
+  "name": "amprolla",
+  "parent": "headslive/amprolla",
+  "parent_archived": false
+ },
+ {
+  "name": "heads-keyring",
+  "parent": "headslive/heads-keyring",
+  "parent_archived": false
+ },
+ {
+  "name": "wmutils",
+  "parent": "headslive/wmutils",
+  "parent_archived": false
+ },
+ {
+  "name": "libwm",
+  "parent": "headslive/libwm",
+  "parent_archived": false
+ },
+ {
+  "name": "tor-browser-bin",
+  "parent": "headslive/tor-browser-bin",
+  "parent_archived": false
+ },
+ {
+  "name": "linux-heads",
+  "parent": "headslive/linux-heads",
+  "parent_archived": false
+ },
+ {
+  "name": "vllm",
+  "parent": "AIONMCP/vllm",
+  "parent_archived": false
+ },
+ {
+  "name": "moonbeam-docs",
+  "parent": "moonbeam-foundation/moonbeam-docs",
+  "parent_archived": false
+ },
+ {
+  "name": "parse-agent",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "mindXtrain",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "matrix",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "webxr-ar-module",
+  "parent": "deltav-deltaverse/webxr-ar-module",
+  "parent_archived": false
+ },
+ {
+  "name": "firessh",
+  "parent": "mimecuvalo/firessh",
+  "parent_archived": false
+ },
+ {
+  "name": "gitmind",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "ice",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "voaice",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "aivatar",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "facerig",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "rainbow-chart",
+  "parent": "StephanAkkerman/bitcoin-rainbow-chart",
+  "parent_archived": false
+ },
+ {
+  "name": "docsreader",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "docplayer",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "playdocs",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "mindX-obsidian",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "orgmap",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "repomapper",
+  "parent": "cryptoAGI/repomapper",
+  "parent_archived": false
+ }
+]
