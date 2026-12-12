@@ -4,4 +4,4 @@ Snapshot an account from the GitHub or Hugging Face API (fetch), then build a ma
 styled.css, app.js), for machines (llms.txt, an XML catalogue, data/*.json) and for programs (dapp.mjs),
 with server.js to view it. Python standard library only; fetching from GitHub uses the gh CLI.
 """
-__version__ = "0.2.1"
+__version__ = "0.3.0"

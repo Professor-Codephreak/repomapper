@@ -217,6 +217,8 @@ Build as often as you edit: only `fetch` uses the network.
 | `xml_root` | `repomap` | Root element of the XML catalogue |
 | `snapshots` | `snapshots` | Where `fetch` wrote the snapshots |
 | `out` | `site` | Output folder (`build --out` overrides it) |
+| `theme` | | A stylesheet of your own, loaded after `styled.css` (written as `theme.css`) |
+| `lead` | | A file of HTML shown under the hub's header |
 | `orgs` | | The org configs, in menu order |
 
 **Org config**:
@@ -229,6 +231,7 @@ Build as often as you edit: only `fetch` uses the network.
 | `status` | `frozen`, `active`, or `auto` (frozen when nothing was created in two years) |
 | `summary` | One plain sentence for the hub card |
 | `intro`, `footer` | HTML for the page's header and footer |
+| `lead` | A file of HTML (relative to this config) shown under the page's header |
 | `source` | Where the map is kept, linked from the page, the XML and `llms.txt` |
 | `notes` | Extra lines for this account in `llms.txt` |
 | `categories` | In display order: `name`, and any of `pattern` (regex on the lower-cased name, then the description), `describe` (default `true`; `false` keeps the pattern off descriptions), `repos` (exact names, checked first; on Hugging Face also `type/name`) |
