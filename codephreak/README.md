@@ -4,6 +4,9 @@ Every public repository owned by [github.com/Professor-Codephreak](https://githu
 mapped with [repomapper](../README.md): **109 repositories, 34 original and 75 forks**, in 11 categories.
 Snapshot taken 2026-12-12 (UTC).
 
+See also [orgmap](https://github.com/Professor-Codephreak/orgmap), the map of all of Professor Codephreak's
+organizations and repositories, and its [page for this account](https://github.com/Professor-Codephreak/orgmap/blob/main/map/professor-codephreak.md).
+
 | File | For | What it is |
 |---|---|---|
 | [REPOMAP.md](REPOMAP.md) | people | The map as Markdown: every repository, its category and its upstream |

@@ -3,6 +3,9 @@
 > **Professor Codephreak's version**, forked from [cryptoAGI/repomapper](https://github.com/cryptoAGI/repomapper).
 > It carries the map of [github.com/Professor-Codephreak](https://github.com/Professor-Codephreak): 109 public
 > repositories, 34 of them original. → **[codephreak/](codephreak/README.md)** · [REPOMAP.md](codephreak/REPOMAP.md)
+>
+> For the organizations as well as the account, see **[orgmap](https://github.com/Professor-Codephreak/orgmap)**,
+> the map of all of Professor Codephreak's organizations and repositories.
 
 **Map every repository of a GitHub organization or user**: one tile per repository, grouped by
 category, a searchable catalogue, and the same map for machines and programs.
