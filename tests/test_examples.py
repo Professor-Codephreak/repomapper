@@ -1,0 +1,75 @@
+"""Rebuild the two examples from their snapshots and check what USAGE.md says about them.
+
+Run: python3 -m unittest discover -s tests      (offline; no API calls)
+"""
+import json, os, shutil, subprocess, sys, tempfile, unittest
+import xml.etree.ElementTree as ET
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+from repomapper.build import build  # noqa: E402
+
+SITE = os.path.join(ROOT, "examples", "site.json")
+
+
+def read(*parts):
+    with open(os.path.join(*parts)) as f:
+        return f.read()
+
+
+class Examples(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.out = tempfile.mkdtemp(prefix="repomapper-test-")
+        build(SITE, out=cls.out, log=lambda *a: None)
+        cls.data = {o: json.loads(read(cls.out, "data", f"{o}.json"))
+                    for o in ("bankonme", "interplanetaryfilesystem")}
+
+    @classmethod
+    def tearDownClass(cls):
+        shutil.rmtree(cls.out)
+
+    def test_files(self):
+        for f in ("index.html", "bankonme.html", "interplanetaryfilesystem.html", "styled.css", "app.js",
+                  "dapp.mjs", "server.js", "bankon.xml", "llms.txt", "data/bankonme.js",
+                  "bankonme/REPOMAP.md", "bankonme/bankonme-repomap.csv",
+                  "interplanetaryfilesystem/REPOMAP.md"):
+            self.assertTrue(os.path.isfile(os.path.join(self.out, f)), f)
+
+    def test_bankonme(self):
+        rs = self.data["bankonme"]
+        self.assertEqual(len(rs), 452)
+        self.assertEqual(sum(r["o"] for r in rs), 23)
+        self.assertEqual(sum(1 for r in rs if not r["o"] and not r["u"] and not r.get("b")), 58)
+        self.assertEqual([(r["n"], r["b"]) for r in rs if r.get("b")], [("cgminer-binaries", "2016-03-07")])
+        self.assertEqual(min(rs, key=lambda r: r["ts"])["n"], "bitcoinz")
+        self.assertEqual(max(rs, key=lambda r: r["ts"])["n"], "quorum")
+
+    def test_interplanetaryfilesystem(self):
+        rs = self.data["interplanetaryfilesystem"]
+        self.assertEqual(len(rs), 77)
+        self.assertEqual(sorted(r["n"] for r in rs if r["o"]), [".github", "lightspeed"])
+        self.assertNotIn("gw", {r["n"] for r in rs}, "a private repository leaked into the map")
+        self.assertNotIn("Other", {r["c"] for r in rs}, "a repository fell through to the default category")
+
+    def test_xml_and_llms(self):
+        root = ET.parse(os.path.join(self.out, "bankon.xml")).getroot()
+        self.assertEqual(root.tag, "bankon")
+        self.assertEqual([o.get("repositories") for o in root.findall("organization")], ["452", "77"])
+        llms = read(self.out, "llms.txt")
+        self.assertTrue(llms.startswith("# bankon repository maps\n"))
+        self.assertIn("First repository: bitcoinz, 2014-04-15 16:55:44 UTC", llms)
+
+    def test_dapp_module(self):
+        dapp = read(self.out, "dapp.mjs")
+        self.assertNotIn("/*@", dapp, "a template placeholder was left in dapp.mjs")
+        if shutil.which("node"):
+            js = (f"import {{loadAll, stats}} from '{os.path.join(self.out, 'dapp.mjs')}';"
+                  "const a = await loadAll();"
+                  "console.log(JSON.stringify(Object.fromEntries(Object.entries(a).map(([o, m]) => [o, stats(m.repos).repositories]))));")
+            res = subprocess.run(["node", "--input-type=module", "-e", js], capture_output=True, text=True, check=True)
+            self.assertEqual(json.loads(res.stdout), {"bankonme": 452, "interplanetaryfilesystem": 77})
+
+
+if __name__ == "__main__":
+    unittest.main()

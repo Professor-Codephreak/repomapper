@@ -1,0 +1,141 @@
+{
+  "org": "interplanetaryfilesystem",
+  "status": "active",
+  "summary": "The IPFS development archive: IPFS, IPLD and libp2p, NFT.Storage and web3.storage, Filecoin, ar.io and the dApps built on them, gathered from 2022 and still growing.",
+  "intro": "Every public repository in <a href=\"https://github.com/interplanetaryfilesystem\">github.com/interplanetaryfilesystem</a>, the IPFS development archive: IPFS, IPLD and libp2p, NFT.Storage and web3.storage, Filecoin, ar.io and the dApps built on them, gathered from 2022 onward and still growing. Tiles are repositories; orange tiles are its own.",
+  "footer": "Source: <a href=\"https://github.com/interplanetaryfilesystem\">github.com/interplanetaryfilesystem</a> · <a href=\"https://awesome.ipfs.io/\">awesome.ipfs.io</a> · Map kept at <a href=\"https://github.com/cryptoAGI/interplanetaryfilesystem\">github.com/cryptoAGI/interplanetaryfilesystem</a>.",
+  "source": "https://github.com/cryptoAGI/interplanetaryfilesystem",
+  "notes": [
+    "Its forks from deltav-deltaverse, BANKONPYTHAI, THRUSTDeltaV and parsec-wallet tie it to the DeltaVerse and PYTHAI estate"
+  ],
+  "default_category": "Other",
+  "categories": [
+    {
+      "name": "DeltaVerse & PYTHAI lineage",
+      "repos": [
+        ".github",
+        "lightspeed",
+        "deltasearch",
+        "deltaverse",
+        "persssist",
+        "agregore-browser"
+      ]
+    },
+    {
+      "name": "IPFS implementations & tools",
+      "repos": [
+        "helia",
+        "ipfs-desktop",
+        "ipfs-webui",
+        "ipfs-companion",
+        "ipfs-car",
+        "ipfs-check",
+        "ipfs-cluster",
+        "ipfs-deploy",
+        "ipfs-linux-service",
+        "public-gateway-checker",
+        "npm-on-ipfs",
+        "ipfs-pubsub-compute",
+        "ipfsPython",
+        "js-ipfs-examples",
+        "ipld-explorer-components",
+        "sns-deploy"
+      ]
+    },
+    {
+      "name": "IPFS project, docs & learning",
+      "repos": [
+        "awesome-ipfs",
+        "camp",
+        "community",
+        "ipfs-blog",
+        "ipfs-docs",
+        "ipfs-website",
+        "team-mgmt",
+        "IPFS-Practical",
+        "IPFS-Theory",
+        "IPFS-Ethereum-Hackathon"
+      ]
+    },
+    {
+      "name": "IPLD & libp2p",
+      "repos": [
+        "go-ipld-prime",
+        "ipld",
+        "js-ipld",
+        "go-libp2p-relay-daemon",
+        "specs"
+      ]
+    },
+    {
+      "name": "NFT.Storage & web3.storage",
+      "repos": [
+        "checkup",
+        "ipnft",
+        "ipnftx",
+        "nft.storage",
+        "nft.storage-example-next.js",
+        "nft.storage-tools",
+        "nftstorage.link",
+        "nftup",
+        "react-nftstorage.link-fallback-example",
+        "web3.storage",
+        "example-image-gallery",
+        "Web3.StorageLitIntegrationExample"
+      ]
+    },
+    {
+      "name": "Filecoin",
+      "repos": [
+        "lotus",
+        "ref-fvm",
+        "FVM-Resouces"
+      ]
+    },
+    {
+      "name": "ar.io & the permaweb",
+      "repos": [
+        "ar-io-sdk",
+        "wayfinder"
+      ]
+    },
+    {
+      "name": "Names, identity & the dweb browser",
+      "repos": [
+        "decentralized-websites",
+        "ens.domains",
+        "react-ens-address",
+        "resolution-browser-extension",
+        "sign-in-with-web3",
+        "eth-ipfs-browser-client",
+        "ethmail.cc"
+      ]
+    },
+    {
+      "name": "dApps on IPFS",
+      "repos": [
+        "DoACS",
+        "ghostshare-frontend",
+        "interform",
+        "polydocs",
+        "Medium-Final",
+        "torrent-paradise",
+        "wave-share"
+      ]
+    },
+    {
+      "name": "Web3 libraries & research",
+      "repos": [
+        "graphprotocolcontracts",
+        "web3.js",
+        "merkletreejs",
+        "metadata-playground",
+        "sha.js",
+        "blueprint",
+        "ICPwasm",
+        "web-llm",
+        "indexvm"
+      ]
+    }
+  ]
+}

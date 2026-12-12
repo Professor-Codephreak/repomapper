@@ -1,0 +1,13 @@
+{
+  "title": "bankon repository maps",
+  "intro": "Complete maps of two GitHub organizations of the bankon estate, read from the GitHub API: every repository, its category, and the project it came from.",
+  "llms_summary": "Complete maps of two GitHub organizations of the bankon estate: bankonme (frozen), the source archive behind bankonmeOS and bankonOS, and interplanetaryfilesystem (IPFS development archive, active).",
+  "xml": "bankon.xml",
+  "xml_root": "bankon",
+  "snapshots": "snapshots",
+  "out": "site",
+  "orgs": [
+    "bankonme/repomapper.json",
+    "interplanetaryfilesystem/repomapper.json"
+  ]
+}

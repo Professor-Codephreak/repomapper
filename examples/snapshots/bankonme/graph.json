@@ -1,0 +1,2257 @@
+[
+ {
+  "name": "bitcoinz",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "BitcoinArmory",
+  "parent": "etotheipi/BitcoinArmory",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcoin",
+  "parent": "bitcoin/bitcoin",
+  "parent_archived": false
+ },
+ {
+  "name": "bfgminer",
+  "parent": "luke-jr/bfgminer",
+  "parent_archived": false
+ },
+ {
+  "name": "linux",
+  "parent": "torvalds/linux",
+  "parent_archived": false
+ },
+ {
+  "name": "LUKS",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "cgminer",
+  "parent": "Max-Coin/cgminer",
+  "parent_archived": false
+ },
+ {
+  "name": "BitPenny-Client",
+  "parent": "ForceMajeure/BitPenny-Client",
+  "parent_archived": false
+ },
+ {
+  "name": "p2pool",
+  "parent": "p2pool/p2pool",
+  "parent_archived": false
+ },
+ {
+  "name": "stratum-mining",
+  "parent": "slush0/stratum-mining",
+  "parent_archived": true
+ },
+ {
+  "name": "Tomb",
+  "parent": "dyne/tomb",
+  "parent_archived": false
+ },
+ {
+  "name": "sx",
+  "parent": "Bobalot/sx",
+  "parent_archived": false
+ },
+ {
+  "name": "coinbase-php",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "stripe-php",
+  "parent": "stripe/stripe-php",
+  "parent_archived": false
+ },
+ {
+  "name": "bitaddress.org",
+  "parent": "pointbiz/bitaddress.org",
+  "parent_archived": false
+ },
+ {
+  "name": "super-stripe",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "blockchain.info",
+  "parent": "dsias/blockchain.info",
+  "parent_archived": false
+ },
+ {
+  "name": "receive_payment_php_demo",
+  "parent": "blockchain/receive-payments-demos",
+  "parent_archived": true
+ },
+ {
+  "name": "bitcoin-wp-e-commerce",
+  "parent": "mikegogulski/bitcoin-wp-e-commerce",
+  "parent_archived": false
+ },
+ {
+  "name": "php-client",
+  "parent": "bitpay/php-bitpay-client",
+  "parent_archived": true
+ },
+ {
+  "name": "PHP-btce-api",
+  "parent": "tf-redfree/PHP-btce-api",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcoin-php",
+  "parent": "dryphp/bitcoin.php",
+  "parent_archived": false
+ },
+ {
+  "name": "masterchain-world",
+  "parent": "masterchain/masterchain-world",
+  "parent_archived": false
+ },
+ {
+  "name": "nodejs-client",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "oscommerce-plugin",
+  "parent": "bitpay/oscommerce-plugin",
+  "parent_archived": true
+ },
+ {
+  "name": "zencart-plugin",
+  "parent": "bitpay/zencart-plugin",
+  "parent_archived": true
+ },
+ {
+  "name": "ecwid-plugin",
+  "parent": "bitpay/ecwid-plugin",
+  "parent_archived": true
+ },
+ {
+  "name": "wordpress-ecommerce-plugin",
+  "parent": "bitpay/wordpress-ecommerce-plugin",
+  "parent_archived": true
+ },
+ {
+  "name": "opencart-plugin",
+  "parent": "bitpay/opencart-plugin",
+  "parent_archived": true
+ },
+ {
+  "name": "sgminer",
+  "parent": "sgminer-dev/sgminer",
+  "parent_archived": false
+ },
+ {
+  "name": "darkcoin-cpuminer-1.3-avx-aes",
+  "parent": "elmad/darkcoin-cpuminer-1.3-avx-aes",
+  "parent_archived": false
+ },
+ {
+  "name": "cpuminer",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "bitmask_client",
+  "parent": "leapcode/bitmask_client",
+  "parent_archived": false
+ },
+ {
+  "name": "RedPhone",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "securedrop",
+  "parent": "freedomofpress/securedrop",
+  "parent_archived": false
+ },
+ {
+  "name": "dogecoin",
+  "parent": "dogecoin/dogecoin",
+  "parent_archived": false
+ },
+ {
+  "name": "p2pool-scanner",
+  "parent": "litecoin-project/p2pool-scanner",
+  "parent_archived": false
+ },
+ {
+  "name": "potcoin",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "darkcoin",
+  "parent": "dx11/darkcoin",
+  "parent_archived": false
+ },
+ {
+  "name": "instantbuy-quickstart-php",
+  "parent": "googlearchive/instantbuy-quickstart-php",
+  "parent_archived": true
+ },
+ {
+  "name": "walletobjects-quickstart-php",
+  "parent": "mabouza/walletobjects-quickstart-php",
+  "parent_archived": false
+ },
+ {
+  "name": "instantbuy-sample-php",
+  "parent": "googlearchive/instantbuy-sample-php",
+  "parent_archived": true
+ },
+ {
+  "name": "digitalgoods-sample-php",
+  "parent": "googlearchive/digitalgoods-sample-php",
+  "parent_archived": true
+ },
+ {
+  "name": "walletobjects-utils",
+  "parent": "google-wallet/walletobjects-utils",
+  "parent_archived": true
+ },
+ {
+  "name": "bitcoin-price-ticker",
+  "parent": "sebaslogen/bitcoin-price-ticker",
+  "parent_archived": false
+ },
+ {
+  "name": "masterchest-wallet",
+  "parent": "mastercoin-MSC/masterchest-wallet",
+  "parent_archived": true
+ },
+ {
+  "name": "cold-storage",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "pycoin",
+  "parent": "richardkiss/pycoin",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcoin-tool",
+  "parent": "matja/bitcoin-tool",
+  "parent_archived": false
+ },
+ {
+  "name": "digitalcoin",
+  "parent": "prodigeni/digitalcoin",
+  "parent_archived": false
+ },
+ {
+  "name": "Securecoin",
+  "parent": "securecoin/Securecoin",
+  "parent_archived": false
+ },
+ {
+  "name": "terracoin",
+  "parent": "human88/terracoin",
+  "parent_archived": false
+ },
+ {
+  "name": "devcoin",
+  "parent": "devcoin/core",
+  "parent_archived": false
+ },
+ {
+  "name": "gldcoin",
+  "parent": "goldcoin/goldcoin-0.7.5",
+  "parent_archived": false
+ },
+ {
+  "name": "Latium",
+  "parent": "LatiumCoin/Latium",
+  "parent_archived": false
+ },
+ {
+  "name": "EasyBitcoin-PHP",
+  "parent": "aceat64/EasyBitcoin-PHP",
+  "parent_archived": true
+ },
+ {
+  "name": "Bitcoin-phpMiner",
+  "parent": "codler/Bitcoin-phpMiner",
+  "parent_archived": false
+ },
+ {
+  "name": "jsMiner",
+  "parent": "jwhitehorn/jsMiner",
+  "parent_archived": false
+ },
+ {
+  "name": "razrbit-sdk-javascript",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "razrbit-sdk-ios",
+  "parent": "thunderrabbit/razrbit-sdk-ios",
+  "parent_archived": false
+ },
+ {
+  "name": "razrbit-sdk-android",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "razrbit-sdk-ruby",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "razrbit-sdk-php",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "gocoin-php",
+  "parent": "laudarch/gocoin-php",
+  "parent_archived": false
+ },
+ {
+  "name": "gocoin-js",
+  "parent": "aimeedonahue/gocoin-js",
+  "parent_archived": false
+ },
+ {
+  "name": "gocoin-js-extended",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "styles-bootstrap",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "gocoin-python",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "offsite_payments",
+  "parent": "activemerchant/offsite_payments",
+  "parent_archived": false
+ },
+ {
+  "name": "gocoin-js-example",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "gocoin-oscommerce",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "gocoin-zencart",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "gocoin-.net",
+  "parent": "shahdat45ict/gocoin-.net",
+  "parent_archived": false
+ },
+ {
+  "name": "heroku-buildpack-ruby",
+  "parent": "heroku/heroku-buildpack-ruby",
+  "parent_archived": false
+ },
+ {
+  "name": "angular-qrcode",
+  "parent": "monospaced/angular-qrcode",
+  "parent_archived": true
+ },
+ {
+  "name": "gocoin-woocommerce",
+  "parent": "TransHash/gocoin-woocommerce",
+  "parent_archived": false
+ },
+ {
+  "name": "kryptoradio",
+  "parent": "koodilehto/kryptoradio",
+  "parent_archived": false
+ },
+ {
+  "name": "gitian-builder",
+  "parent": "dashpay/gitian-builder",
+  "parent_archived": true
+ },
+ {
+  "name": "darkcoin-abe",
+  "parent": "jchandler/darkcoin-abe",
+  "parent_archived": false
+ },
+ {
+  "name": "darkcoin-stratum",
+  "parent": "dashpay/dash-stratum",
+  "parent_archived": true
+ },
+ {
+  "name": "darkcoin.io",
+  "parent": "darkcoin/darkcoin.io",
+  "parent_archived": false
+ },
+ {
+  "name": "CrowdFunding",
+  "parent": "jcketz/CrowdFunding",
+  "parent_archived": false
+ },
+ {
+  "name": "Whonix",
+  "parent": "ikipro/aos",
+  "parent_archived": false
+ },
+ {
+  "name": "Minerd",
+  "parent": "MiniblockchainProject/Minerd",
+  "parent_archived": false
+ },
+ {
+  "name": "p2pool-drk",
+  "parent": "dashpay/p2pool-dash",
+  "parent_archived": false
+ },
+ {
+  "name": "My-Wallet-Android",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcoin-wallet",
+  "parent": "bitcoin-wallet/bitcoin-wallet",
+  "parent_archived": false
+ },
+ {
+  "name": "breadwallet",
+  "parent": "fabianfabian/zincwallet",
+  "parent_archived": false
+ },
+ {
+  "name": "wallet",
+  "parent": "mycelium-com/wallet-android",
+  "parent_archived": false
+ },
+ {
+  "name": "WalletCordova",
+  "parent": "greenaddress/WalletCordova",
+  "parent_archived": true
+ },
+ {
+  "name": "multibit",
+  "parent": "Multibit-Legacy/multibit",
+  "parent_archived": false
+ },
+ {
+  "name": "electrum",
+  "parent": "spesmilo/electrum",
+  "parent_archived": false
+ },
+ {
+  "name": "webwallet",
+  "parent": "adballar/webwallet",
+  "parent_archived": false
+ },
+ {
+  "name": "trezord",
+  "parent": "trezor-graveyard/trezord",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcointrezor.com",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "trezor.js",
+  "parent": "trezor/trezor.js",
+  "parent_archived": true
+ },
+ {
+  "name": "trezor-qrenc",
+  "parent": "trezor-graveyard/trezor-qrenc",
+  "parent_archived": false
+ },
+ {
+  "name": "webwallet-data",
+  "parent": "cyberaa/webwallet-data",
+  "parent_archived": false
+ },
+ {
+  "name": "BTCReceive",
+  "parent": "ksedgwic/BTCReceive",
+  "parent_archived": false
+ },
+ {
+  "name": "python-mnemonic",
+  "parent": "trezor/python-mnemonic",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcoinjs-lib",
+  "parent": "bitcoinjs/bitcoinjs-lib",
+  "parent_archived": false
+ },
+ {
+  "name": "trezor-emu",
+  "parent": "trezor-graveyard/trezor-emu",
+  "parent_archived": false
+ },
+ {
+  "name": "trezor-android",
+  "parent": "trezor/trezor-android",
+  "parent_archived": true
+ },
+ {
+  "name": "cpp-netlib",
+  "parent": "trezor-graveyard/cpp-netlib",
+  "parent_archived": false
+ },
+ {
+  "name": "trezor-crypto",
+  "parent": "trezor/trezor-crypto",
+  "parent_archived": true
+ },
+ {
+  "name": "trezor-common",
+  "parent": "trezor/trezor-common",
+  "parent_archived": false
+ },
+ {
+  "name": "mytrezor-android",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "cython-hidapi",
+  "parent": "trezor/cython-hidapi",
+  "parent_archived": false
+ },
+ {
+  "name": "firebreath",
+  "parent": "trezor-graveyard/firebreath",
+  "parent_archived": false
+ },
+ {
+  "name": "rng-test",
+  "parent": "trezor/rng-test",
+  "parent_archived": false
+ },
+ {
+  "name": "BFGMobileAdapter",
+  "parent": "jedimstr/BFGMobileAdapter",
+  "parent_archived": false
+ },
+ {
+  "name": "bip39",
+  "parent": "coinkite/bip39",
+  "parent_archived": false
+ },
+ {
+  "name": "coinkite-real-time-invoice",
+  "parent": "petertodd/coinkite-real-time-invoice",
+  "parent_archived": false
+ },
+ {
+  "name": "paper_otp",
+  "parent": "coinkite/paper_otp",
+  "parent_archived": false
+ },
+ {
+  "name": "coinkite-php",
+  "parent": "EvanEverest/coinkite-php",
+  "parent_archived": false
+ },
+ {
+  "name": "coinkite-python",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "coinkite-javascript",
+  "parent": "martindale/coinkite-javascript",
+  "parent_archived": false
+ },
+ {
+  "name": "coinkite-bitcoin-atm",
+  "parent": "andrewtian/coinkite-bitcoin-atm",
+  "parent_archived": false
+ },
+ {
+  "name": "coinkite-angular",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "thermal_daemon",
+  "parent": "intel/thermal_daemon",
+  "parent_archived": false
+ },
+ {
+  "name": "p2pool-node-status",
+  "parent": "aatje92/p2pool-node-status",
+  "parent_archived": false
+ },
+ {
+  "name": "stratum-mining-proxy",
+  "parent": "bandroidx/stratum-mining-proxy",
+  "parent_archived": false
+ },
+ {
+  "name": "P2PoolExtendedFrontEnd",
+  "parent": "hardcpp/P2PoolExtendedFrontEnd",
+  "parent_archived": false
+ },
+ {
+  "name": "MultiMiner",
+  "parent": "nwoolls/MultiMiner",
+  "parent_archived": false
+ },
+ {
+  "name": "cgminer-3.7.2-kalroth",
+  "parent": "Kalroth/cgminer-3.7.2-kalroth",
+  "parent_archived": false
+ },
+ {
+  "name": "xgminer-osx",
+  "parent": "nwoolls/xgminer-osx",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcoin-prices",
+  "parent": "frewsxcv/bitcoin-prices",
+  "parent_archived": true
+ },
+ {
+  "name": "WalletScript",
+  "parent": "taieanh/WalletScript",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcoin-webskin",
+  "parent": "chrisfranko/bitcoin-webskin",
+  "parent_archived": false
+ },
+ {
+  "name": "diaspora",
+  "parent": "diaspora/diaspora",
+  "parent_archived": false
+ },
+ {
+  "name": "backbone",
+  "parent": "jashkenas/backbone",
+  "parent_archived": false
+ },
+ {
+  "name": "api-v1-client-php",
+  "parent": "gatomalo/api-v1-client-php",
+  "parent_archived": false
+ },
+ {
+  "name": "My-Wallet",
+  "parent": "blockchain/unused-My-Wallet",
+  "parent_archived": true
+ },
+ {
+  "name": "api-v1-client-python",
+  "parent": "dfkthf125/api-v1-client-python",
+  "parent_archived": false
+ },
+ {
+  "name": "Blockchain-Known-Pools",
+  "parent": "blockchain/Blockchain-Known-Pools",
+  "parent_archived": false
+ },
+ {
+  "name": "Sharedcoin",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "My-Wallet-Chrome-Extension",
+  "parent": "blockchain/My-Wallet-Chrome-Extension",
+  "parent_archived": true
+ },
+ {
+  "name": "Android-Wallet-2-App",
+  "parent": "jisqyv/Android-Wallet-2-App",
+  "parent_archived": false
+ },
+ {
+  "name": "My-Wallet-iPhone",
+  "parent": "blockchain/unused-My-Wallet-iPhone",
+  "parent_archived": true
+ },
+ {
+  "name": "My-Wallet-Firefox-Extension",
+  "parent": "BantouFinance/My-Wallet-Firefox-Extension",
+  "parent_archived": false
+ },
+ {
+  "name": "My-Wallet-OSX",
+  "parent": "wizsec/My-Wallet-OSX",
+  "parent_archived": false
+ },
+ {
+  "name": "electrum-server",
+  "parent": "spesmilo/electrum-server",
+  "parent_archived": true
+ },
+ {
+  "name": "bitcoin-lib-php",
+  "parent": "Bit-Wasp/bitcoin-lib-php",
+  "parent_archived": false
+ },
+ {
+  "name": "pyminer",
+  "parent": "jgarzik/pyminer",
+  "parent_archived": true
+ },
+ {
+  "name": "poclbm",
+  "parent": "m0mchil/poclbm",
+  "parent_archived": false
+ },
+ {
+  "name": "neo-gpuminer",
+  "parent": "vehre/neo-gpuminer",
+  "parent_archived": false
+ },
+ {
+  "name": "NeoScrypt",
+  "parent": "ghostlander/NeoScrypt",
+  "parent_archived": false
+ },
+ {
+  "name": "ccminer",
+  "parent": "cbuchner1/ccminer",
+  "parent_archived": false
+ },
+ {
+  "name": "unindexed",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "node-open-mining-portal",
+  "parent": "dashpay/node-open-mining-portal",
+  "parent_archived": true
+ },
+ {
+  "name": "keyhunter",
+  "parent": "dashpay/keyhunter",
+  "parent_archived": true
+ },
+ {
+  "name": "darkcoin-sgminer",
+  "parent": "dashpay/darkcoin-sgminer",
+  "parent_archived": true
+ },
+ {
+  "name": "darkcoin-binaries",
+  "parent": "dashpay/dash-binaries",
+  "parent_archived": true
+ },
+ {
+  "name": "cryptonote",
+  "parent": "cryptonotefoundation/cryptonote",
+  "parent_archived": false
+ },
+ {
+  "name": "boost",
+  "parent": "boostorg/boost",
+  "parent_archived": false
+ },
+ {
+  "name": "coinpunk",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "sph-sgminer_x11mod",
+  "parent": "lasybear/sph-sgminer_x11mod",
+  "parent_archived": false
+ },
+ {
+  "name": "CudaMiner",
+  "parent": "cbuchner1/CudaMiner",
+  "parent_archived": false
+ },
+ {
+  "name": "btcwire",
+  "parent": "btcsuite/btcwire",
+  "parent_archived": false
+ },
+ {
+  "name": "btcd",
+  "parent": "btcsuite/btcd",
+  "parent_archived": false
+ },
+ {
+  "name": "test-scripts",
+  "parent": "TheBlueMatt/test-scripts",
+  "parent_archived": false
+ },
+ {
+  "name": "MA-DebianLiveConf",
+  "parent": "MiWCryptoCurrencyMinerAgent/MA-DebianLiveConf",
+  "parent_archived": false
+ },
+ {
+  "name": ".github.io",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "jquery.shapeshift",
+  "parent": "AshesOfOwls/jquery.shapeshift",
+  "parent_archived": false
+ },
+ {
+  "name": "wlox",
+  "parent": "wlox/wlox",
+  "parent_archived": false
+ },
+ {
+  "name": "Shifty",
+  "parent": "Mrkebubun/Shifty",
+  "parent_archived": false
+ },
+ {
+  "name": "blockchain-api",
+  "parent": "biteasy/blockchain-api",
+  "parent_archived": false
+ },
+ {
+  "name": "blockchain-resolver",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "wns-api-server",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "wns-resolver",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "namecoin",
+  "parent": "namecoin/namecoin-legacy",
+  "parent_archived": false
+ },
+ {
+  "name": "Convergence",
+  "parent": "namecoin/Convergence",
+  "parent_archived": false
+ },
+ {
+  "name": "wiki",
+  "parent": "namecoin/wiki",
+  "parent_archived": false
+ },
+ {
+  "name": "DyName",
+  "parent": "JeremyRand/DyName",
+  "parent_archived": false
+ },
+ {
+  "name": "nmcontrol",
+  "parent": "namecoin/nmcontrol",
+  "parent_archived": false
+ },
+ {
+  "name": "cannabiscoin420",
+  "parent": "cannabiscoindev/cannabiscoin420",
+  "parent_archived": false
+ },
+ {
+  "name": "paper-wallet",
+  "parent": "cannabiscoindev/paper-wallet",
+  "parent_archived": false
+ },
+ {
+  "name": "wallet-ratings",
+  "parent": "OpenBitcoinPrivacyProject/wallet-ratings",
+  "parent_archived": false
+ },
+ {
+  "name": "unix-history-repo",
+  "parent": "dspinellis/unix-history-repo",
+  "parent_archived": false
+ },
+ {
+  "name": "tuf",
+  "parent": "theupdateframework/python-tuf",
+  "parent_archived": false
+ },
+ {
+  "name": "opentxs",
+  "parent": "lclc/opentxs",
+  "parent_archived": false
+ },
+ {
+  "name": "Moneychanger",
+  "parent": "Open-Transactions/Moneychanger",
+  "parent_archived": true
+ },
+ {
+  "name": "zuluCrypt",
+  "parent": "mhogomchungu/zuluCrypt",
+  "parent_archived": false
+ },
+ {
+  "name": "gui2py",
+  "parent": "reingart/gui2py",
+  "parent_archived": false
+ },
+ {
+  "name": "pyjs",
+  "parent": "pyjs/original-pyjs",
+  "parent_archived": true
+ },
+ {
+  "name": "sexcoin",
+  "parent": "sexcoin-project/sexcoin",
+  "parent_archived": false
+ },
+ {
+  "name": "gocoin",
+  "parent": "piotrnar/gocoin",
+  "parent_archived": false
+ },
+ {
+  "name": "GoCoin-1",
+  "parent": "CCI-Richard/GoCoin",
+  "parent_archived": false
+ },
+ {
+  "name": "gocoin-opencart",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "gocoinbase",
+  "parent": "zachlatta/gocoinbase",
+  "parent_archived": false
+ },
+ {
+  "name": "Feathercoin",
+  "parent": "FeatherCoin/Feathercoin",
+  "parent_archived": false
+ },
+ {
+  "name": "feathercoin-wallet",
+  "parent": "hank/feathercoin-wallet",
+  "parent_archived": false
+ },
+ {
+  "name": "Payment-Gateway",
+  "parent": "cryptoapi/Payment-Gateway",
+  "parent_archived": false
+ },
+ {
+  "name": "Bitcoin-Gateway-Paid-Memberships-Pro",
+  "parent": "cryptoapi/Bitcoin-Gateway-Paid-Memberships-Pro",
+  "parent_archived": false
+ },
+ {
+  "name": "Bitcoin-Wordpress-Plugin",
+  "parent": "cryptoapi/Bitcoin-Wordpress-Plugin",
+  "parent_archived": false
+ },
+ {
+  "name": "Bitcoin-Payments-WP-eCommerce",
+  "parent": "cryptoapi/Bitcoin-Payments-WP-eCommerce",
+  "parent_archived": false
+ },
+ {
+  "name": "Give",
+  "parent": "impress-org/givewp",
+  "parent_archived": false
+ },
+ {
+  "name": "paid-memberships-pro",
+  "parent": "cryptoapi/paid-memberships-pro",
+  "parent_archived": false
+ },
+ {
+  "name": "bbPress-Premium-Membership-Bitcoins",
+  "parent": "cryptoapi/bbPress-Premium-Membership-Bitcoins",
+  "parent_archived": false
+ },
+ {
+  "name": "litecoin-wallet",
+  "parent": "hank/litecoin-wallet",
+  "parent_archived": false
+ },
+ {
+  "name": "litecoin.org",
+  "parent": "litecoin-project/old-litecoin-org",
+  "parent_archived": false
+ },
+ {
+  "name": "coinwidget.com",
+  "parent": "scottycc/coinwidget.com",
+  "parent_archived": false
+ },
+ {
+  "name": "Worldcoin",
+  "parent": "Worldcoin-Project/Worldcoin",
+  "parent_archived": false
+ },
+ {
+  "name": "DashcoinWalletGUI",
+  "parent": "pwstegman/DashcoinWalletGUI",
+  "parent_archived": false
+ },
+ {
+  "name": "BitExchange",
+  "parent": "SterL/BitExchange",
+  "parent_archived": false
+ },
+ {
+  "name": "dsh.democats.org",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "dashcoin.github.io",
+  "parent": "dashcoin/dashcoin.github.io",
+  "parent_archived": false
+ },
+ {
+  "name": "Speedcoin",
+  "parent": "spdcoin/Speedcoin",
+  "parent_archived": false
+ },
+ {
+  "name": "compiz",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "gnome-shell-extensions",
+  "parent": "gcampax/gnome-shell-extensions",
+  "parent_archived": true
+ },
+ {
+  "name": "cryptonote-generator",
+  "parent": "forknote/cryptonote-generator",
+  "parent_archived": false
+ },
+ {
+  "name": "cryptonote-universal-pool",
+  "parent": "fancoder/cryptonote-universal-pool",
+  "parent_archived": false
+ },
+ {
+  "name": "vericoin",
+  "parent": "vericoin/vericoin-oldrepo",
+  "parent_archived": false
+ },
+ {
+  "name": "codesamples-php",
+  "parent": "abhishekwebkul/codesamples-php",
+  "parent_archived": false
+ },
+ {
+  "name": "tutanota",
+  "parent": "tutao/tutanota",
+  "parent_archived": false
+ },
+ {
+  "name": "cryptocat",
+  "parent": "glamrock/cryptocat",
+  "parent_archived": false
+ },
+ {
+  "name": "razor-qt",
+  "parent": "Razor-qt/razor-qt",
+  "parent_archived": true
+ },
+ {
+  "name": "firephp-core",
+  "parent": "firephp/firephp-core",
+  "parent_archived": false
+ },
+ {
+  "name": "git",
+  "parent": "git/git",
+  "parent_archived": false
+ },
+ {
+  "name": "MUE-Src",
+  "parent": "Roverok/MUE-Src",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcore",
+  "parent": "bitpay/bitcore",
+  "parent_archived": false
+ },
+ {
+  "name": "insight",
+  "parent": "bitpay/insight",
+  "parent_archived": false
+ },
+ {
+  "name": "insight-api",
+  "parent": "bitpay/insight-api",
+  "parent_archived": false
+ },
+ {
+  "name": "copay",
+  "parent": "bitpay/wallet",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcore-wallet-utils",
+  "parent": "matiaspando/bitcore-wallet-utils",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcore-wallet-service",
+  "parent": "bitpay/bitcore-wallet-service",
+  "parent_archived": true
+ },
+ {
+  "name": "bitcore-wallet-client",
+  "parent": "bitpay/bitcore-wallet-client",
+  "parent_archived": true
+ },
+ {
+  "name": "bitcore-payment-protocol",
+  "parent": "bitpay/bitcore-payment-protocol",
+  "parent_archived": true
+ },
+ {
+  "name": "angular-bitcore-wallet-client",
+  "parent": "bitpay/angular-bitcore-wallet-client",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcore-build",
+  "parent": "bitpay/bitcore-build",
+  "parent_archived": false
+ },
+ {
+  "name": "docs",
+  "parent": "timthelion/docs",
+  "parent_archived": false
+ },
+ {
+  "name": "monetaryunit-wallet",
+  "parent": "monetaproject/monetaryunit-wallet",
+  "parent_archived": false
+ },
+ {
+  "name": "monetaryunitj",
+  "parent": "HashEngineering/quarkcoinj",
+  "parent_archived": false
+ },
+ {
+  "name": "dust-cleaner",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "coinomi-android",
+  "parent": "FuzzyBearBTC/coinomi-android",
+  "parent_archived": false
+ },
+ {
+  "name": "darkwallet",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "aptly",
+  "parent": "aptly-dev/aptly",
+  "parent_archived": false
+ },
+ {
+  "name": "CHIP-SDK",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "freecoin",
+  "parent": "Commonfare-net/macao-social-wallet",
+  "parent_archived": false
+ },
+ {
+  "name": "php-svn-helpers",
+  "parent": "phpsource/php-svn-helpers",
+  "parent_archived": false
+ },
+ {
+  "name": "github",
+  "parent": "github-tools/github",
+  "parent_archived": false
+ },
+ {
+  "name": "PHit",
+  "parent": "bjori/PHit",
+  "parent_archived": false
+ },
+ {
+  "name": "live-magic",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "debian-live-with-luks",
+  "parent": "F-Hauri/debian-live-with-luks",
+  "parent_archived": false
+ },
+ {
+  "name": "debian-live-buildscripts",
+  "parent": "bauritcs/debian-live-buildscripts",
+  "parent_archived": false
+ },
+ {
+  "name": "CustomDebian",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "livemixmaker",
+  "parent": "razee/livemixmaker",
+  "parent_archived": false
+ },
+ {
+  "name": "cust-live-deb",
+  "parent": "xuanngo2001/cust-live-deb",
+  "parent_archived": false
+ },
+ {
+  "name": "torouter-live",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "BitSafe",
+  "parent": "rb1205/BitSafe",
+  "parent_archived": false
+ },
+ {
+  "name": "aplud",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "livecd-editor",
+  "parent": "dpc/livecd-editor",
+  "parent_archived": false
+ },
+ {
+  "name": "btcLiveTools",
+  "parent": "bitmagi/btcLiveTools",
+  "parent_archived": false
+ },
+ {
+  "name": "niix-linux",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "electrum-live-cd-amd64",
+  "parent": "josephbisch/electrum-live-cd-amd64",
+  "parent_archived": false
+ },
+ {
+  "name": "tails-greeter",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "hacker-laptop",
+  "parent": "david415/hacker-laptop",
+  "parent_archived": false
+ },
+ {
+  "name": "privcoin",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "live-installer-1",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "raspbian-live-build",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "openssh-wrapper",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "openssh",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "visiprint",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "Bitcoin-JavaScript-Miner",
+  "parent": "progranism/Bitcoin-JavaScript-Miner",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcoin-multisig",
+  "parent": "OutCast3k/bitcoin-multisig",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcoinjs-gui",
+  "parent": "E6750/bitcoinjs-gui",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcoinjs-server",
+  "parent": "booo/node-bitcoin-p2p",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcore-mnemonic",
+  "parent": "bitpay/bitcore-mnemonic",
+  "parent_archived": true
+ },
+ {
+  "name": "chainlib",
+  "parent": "bitpay/chainlib",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcore.io",
+  "parent": "bitpay/bitcore.io",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcore-ecies",
+  "parent": "bitpay/bitcore-ecies",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcore-p2p",
+  "parent": "bitpay/bitcore-p2p",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcore-message",
+  "parent": "bitpay/bitcore-message",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcore-channel",
+  "parent": "bitpay/bitcore-channel",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcoind.js",
+  "parent": "bitpay/bitcoind.js",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcoind-rpc",
+  "parent": "bitpay/bitcoind-rpc",
+  "parent_archived": false
+ },
+ {
+  "name": "bitpay-c-keyutils",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "bitpay-python",
+  "parent": "bitpay/bitpay-python",
+  "parent_archived": true
+ },
+ {
+  "name": "bitcore-wallet",
+  "parent": "bitpay/bitcore-wallet",
+  "parent_archived": true
+ },
+ {
+  "name": "node-bitpay-client",
+  "parent": "bitpay/node-bitpay-client",
+  "parent_archived": true
+ },
+ {
+  "name": "phactor",
+  "parent": "phpsource/phactor",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcore-playground",
+  "parent": "bitpay/bitcore-playground",
+  "parent_archived": false
+ },
+ {
+  "name": "bitauth",
+  "parent": "bitpay/bitauth",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcore-stealth",
+  "parent": "bitpay/bitcore-stealth",
+  "parent_archived": false
+ },
+ {
+  "name": "foxtrot",
+  "parent": "bitpay/foxtrot",
+  "parent_archived": false
+ },
+ {
+  "name": "ionic",
+  "parent": "ionic-team/ionic-framework",
+  "parent_archived": false
+ },
+ {
+  "name": "cjdns",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "multipaper",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "cosign-old",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "wally",
+  "parent": "bitpay/wally",
+  "parent_archived": false
+ },
+ {
+  "name": "coretools",
+  "parent": "bitpay/coretools",
+  "parent_archived": false
+ },
+ {
+  "name": "docs-1",
+  "parent": "hyperboria/docs",
+  "parent_archived": false
+ },
+ {
+  "name": "python-cjdns",
+  "parent": "hyperboria/python-cjdns",
+  "parent_archived": false
+ },
+ {
+  "name": "node-Tor",
+  "parent": "Ayms/node-Tor",
+  "parent_archived": false
+ },
+ {
+  "name": "Tor2web",
+  "parent": "tor2web/Tor2web",
+  "parent_archived": false
+ },
+ {
+  "name": "tor-relay-bootstrap",
+  "parent": "coldhakca/tor-relay-bootstrap",
+  "parent_archived": true
+ },
+ {
+  "name": "PHP-Tor-Proxy",
+  "parent": "phpsource/PHP-Tor-Proxy",
+  "parent_archived": false
+ },
+ {
+  "name": "tor-hidden-service-setup",
+  "parent": "whackashoe/tor-hidden-service-setup",
+  "parent_archived": false
+ },
+ {
+  "name": "node-torrent",
+  "parent": "fent/node-torrent",
+  "parent_archived": false
+ },
+ {
+  "name": "iOS-OnionBrowser",
+  "parent": "OnionBrowser/OnionBrowser",
+  "parent_archived": false
+ },
+ {
+  "name": "TorStatus",
+  "parent": "eXcomm/TorStatus",
+  "parent_archived": false
+ },
+ {
+  "name": "fireftp",
+  "parent": "mimecuvalo/fireftp",
+  "parent_archived": false
+ },
+ {
+  "name": "firessh",
+  "parent": "mimecuvalo/firessh",
+  "parent_archived": false
+ },
+ {
+  "name": "chrome-connect",
+  "parent": "taalmahret/chrome-connect",
+  "parent_archived": false
+ },
+ {
+  "name": "node-pgp-search",
+  "parent": "xdamman/node-pgp-search",
+  "parent_archived": false
+ },
+ {
+  "name": "gnu-social",
+  "parent": "foocorp/gnu-social",
+  "parent_archived": true
+ },
+ {
+  "name": "secure-chat",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "Websocket-Server",
+  "parent": "eXcomm/Websocket-Server",
+  "parent_archived": false
+ },
+ {
+  "name": "subrosa-server",
+  "parent": "subrosa-io/subrosa-server",
+  "parent_archived": false
+ },
+ {
+  "name": "subrosa-client",
+  "parent": "subrosa-io/subrosa-client",
+  "parent_archived": false
+ },
+ {
+  "name": "jitsi",
+  "parent": "pld-linux/jitsi",
+  "parent_archived": false
+ },
+ {
+  "name": "password-manager",
+  "parent": "clipperz/password-manager",
+  "parent_archived": false
+ },
+ {
+  "name": "javascript-crypto-library",
+  "parent": "clipperz/javascript-crypto-library",
+  "parent_archived": false
+ },
+ {
+  "name": "gnucash",
+  "parent": "Gnucash/gnucash",
+  "parent_archived": false
+ },
+ {
+  "name": "coinjoin.js",
+  "parent": "darkwallet/coinjoin.js",
+  "parent_archived": false
+ },
+ {
+  "name": "stealth.js",
+  "parent": "darkwallet/stealth.js",
+  "parent_archived": false
+ },
+ {
+  "name": "OpenBazaar",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "OpenBazaar-Server",
+  "parent": "OpenBazaar/OpenBazaar-Server",
+  "parent_archived": true
+ },
+ {
+  "name": "OpenBazaar-Client",
+  "parent": "OpenBazaar/OpenBazaar-Client",
+  "parent_archived": true
+ },
+ {
+  "name": "OpenBazaar-Design",
+  "parent": "vaivoda/OpenBazaar-Design",
+  "parent_archived": false
+ },
+ {
+  "name": "OpenBazaar-Installer",
+  "parent": "OpenBazaar/OpenBazaar-Installer",
+  "parent_archived": false
+ },
+ {
+  "name": "openbazaar-connector",
+  "parent": "EuropecoinEUORG/openbazaar-connector",
+  "parent_archived": false
+ },
+ {
+  "name": "Cryptocurrency",
+  "parent": "AlgorithmsMeetup/Cryptocurrency",
+  "parent_archived": false
+ },
+ {
+  "name": "bitmonero",
+  "parent": "monero-project/monero",
+  "parent_archived": false
+ },
+ {
+  "name": "urs",
+  "parent": "meling/urs",
+  "parent_archived": false
+ },
+ {
+  "name": "MaruCoin",
+  "parent": "MaruCoinOfficial/MaruCoin",
+  "parent_archived": false
+ },
+ {
+  "name": "Autotip",
+  "parent": "priestc/Autotip",
+  "parent_archived": false
+ },
+ {
+  "name": "OSC",
+  "parent": "OCoin/OSC",
+  "parent_archived": false
+ },
+ {
+  "name": "FlyptoX",
+  "parent": "FlipSideHR/FlyptoX",
+  "parent_archived": false
+ },
+ {
+  "name": "LibertyCoin",
+  "parent": "CryptoRepairCrew/LibertyCoin",
+  "parent_archived": false
+ },
+ {
+  "name": "OfflineWallet",
+  "parent": "visvirial/OfflineWallet",
+  "parent_archived": false
+ },
+ {
+  "name": "coinbase-trader",
+  "parent": "martindale/coinbase-trader",
+  "parent_archived": false
+ },
+ {
+  "name": "coinbase-node",
+  "parent": "coinbase/coinbase-node",
+  "parent_archived": true
+ },
+ {
+  "name": "cjdns-openwrt",
+  "parent": "xakep666/cjdns-openwrt",
+  "parent_archived": false
+ },
+ {
+  "name": "rippled",
+  "parent": "XRPLF/rippled",
+  "parent_archived": false
+ },
+ {
+  "name": "rippled-peers-webapp",
+  "parent": "ripple/rippled-peers-webapp",
+  "parent_archived": true
+ },
+ {
+  "name": "ripple-client-desktop",
+  "parent": "ripple/ripple-client-desktop",
+  "parent_archived": true
+ },
+ {
+  "name": "ripple-address-codec",
+  "parent": "ripple/ripple-address-codec",
+  "parent_archived": true
+ },
+ {
+  "name": "ripple-dev-portal",
+  "parent": "XRPLF/xrpl-dev-portal",
+  "parent_archived": false
+ },
+ {
+  "name": "ripple-lib",
+  "parent": "XRPLF/xrpl.js",
+  "parent_archived": false
+ },
+ {
+  "name": "rippled-peers-api",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "rippled-network-crawler",
+  "parent": "ripple/rippled-network-crawler",
+  "parent_archived": false
+ },
+ {
+  "name": "rippled-historical-database",
+  "parent": "ripple/rippled-historical-database",
+  "parent_archived": false
+ },
+ {
+  "name": "validator-registry-webapp",
+  "parent": "ripple/validator-registry-webapp",
+  "parent_archived": true
+ },
+ {
+  "name": "ripple-rest",
+  "parent": "ripple/ripple-rest",
+  "parent_archived": true
+ },
+ {
+  "name": "ripple-vault-client",
+  "parent": "ripple/ripple-vault-client",
+  "parent_archived": true
+ },
+ {
+  "name": "ripple-blobvault",
+  "parent": "ripple/ripple-blobvault",
+  "parent_archived": false
+ },
+ {
+  "name": "ripple-lib-extensions",
+  "parent": "ripple/ripple-lib-extensions",
+  "parent_archived": true
+ },
+ {
+  "name": "bookshelf-encrypted-fields",
+  "parent": "ripple/bookshelf-encrypted-fields",
+  "parent_archived": true
+ },
+ {
+  "name": "ripple-cli",
+  "parent": "ripple-unmaintained/ripple-cli",
+  "parent_archived": false
+ },
+ {
+  "name": "ripple-wallet",
+  "parent": "ripple-unmaintained/ripple-wallet",
+  "parent_archived": false
+ },
+ {
+  "name": "ripple-rest-client",
+  "parent": "ripple-unmaintained/ripple-rest-client",
+  "parent_archived": false
+ },
+ {
+  "name": "validation-tracker",
+  "parent": "ripple-unmaintained/validation-tracker",
+  "parent_archived": false
+ },
+ {
+  "name": "ripple-authd",
+  "parent": "DavidAJohnston/ripple-authd",
+  "parent_archived": false
+ },
+ {
+  "name": "passport-ripple",
+  "parent": "ripple/passport-ripple",
+  "parent_archived": true
+ },
+ {
+  "name": "bower-ripple-vault-client",
+  "parent": "ripple-unmaintained/bower-ripple-vault-client",
+  "parent_archived": false
+ },
+ {
+  "name": "ripplecharts",
+  "parent": "ripple-unmaintained/ripplecharts",
+  "parent_archived": false
+ },
+ {
+  "name": "rippled-apt",
+  "parent": "ripple-unmaintained/rippled-apt",
+  "parent_archived": false
+ },
+ {
+  "name": "ripple-demurrage-tool",
+  "parent": "ripple/ripple-demurrage-tool",
+  "parent_archived": false
+ },
+ {
+  "name": "ripple-domain-verifier",
+  "parent": "ripple/ripple-domain-verifier",
+  "parent_archived": true
+ },
+ {
+  "name": "ripplecharts-frontend",
+  "parent": "ripple/ripplecharts-frontend",
+  "parent_archived": true
+ },
+ {
+  "name": "javascript-style-guide",
+  "parent": "ripple/javascript-style-guide",
+  "parent_archived": true
+ },
+ {
+  "name": "ripple-chart",
+  "parent": "ripple-unmaintained/ripple-chart",
+  "parent_archived": false
+ },
+ {
+  "name": "ripple-graph",
+  "parent": "ripple-unmaintained/ripple-graph",
+  "parent_archived": false
+ },
+ {
+  "name": "rippled-dashboard",
+  "parent": "ripple-unmaintained/rippled-dashboard",
+  "parent_archived": false
+ },
+ {
+  "name": "ripple-git-bot",
+  "parent": "ripple-unmaintained/ripple-git-bot",
+  "parent_archived": false
+ },
+ {
+  "name": "ripple-client-ios",
+  "parent": "ripple-unmaintained/ripple-client-ios",
+  "parent_archived": false
+ },
+ {
+  "name": "Downloads",
+  "parent": "ripple/Downloads",
+  "parent_archived": false
+ },
+ {
+  "name": "market-maker",
+  "parent": "ripple-unmaintained/market-maker",
+  "parent_archived": false
+ },
+ {
+  "name": "CCSS",
+  "parent": "CryptoConsortium/CCSS",
+  "parent_archived": false
+ },
+ {
+  "name": "OpenExchange",
+  "parent": "sb-/OpenExchange",
+  "parent_archived": false
+ },
+ {
+  "name": "Stealth",
+  "parent": "Stealth-R-D-LLC/Stealth",
+  "parent_archived": false
+ },
+ {
+  "name": "openclerk",
+  "parent": "soundasleep/openclerk",
+  "parent_archived": false
+ },
+ {
+  "name": "faucet",
+  "parent": "phpsource/faucet",
+  "parent_archived": false
+ },
+ {
+  "name": "maxcoin",
+  "parent": "Max-Coin/maxcoin",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcointools",
+  "parent": "mgiuca/bitcointools",
+  "parent_archived": false
+ },
+ {
+  "name": "rippled-ansible-role",
+  "parent": "ripple-unmaintained/rippled-ansible-role",
+  "parent_archived": false
+ },
+ {
+  "name": "talkcoin-wallet",
+  "parent": "talkcoin/talkcoin-wallet",
+  "parent_archived": false
+ },
+ {
+  "name": "duckduckcoin",
+  "parent": "duckduckcoin/duckduckcoin",
+  "parent_archived": false
+ },
+ {
+  "name": "pbi",
+  "parent": "pcbsd/pbi",
+  "parent_archived": false
+ },
+ {
+  "name": "cryptonotewallet",
+  "parent": "cryptonotefoundation/cryptonotewallet",
+  "parent_archived": false
+ },
+ {
+  "name": "usbkill",
+  "parent": "hephaest0s/usbkill",
+  "parent_archived": false
+ },
+ {
+  "name": "hack.chat",
+  "parent": "eXcomm/hack.chat",
+  "parent_archived": false
+ },
+ {
+  "name": "jade-server",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "gpg4usb",
+  "parent": "gpg4usb/gpg4usb",
+  "parent_archived": true
+ },
+ {
+  "name": "privacytools.io",
+  "parent": "privacytools/privacytools.io",
+  "parent_archived": true
+ },
+ {
+  "name": "dnscrypt-proxy",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "Potcoin-1",
+  "parent": "eljoncurry2/Potcoin",
+  "parent_archived": false
+ },
+ {
+  "name": "CoiniumServ",
+  "parent": "bonesoul/CoiniumServ",
+  "parent_archived": false
+ },
+ {
+  "name": "php-mpos",
+  "parent": "MPOS/php-mpos",
+  "parent_archived": false
+ },
+ {
+  "name": "phpminer",
+  "parent": "prdatur/phpminer",
+  "parent_archived": false
+ },
+ {
+  "name": "peatio",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "intersango",
+  "parent": "dooglus/intersango",
+  "parent_archived": false
+ },
+ {
+  "name": "coinffeine",
+  "parent": "edrevo/coinffeine",
+  "parent_archived": false
+ },
+ {
+  "name": "BitWasp",
+  "parent": "Bit-Wasp/BitWasp",
+  "parent_archived": true
+ },
+ {
+  "name": "libzerocoin",
+  "parent": "Zerocoin/libzerocoin",
+  "parent_archived": true
+ },
+ {
+  "name": "zerocash",
+  "parent": "marmolejo/zerocash",
+  "parent_archived": false
+ },
+ {
+  "name": "bitlisten",
+  "parent": "javascriptit/bitlisten",
+  "parent_archived": false
+ },
+ {
+  "name": "node-bitcoincharts",
+  "parent": "javascriptit/node-bitcoincharts",
+  "parent_archived": false
+ },
+ {
+  "name": "buttercoin",
+  "parent": "buttercoin/buttercoin",
+  "parent_archived": false
+ },
+ {
+  "name": "python-keepkey",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "udev-rules",
+  "parent": "keepkey/udev-rules",
+  "parent_archived": false
+ },
+ {
+  "name": "meshbox",
+  "parent": "SeattleMeshnet/meshbox",
+  "parent_archived": false
+ },
+ {
+  "name": "selfstarter",
+  "parent": "apigy/selfstarter",
+  "parent_archived": false
+ },
+ {
+  "name": "www.freedomsponsors.org",
+  "parent": "freedomsponsors/www.freedomsponsors.org",
+  "parent_archived": false
+ },
+ {
+  "name": "shapeshift-lens",
+  "parent": "Roverok/shapeshift-lens",
+  "parent_archived": false
+ },
+ {
+  "name": "i2p.i2p",
+  "parent": "i2p/i2p.i2p",
+  "parent_archived": false
+ },
+ {
+  "name": "openface",
+  "parent": "eXcomm/openface",
+  "parent_archived": false
+ },
+ {
+  "name": "namecoin-core",
+  "parent": "namecoin/namecoin-core",
+  "parent_archived": false
+ },
+ {
+  "name": "onionshare",
+  "parent": "onionshare/onionshare",
+  "parent_archived": false
+ },
+ {
+  "name": "blockchain-id",
+  "parent": "stacks-network/stacks",
+  "parent_archived": false
+ },
+ {
+  "name": "reading-list",
+  "parent": "stacks-archive/reading-list",
+  "parent_archived": true
+ },
+ {
+  "name": "ShapeShift-Skeleton",
+  "parent": "Shapeshift-Public/ShapeShift-Skeleton",
+  "parent_archived": false
+ },
+ {
+  "name": "letsencrypt",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "openpgpjs",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcoinbook",
+  "parent": "bitcoinbook/bitcoinbook",
+  "parent_archived": false
+ },
+ {
+  "name": "zcash",
+  "parent": "zcash/zcash",
+  "parent_archived": true
+ },
+ {
+  "name": "Broth",
+  "parent": "eXcomm/Broth",
+  "parent_archived": false
+ },
+ {
+  "name": "bitid",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "btcquote",
+  "parent": "kraugar/btcquote",
+  "parent_archived": false
+ },
+ {
+  "name": "electrum-dash",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "cannabiscoin-inactive",
+  "parent": "cannabiscoindev/cannabiscoin-inactive",
+  "parent_archived": false
+ },
+ {
+  "name": "OpenCL-Headers",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "p2pool.org",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "openssl",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "cpuminer-multi",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "cryptocap-api",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "bitsquare",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "Bitcoin-Address-Utility",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "CoinCap.io",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "monero-wallet-generator",
+  "parent": "moneromooo-monero/monero-wallet-generator",
+  "parent_archived": false
+ },
+ {
+  "name": "crowdsourcing",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "mist",
+  "parent": "cryptocurrent/mist",
+  "parent_archived": false
+ },
+ {
+  "name": "jansson",
+  "parent": "akheron/jansson",
+  "parent_archived": false
+ },
+ {
+  "name": "service-my-wallet-v3",
+  "parent": "blockchain/service-my-wallet-v3",
+  "parent_archived": true
+ },
+ {
+  "name": "real-time-stocks",
+  "parent": "pubnub/real-time-stocks",
+  "parent_archived": false
+ },
+ {
+  "name": "usbarmory",
+  "parent": "usbarmory/usbarmory",
+  "parent_archived": false
+ },
+ {
+  "name": "My-Wallet-V3-Frontend",
+  "parent": "blockchain/My-Wallet-V3-Frontend",
+  "parent_archived": true
+ },
+ {
+  "name": "unetbootin",
+  "parent": "unetbootin/unetbootin",
+  "parent_archived": false
+ },
+ {
+  "name": "bitcoin-abc",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "zenity",
+  "parent": "GNOME/zenity",
+  "parent_archived": false
+ },
+ {
+  "name": "FreeWallet",
+  "parent": "jdogresorg/freewallet-mobile",
+  "parent_archived": false
+ },
+ {
+  "name": "motion",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "monero-gui",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "zfs",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "lnwallet-atom",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "gradle",
+  "parent": "gradle/gradle",
+  "parent_archived": false
+ },
+ {
+  "name": "linuxdeploy",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "yagna",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "zksync",
+  "parent": "",
+  "parent_archived": false
+ },
+ {
+  "name": "quorum",
+  "parent": "Consensys-inc-archive/quorum",
+  "parent_archived": true
+ }
+]
