@@ -154,11 +154,12 @@ STACK = ("<script>new MutationObserver(()=>{for(const c of document.querySelecto
          "while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent"
          ".replace(/[↑↓]/g,'').trim()||''}}).observe(document,{childList:true,subtree:true})</script>")
 esc = html.escape
+THEME = '\n<link rel="stylesheet" href="theme.css">'
 LOGO = ('<a class="made" href="https://github.com/cryptoAGI/repomapper"><img src="gfx/repomapper-logo.svg" alt="repomapper" '
         'width="210" height="135" loading="lazy"></a>')
 
 
-def head(title, search, xmlname, body_attr=""):
+def head(title, search, xmlname, body_attr="", theme=False):
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -170,7 +171,7 @@ def head(title, search, xmlname, body_attr=""):
 <link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
 <link rel="alternate" type="application/xml" href="{esc(xmlname)}" title="{esc(xmlname)}">
 {FONTS}
-<link rel="stylesheet" href="styled.css">
+<link rel="stylesheet" href="styled.css">{THEME if theme else ""}
 {STACK}</head>
 <body id="top"{body_attr}>
 """
@@ -202,12 +203,12 @@ def org_page(site, cfg, rs, orgs, snapshot):
     footer = cfg.get("footer") or f'Source: <a href="{host['base']}{esc(org)}">{host['site']}/{esc(org)}</a>.'
     state = (f"Frozen: no new repositories since {s['last']['cr']}." if status == "frozen"
              else "Active: the account still grows; this map is a snapshot.")
-    return head(f"{org} repo map", search, site["xml"], f' data-org="{esc(key)}"') + f"""<header class="band hero"><div class="in">
+    return head(f"{org} repo map", search, site["xml"], f' data-org="{esc(key)}"', bool(site.get("theme"))) + f"""<header class="band hero"><div class="in">
 {menu(site, key, orgs)}<h1>{esc(org)}: {len(rs)} repositories, mapped</h1>
 <p>{intro}</p>
 <div class="figs" id="figs"></div>
 </div></header>
-<section class="band" id="stacks"><div class="in">
+{cfg["_lead"]}<section class="band" id="stacks"><div class="in">
 <h2>The stacks</h2>
 <div class="key"><span><s class="o"></s>Original</span><span><s></s>Fork, upstream on {host['name']}</span><span id="key-a"><s class="a"></s>Fork, upstream archived</span><span id="key-g"><s class="g"></s>Fork, {"upstream gone, private or not named" if hf else "upstream deleted or blocked"}</span><span>Click a category to filter the catalogue below.</span></div>
 <div class="map" id="map"><p class="empty">Loading the repository list…</p></div>
@@ -245,11 +246,11 @@ def hub_page(site, cfgs, snapshot):
     scripts = "".join(f'<script src="data/{esc(o)}.js"></script>\n' for o in orgs)
     search = (f"The hub of {site['title']}: repository maps of " + ", ".join(orgs) + ". Each map shows one tile per "
               "repository by category and a searchable catalogue, with llms.txt, an XML catalogue and an ES module.")
-    return head(site["title"], search, site["xml"]) + f"""<header class="band hero"><div class="in">
+    return head(site["title"], search, site["xml"], theme=bool(site.get("theme"))) + f"""<header class="band hero"><div class="in">
 {menu(site, 'index', orgs)}<h1>{esc(site['title'])}</h1>
 <p>{site.get('intro', '')}</p>
 </div></header>
-<section class="band"><div class="in">
+{site["_lead"]}<section class="band"><div class="in">
 <div class="cards">
 {cards}
 </div>
@@ -481,9 +482,18 @@ def build(site_path, out=None, log=print):
     out = os.path.abspath(out or os.path.join(base, site.get("out", "site")))
     os.makedirs(os.path.join(out, "data"), exist_ok=True)
 
+    def lead(folder, cfg):
+        """The HTML a config's "lead" file holds, shown under the page's header."""
+        if not cfg.get("lead"):
+            return ""
+        with open(os.path.join(folder, cfg["lead"])) as f:
+            return f.read().rstrip() + "\n"
+
+    site["_lead"] = lead(base, site)
     cfgs, data, orders, taken = [], {}, {}, []
     for rel in site["orgs"]:
         cfg = load_json(os.path.join(base, rel))
+        cfg["_lead"] = lead(os.path.dirname(os.path.join(base, rel)), cfg)
         org = cfg["org"]
         key = cfg.setdefault("key", org)
         if cfg.setdefault("host", "github") not in HOSTS:
@@ -538,6 +548,8 @@ def build(site_path, out=None, log=print):
         f.write(hub_page(site, cfgs, snapshot))
     for name in ("styled.css", "app.js", "server.js"):
         shutil.copyfile(os.path.join(TEMPLATES, name), os.path.join(out, name))
+    if site.get("theme"):
+        shutil.copyfile(os.path.join(base, site["theme"]), os.path.join(out, "theme.css"))
     shutil.copytree(os.path.join(TEMPLATES, "gfx"), os.path.join(out, "gfx"), dirs_exist_ok=True)
     with open(os.path.join(TEMPLATES, "dapp.mjs")) as f:
         dapp = f.read()

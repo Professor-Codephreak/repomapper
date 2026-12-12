@@ -26,7 +26,7 @@ const statsOf=R=>{
 };
 const figsHTML=(R,meta)=>{
   const s=statsOf(R);
-  const f=[[R.length,'repositories'],[s.orig.length,'original'],[R.length-s.orig.length,'forks']];
+  const f=[[R.length,'repositories'],[s.orig.length,'original'],[R.length-s.orig.length,R.length-s.orig.length===1?'fork':'forks']];
   if(isHF(meta))for(const[t,w]of[['model','models'],['dataset','datasets'],['space','Spaces']]){const n=R.filter(r=>r.t===t).length;if(n)f.push([n,n===1?w.slice(0,-1):w])}
   if(s.gone.length)f.push([s.gone.length,'forks whose upstream is gone']);
   if(s.arch.length)f.push([s.arch.length,'forks whose upstream is archived']);

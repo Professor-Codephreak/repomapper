@@ -65,6 +65,25 @@ class Examples(unittest.TestCase):
         self.assertIn("https://huggingface.co/spaces/PYTHAI/savante", text)
         self.assertNotIn("github.com/PYTHAI", text)
 
+    def test_theme_and_lead(self):
+        tmp = tempfile.mkdtemp(prefix="repomapper-theme-")
+        try:
+            os.mkdir(os.path.join(tmp, "o"))
+            for name, text in (("my.css", "a{}"), ("hub.html", "<p>hub lead</p>"), ("o/org.html", "<p>org lead</p>"),
+                               ("o/c.json", json.dumps({"org": "interplanetaryfilesystem", "lead": "org.html"})),
+                               ("site.json", json.dumps({"snapshots": os.path.join(ROOT, "examples", "snapshots"),
+                                                         "theme": "my.css", "lead": "hub.html", "orgs": ["o/c.json"]}))):
+                with open(os.path.join(tmp, name), "w") as f:
+                    f.write(text)
+            out = build(os.path.join(tmp, "site.json"), log=lambda *a: None)
+            self.assertEqual(read(out, "theme.css"), "a{}")
+            for page, text in (("index.html", "hub lead"), ("interplanetaryfilesystem.html", "org lead")):
+                self.assertIn(text, read(out, page))
+                self.assertIn('href="theme.css"', read(out, page))
+        finally:
+            shutil.rmtree(tmp)
+        self.assertNotIn("theme.css", read(self.out, "index.html"))
+
     def test_xml_and_llms(self):
         root = ET.parse(os.path.join(self.out, "bankon.xml")).getroot()
         self.assertEqual(root.tag, "bankon")
