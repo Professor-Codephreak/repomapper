@@ -13,7 +13,8 @@ this skill is the working procedure. Python standard library only; `fetch` from 
 
 1. **Find or clone the tool.** Use an existing checkout if there is one; otherwise
    `gh repo clone cryptoAGI/repomapper`. Run it as `./repomapper.py <command>` from the checkout,
-   or `python3 -m repomapper` with the checkout on `PYTHONPATH`.
+   or `python3 -m repomapper` with the checkout on `PYTHONPATH`. From Python, the same checkout gives
+   `repomapper.fetch.fetch`, `repomapper.hf.fetch` and `repomapper.build.build` (see "As a Python module" in `USAGE.md`).
 
 2. **Work in a folder of its own** (e.g. `maps/`) holding `site.json`, one `<org>/repomapper.json`
    per account, `snapshots/` and the output `site/`. The checkout's `examples/` folder is the model.
@@ -28,7 +29,7 @@ this skill is the working procedure. Python standard library only; `fetch` from 
 4. **Private repositories stay out.** `fetch` drops them unless `--include-private` is passed. Do not
    pass it for anything that will be published; say how many were left out, never their names.
 
-5. **Configure.** `repomapper init <owner>` writes a starter config. Sort with `pattern` (regex on the
+5. **Configure.** `repomapper init <owner>` (same `--host`) writes a starter config. Sort with `pattern` (regex on the
    lower-cased name, then the description) for large accounts and `repos` (exact names, checked first)
    for small ones or for corrections. Set `"describe": false` on a pattern that matches common words
    in descriptions (`tor` matches "repository"). Keep the category order meaningful: it is the display

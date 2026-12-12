@@ -16,7 +16,7 @@ category, a searchable catalogue, and the same map for machines and programs.
 
 | For | Files |
 |---|---|
-| people | `index.html` (hub) · `<org>.html` (one map each) · `styled.css` · `app.js` · `server.js` |
+| people | `index.html` (hub) · `<org>.html` (one map each) · `styled.css` · `app.js` · `gfx/` · `server.js` |
 | machines | `llms.txt` · an XML catalogue (e.g. `bankon.xml`) · `data/<org>.json` |
 | programs | `dapp.mjs`, an ES module for browsers and Node: `await loadMap('<org>')` |
 | documents | `<org>/REPOMAP.md` · `<org>/<org>-repomap.csv` |
@@ -27,6 +27,21 @@ was **deleted** (the copy may be the last public one), upstreams that are **arch
 
 On **Hugging Face** it maps models, datasets and Spaces together, with each one's task or SDK, licence and base
 models. The Hub keeps no record of forks, so a copy's upstream is read from its own card.
+
+## As a module
+
+The tool is also the Python package `repomapper`, standard library only. With this checkout on `PYTHONPATH`:
+
+```python
+from repomapper import fetch, hf
+from repomapper.build import build
+
+hf.fetch("PYTHAI", out="snapshots")                                    # Hugging Face, casual by default
+fetch.fetch("Professor-Codephreak", out="snapshots", mode="casual")    # GitHub, through gh
+build("site.json")                                                     # the maps, offline
+```
+
+`repomapper.pace.Bottleneck` is the bottleneck on its own, for any other API. Reference: [USAGE.md](USAGE.md#as-a-python-module).
 
 ## Modes
 
