@@ -125,6 +125,10 @@ def records(snapdir, cfg):
             x["b"] = h.get("since") or True
         if g.get("parent_archived"):
             x["a"] = True
+        if g.get("via"):
+            x["v"] = g["via"]
+        if g.get("lost"):
+            x["w"] = g["lost"]
         out.append(x)
     out.sort(key=lambda x: (order.index(x["c"]), x["n"].lower()))
     used = [c for c in order if any(x["c"] == c for x in out)]
@@ -306,6 +310,8 @@ def write_xml(path, site, cfgs, data, snapshot):
                 ra["blocked-since"] = r["b"]
             if r.get("a"):
                 ra["upstream-archived"] = "true"
+            if r.get("v"):
+                ra["forked-from-gone"] = r["v"]
             if r["l"]:
                 ra["task-or-sdk" if r.get("t") else "language"] = r["l"]
             if r.get("t"):
@@ -330,7 +336,7 @@ def link(cfg, r):
 
 HF_FIELDS = ("; for Hugging Face also t type (model, dataset or space), l task or SDK, s likes, dl downloads in the last 30 days, "
              "li licence, bm base models (what a model was trained from, not what it was copied from), g gated, "
-             "w the upstream a copy names that is gone or private (true when its card names none)")
+             "w true when a copy's card names no upstream")
 
 
 def write_llms(path, site, cfgs, data, snapshot):
@@ -346,7 +352,8 @@ def write_llms(path, site, cfgs, data, snapshot):
          "- " + ", ".join(f"[data/{c['key']}.json](data/{c['key']}.json)" for c in cfgs)
          + ": one object per repository. Fields: n name, c category, d description, o original (true) or fork, "
            "u upstream owner/name (empty when deleted or blocked), l language, cr created date, ts created time, "
-           "p last push (inherited from upstream for forks), s stars, b date GitHub blocked it, a upstream archived"
+           "p last push (inherited from upstream for forks), s stars, b date GitHub blocked it, a upstream archived, v the repository it was forked from when that one is gone "
+           "(u is then the original project), w an upstream that is gone or private"
          + (HF_FIELDS if any(c["host"] == "huggingface" for c in cfgs) else ""),
          "- [index.html](index.html)" + "".join(f", [{c['key']}.html]({c['key']}.html)" for c in cfgs) + ": the maps for people\n"]
     for cfg in cfgs:
@@ -452,7 +459,7 @@ def write_repomap(folder, cfg, rs, order, snapshot):
         o.append(f"## {c}\n\n*{len(sub)} repositories*\n\n| Repository | Description | Forked from | {"Task or SDK" if hf else "Lang"} | Created |\n|---|---|---|---|---|")
         for r in sub:
             if r["u"]:
-                up = f"[{r['u']}]({host['base']}{r['u']})" + (" (archived)" if r.get("a") else "")
+                up = f"[{r['u']}]({host['base']}{r['u']})" + (" (archived)" if r.get("a") else "") + (f", via {r['v']} (gone)" if r.get("v") else "")
             elif r.get("w"):
                 up = "not named on its card" if r["w"] is True else f"{r['w']} (gone or private)"
             else:

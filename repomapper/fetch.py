@@ -3,14 +3,17 @@
 Writes <out>/<owner>/:
   owner.json    the account: login, name, description, homepage, created_at, type
   repos.json    the REST listing of repositories the account owns (public only, unless include_private)
-  graph.json    [{name, parent, parent_archived}] from GraphQL: the upstream of every fork
+  graph.json    [{name, parent, parent_archived}] from GraphQL: the upstream of every fork. When the repository a fork was
+                made from is gone, GitHub still knows the project at the root of its network: that project is then the
+                parent, with "via" naming the one that is gone; or, when the root is gone too, "lost" names it
   hidden.json   [{name, status, since}] repositories the REST API lists but GraphQL does not
                 (status "blocked" when GitHub has blocked the repository, with the date)
   snapshot.json {owner, taken (UTC ISO time), api calls, private_included}
 
 Uses the gh CLI (authenticated) for every call. Calls are few and go through the bottleneck in pace.py
 (default mode casual: 2 s apart, half the rate limit left unspent):
-one per 100 repositories for REST, the same for GraphQL, one per hidden repository.
+one per 100 repositories for REST, the same for GraphQL, one per hidden repository and per fork whose parent is gone,
+and one per 50 of those to see which original projects remain.
 """
 import datetime, json, os, subprocess, time
 
@@ -66,6 +69,22 @@ GRAPH = """query($owner:String!,$after:String){repositoryOwner(login:$owner){rep
 ownerAffiliations:[OWNER]){pageInfo{hasNextPage endCursor} nodes{name isPrivate parent{nameWithOwner isArchived}}}}}"""
 
 
+def existing(api, names):
+    """{full name: archived} for the repositories in names that can still be read, 50 to a call."""
+    found = {}
+    for i in range(0, len(names), 50):
+        part = names[i:i + 50]
+        fields = " ".join(f"r{n}:repository(owner:{json.dumps(a)},name:{json.dumps(b)}){{isArchived}}"
+                          for n, (a, b) in enumerate(x.split("/") for x in part))
+        # gh exits 1 when any of them is missing; the others are still in the answer
+        _, res = api.json("graphql", "-f", f"query={{{fields}}}", ok_codes=(0, 1))
+        data = (res or {}).get("data")
+        if data is None:
+            raise RuntimeError("GitHub did not say which original projects remain")
+        found.update({x: data[f"r{n}"]["isArchived"] for n, x in enumerate(part) if data.get(f"r{n}")})
+    return found
+
+
 def fetch(owner, out="snapshots", include_private=False, pace=None, log=print, api=None, mode=DEFAULT_MODE):
     api = api or Api(pace=pace, log=log, mode=mode)
     _, acct = api.json(f"users/{owner}")
@@ -113,6 +132,31 @@ def fetch(owner, out="snapshots", include_private=False, pace=None, log=print, a
     left_out = len(set(private) - listed)
     if left_out:
         log(f"{owner}: {left_out} private left out")
+
+    # GraphQL gives no parent when the repository a fork was made from is gone. REST still names the root of the network.
+    forks = {r["name"] for r in repos if r["fork"]}
+    roots = {}
+    for g in graph:
+        if g["parent"] or g["name"] not in forks:
+            continue
+        _, body = api.json(f"repos/{owner}/{g['name']}", ok_codes=(0, 1))
+        body = body if isinstance(body, dict) else {}
+        parent, root = ((body.get(k) or {}).get("full_name", "") for k in ("parent", "source"))
+        if root or parent:
+            roots[g["name"]] = (parent, root or parent)
+    alive = existing(api, sorted({root for _, root in roots.values()}))
+    for g in graph:
+        if g["name"] in roots:
+            parent, root = roots[g["name"]]
+            if root in alive:
+                g.update(parent=root, parent_archived=alive[root])
+                if parent != root:
+                    g["via"] = parent
+            else:
+                g["lost"] = root
+    if roots:
+        kept = sum(root in alive for _, root in roots.values())
+        log(f"{owner}: {len(roots)} forks of a repository that is gone: the original project remains for {kept}")
 
     hidden = []
     for r in repos:

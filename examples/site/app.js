@@ -72,7 +72,7 @@ const mapPage=async org=>{
     $('#map').classList.toggle('dim',!!st.cat);
     document.querySelectorAll('.shelf').forEach(s=>{const on=s.dataset.c===st.cat;s.classList.toggle('on',on);s.querySelector('.h').setAttribute('aria-pressed',on)});
     document.querySelectorAll('th').forEach(t=>{if(t.dataset.k===st.sort)t.setAttribute('aria-sort',st.dir>0?'ascending':'descending');else t.removeAttribute('aria-sort')})};
-  const up=r=>r.u?`<a href="${base(meta)}${esc(r.u)}">${esc(r.u)}</a>${r.a?' <span class="tag a">archived</span>':''}`
+  const up=r=>r.u?`<a href="${base(meta)}${esc(r.u)}">${esc(r.u)}</a>${r.a?' <span class="tag a">archived</span>':''}${r.v?`<div class="cat">via ${esc(r.v)} (gone)</div>`:''}`
     :(r.o?'—':r.w?(r.w===true?'<span class="tag g">not named on its card</span>':`${esc(r.w)} <span class="tag g">gone or private</span>`):(r.b?`<span class="tag g">blocked by GitHub${r.b===true?'':' since '+esc(r.b)}</span>`:'<span class="tag g">deleted upstream</span>'));
   const render=()=>{
     const q=st.q.trim().toLowerCase();

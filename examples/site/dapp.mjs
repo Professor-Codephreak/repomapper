@@ -9,7 +9,8 @@
 //
 // Each repository: n name, c category, d description, o original (true) or fork, u upstream owner/name
 // (empty when deleted or blocked), l language, cr created (YYYY-MM-DD), ts created (UTC ISO time), p last push
-// (inherited from upstream for forks), s stars, b date GitHub blocked it, a upstream archived.
+// (inherited from upstream for forks), s stars, b date GitHub blocked it, a upstream archived,
+// v the repository it was forked from when that one is gone (u is then the original project), w an upstream that is gone.
 // Hugging Face maps (meta.host === 'huggingface') add t type (model, dataset, space), li licence, bm base models,
 // dl downloads, g gated, w the upstream a copy names that is gone or private (true when its card names none);
 // there l is the task or SDK and s is likes.

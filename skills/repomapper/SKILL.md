@@ -61,6 +61,8 @@ this skill is the working procedure. Python standard library only; `fetch` from 
   forks' push dates are inherited from upstream.
 - **Frozen accounts are read-only.** A map of a frozen account lives outside it (e.g. a `cryptoAGI/<org>`
   repository); never commit into the mapped account itself unless the user asks.
+- **A gone parent is not a gone project.** A fork is often a copy of a copy. When the parent is gone, `fetch` follows it to
+  the original project (`u`, with the gone parent in `v`); only when that is gone too is the upstream reported deleted.
 - **Blocked is not deleted.** A repository that REST lists and GraphQL omits is checked once; GitHub
   either says it is blocked (with a date) or it is `hidden`. Report it as such, not as a lost upstream.
 - **File extensions**: `dapp.mjs` is the production module; `app.js` stays a classic script because
@@ -83,7 +85,7 @@ cd examples
 python3 -m unittest discover -s ../tests
 ```
 
-- **bankonme**: frozen since 2022-09-04; 452 repositories, 23 original, 58 forks whose upstream was
+- **bankonme**: frozen since 2022-09-04; 452 repositories, 23 original, 14 forks whose upstream was
   deleted, `cgminer-binaries` blocked since 2016-03-07; sorted by patterns.
 - **interplanetaryfilesystem**: active; 77 public repositories, 2 original, 13 forks whose upstream is
   archived; one private repository left out; sorted by exact lists.

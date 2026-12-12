@@ -41,7 +41,8 @@ class Examples(unittest.TestCase):
         rs = self.data["bankonme"]
         self.assertEqual(len(rs), 452)
         self.assertEqual(sum(r["o"] for r in rs), 23)
-        self.assertEqual(sum(1 for r in rs if not r["o"] and not r["u"] and not r.get("b")), 58)
+        self.assertEqual(sum(1 for r in rs if not r["o"] and not r["u"] and not r.get("b")), 14)
+        self.assertEqual(sum(1 for r in rs if r.get("v")), 44)
         self.assertEqual([(r["n"], r["b"]) for r in rs if r.get("b")], [("cgminer-binaries", "2016-03-07")])
         self.assertEqual(min(rs, key=lambda r: r["ts"])["n"], "bitcoinz")
         self.assertEqual(max(rs, key=lambda r: r["ts"])["n"], "quorum")

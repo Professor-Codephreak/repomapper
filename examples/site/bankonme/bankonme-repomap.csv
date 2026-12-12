@@ -36,7 +36,7 @@ validator-registry-webapp,Ripple / XRP Ledger,Human User Interface for Rippled V
 bitcointrezor.com,Trezor / KeepKey / Hardware Wallets,Static website deployed on bitcointrezor.com,https://github.com/bankonme/bitcointrezor.com,fork,,,,2014-10-18,2014-10-13,0
 cython-hidapi,Trezor / KeepKey / Hardware Wallets,Python wrapper for the hidapi,https://github.com/bankonme/cython-hidapi,fork,trezor/cython-hidapi,,,2014-10-18,2014-05-20,0
 mytrezor-android,Trezor / KeepKey / Hardware Wallets,TREZOR Wallet for Android,https://github.com/bankonme/mytrezor-android,fork,,,,2014-10-18,2014-06-03,0
-python-keepkey,Trezor / KeepKey / Hardware Wallets,KeepKey Python client,https://github.com/bankonme/python-keepkey,fork,,,Python,2015-09-27,2015-09-02,0
+python-keepkey,Trezor / KeepKey / Hardware Wallets,KeepKey Python client,https://github.com/bankonme/python-keepkey,fork,keepkey/python-keepkey,,Python,2015-09-27,2015-09-02,0
 trezor-android,Trezor / KeepKey / Hardware Wallets,TREZOR Library for Android,https://github.com/bankonme/trezor-android,fork,trezor/trezor-android,upstream archived,,2014-10-18,2014-08-11,0
 trezor-common,Trezor / KeepKey / Hardware Wallets,Common files shared among TREZOR repositories.,https://github.com/bankonme/trezor-common,fork,trezor/trezor-common,,,2014-10-18,2014-08-08,0
 trezor-crypto,Trezor / KeepKey / Hardware Wallets,Heavily optimized cryptography algorithms for embedded devices.,https://github.com/bankonme/trezor-crypto,fork,trezor/trezor-crypto,upstream archived,,2014-10-18,2014-08-11,0
@@ -85,22 +85,22 @@ copay,Bitcore / Copay / Insight (BitPay stack),A multisignature wallet.,https://
 coretools,Bitcore / Copay / Insight (BitPay stack),Bitcoin tools for bitcore,https://github.com/bankonme/coretools,fork,bitpay/coretools,,JavaScript,2015-08-24,2014-01-12,0
 insight,Bitcore / Copay / Insight (BitPay stack),A MonetaryUnit blockchain API for web wallets. #monetaryunit on Freenode.,https://github.com/bankonme/insight,fork,bitpay/insight,,JavaScript,2015-07-31,2015-03-22,0
 insight-api,Bitcore / Copay / Insight (BitPay stack),A bitcoin blockchain API for web wallets,https://github.com/bankonme/insight-api,fork,bitpay/insight-api,,JavaScript,2015-07-31,2015-07-31,0
-multipaper,Bitcore / Copay / Insight (BitPay stack),Multi-signature address (P2SH) paper wallet using bitcore,https://github.com/bankonme/multipaper,fork,,,HTML,2015-08-24,2014-03-14,0
-bitpay-c-keyutils,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",Provides required cryptographic functions to use the BitPay 2.0 API,https://github.com/bankonme/bitpay-c-keyutils,fork,,,C,2015-08-24,2015-07-22,0
+multipaper,Bitcore / Copay / Insight (BitPay stack),Multi-signature address (P2SH) paper wallet using bitcore,https://github.com/bankonme/multipaper,fork,maraoz/multipaper,,HTML,2015-08-24,2014-03-14,0
+bitpay-c-keyutils,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",Provides required cryptographic functions to use the BitPay 2.0 API,https://github.com/bankonme/bitpay-c-keyutils,fork,bitpay/bitpay-c-keyutils,,C,2015-08-24,2015-07-22,0
 bitpay-python,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs","Powerful, flexible, lightweight SDK for the BitPay Bitcoin Payment Gateway API.",https://github.com/bankonme/bitpay-python,fork,bitpay/bitpay-python,upstream archived,Python,2015-08-24,2015-07-01,0
 blockchain-api,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",Biteasy Blockchain REST API,https://github.com/bankonme/blockchain-api,fork,biteasy/blockchain-api,,,2015-04-29,2014-03-28,0
 codesamples-php,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",,https://github.com/bankonme/codesamples-php,fork,abhishekwebkul/codesamples-php,,PHP,2015-07-01,2013-03-13,0
 coinbase-node,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",The official Node.js library for the Coinbase API.,https://github.com/bankonme/coinbase-node,fork,coinbase/coinbase-node,upstream archived,JavaScript,2015-08-24,2015-07-07,0
-coinbase-php,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",PHP wrapper for the Coinbase API,https://github.com/bankonme/coinbase-php,fork,,,PHP,2014-04-18,2013-11-13,0
+coinbase-php,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",PHP wrapper for the Coinbase API,https://github.com/bankonme/coinbase-php,fork,coinbase/coinbase-php,upstream archived,PHP,2014-04-18,2013-11-13,0
 coinbase-trader,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",Node.js application to bypass Bitcoin buying limitations on Coinbase.,https://github.com/bankonme/coinbase-trader,fork,martindale/coinbase-trader,,JavaScript,2015-08-24,2013-12-03,0
-CoinCap.io,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",API tools and documentation,https://github.com/bankonme/CoinCap.io,fork,,,JavaScript,2016-05-08,2016-03-16,0
+CoinCap.io,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",API tools and documentation,https://github.com/bankonme/CoinCap.io,fork,CoinCapDev/CoinCap.io,,JavaScript,2016-05-08,2016-03-16,0
 coinkite-angular,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",Demo programs using Coinkite's API via AngularJS magic,https://github.com/bankonme/coinkite-angular,fork,,,JavaScript,2014-11-18,2014-09-29,0
 coinkite-bitcoin-atm,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",Bitcoin ATM implemented with Coinkite API and AngularJS,https://github.com/bankonme/coinkite-bitcoin-atm,fork,andrewtian/coinkite-bitcoin-atm,,JavaScript,2014-11-18,2014-09-28,0
 coinkite-javascript,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs","Coinkite Bitcoin API for Javascript, Node.js (NPM) and Bower",https://github.com/bankonme/coinkite-javascript,fork,martindale/coinkite-javascript,,JavaScript,2014-11-18,2014-09-12,0
 coinkite-php,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",Coinkite Bitcoin API for PHP,https://github.com/bankonme/coinkite-php,fork,EvanEverest/coinkite-php,,PHP,2014-11-18,2014-09-29,0
 coinkite-python,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",Coinkite Bitcoin API for Python (complete library and standalone),https://github.com/bankonme/coinkite-python,fork,,,Python,2014-11-18,2014-09-29,0
 coinkite-real-time-invoice,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",Open Source Bitcoin Checkout and Invoice System,https://github.com/bankonme/coinkite-real-time-invoice,fork,petertodd/coinkite-real-time-invoice,,Python,2014-11-18,2014-10-04,0
-cryptocap-api,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",Crypto Capital API Documentation and Sample Code,https://github.com/bankonme/cryptocap-api,fork,,,HTML,2016-04-24,2016-02-28,1
+cryptocap-api,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",Crypto Capital API Documentation and Sample Code,https://github.com/bankonme/cryptocap-api,fork,cryptocap/cryptocap-api,,HTML,2016-04-24,2016-02-28,1
 digitalgoods-sample-php,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",PHP sample - Google Wallet for digital goods API.,https://github.com/bankonme/digitalgoods-sample-php,fork,googlearchive/digitalgoods-sample-php,upstream archived,,2014-07-25,2013-09-03,0
 ecwid-plugin,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",plugin for connecting ecwid with bitpay.com,https://github.com/bankonme/ecwid-plugin,fork,bitpay/ecwid-plugin,upstream archived,PHP,2014-05-13,2014-03-31,0
 gocoin,"BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",Full bitcoin solution written in Go (golang),https://github.com/bankonme/gocoin,fork,piotrnar/gocoin,,Go,2015-06-22,2015-06-18,0
@@ -166,8 +166,8 @@ cgminer,"Mining: Miners, Pools & Stratum",MaxCoin cgminer - mine using your GPU,
 cgminer-3.7.2-kalroth,"Mining: Miners, Pools & Stratum",Kalroth's personal cgminer 3.7.2 branch,https://github.com/bankonme/cgminer-3.7.2-kalroth,fork,Kalroth/cgminer-3.7.2-kalroth,,C,2014-11-26,2014-03-23,0
 cgminer-binaries,"Mining: Miners, Pools & Stratum","cgminer binary downloads for Fedora 18 x86_64, RPi ARM_32, Xubuntu 11.04 x86_64",https://github.com/bankonme/cgminer-binaries,fork,,blocked by GitHub since 2016-03-07,,2014-07-25,2014-06-21,0
 CoiniumServ,"Mining: Miners, Pools & Stratum",Next-gen crypto currency mining pool software,https://github.com/bankonme/CoiniumServ,fork,bonesoul/CoiniumServ,,C#,2015-09-20,2015-03-13,0
-cpuminer,"Mining: Miners, Pools & Stratum",CPU miner for bitcoin,https://github.com/bankonme/cpuminer,fork,,,C,2014-05-25,2012-12-06,0
-cpuminer-multi,"Mining: Miners, Pools & Stratum",Multi-algo CPUMiner & Reference Cryptonote Miner (JSON-RPC 2.0),https://github.com/bankonme/cpuminer-multi,fork,,,C,2016-04-19,2015-08-06,0
+cpuminer,"Mining: Miners, Pools & Stratum",CPU miner for bitcoin,https://github.com/bankonme/cpuminer,fork,jgarzik/cpuminer,upstream archived,C,2014-05-25,2012-12-06,0
+cpuminer-multi,"Mining: Miners, Pools & Stratum",Multi-algo CPUMiner & Reference Cryptonote Miner (JSON-RPC 2.0),https://github.com/bankonme/cpuminer-multi,fork,lucasjones/cpuminer-multi,,C,2016-04-19,2015-08-06,0
 cryptonote-universal-pool,"Mining: Miners, Pools & Stratum","Mining pool for all CryptoNote based coins such as Bytecoin, duckNote, Monero, and Fantomcoin.",https://github.com/bankonme/cryptonote-universal-pool,fork,fancoder/cryptonote-universal-pool,,JavaScript,2015-06-22,2014-10-27,0
 CudaMiner,"Mining: Miners, Pools & Stratum",a CUDA accelerated litecoin mining application based on pooler's CPU miner,https://github.com/bankonme/CudaMiner,fork,cbuchner1/CudaMiner,,Cuda,2015-04-04,2014-04-13,0
 darkcoin-cpuminer-1.3-avx-aes,"Mining: Miners, Pools & Stratum",darkcoin-cpuminer-1.2c,https://github.com/bankonme/darkcoin-cpuminer-1.3-avx-aes,fork,elmad/darkcoin-cpuminer-1.3-avx-aes,,C,2014-05-25,2014-02-22,0
@@ -185,7 +185,7 @@ p2pool,"Mining: Miners, Pools & Stratum",Peer-to-peer Bitcoin mining pool,https:
 p2pool-drk,"Mining: Miners, Pools & Stratum",,https://github.com/bankonme/p2pool-drk,fork,dashpay/p2pool-dash,,,2014-10-16,2014-10-06,0
 p2pool-node-status,"Mining: Miners, Pools & Stratum",An alternative more clean p2pool node status web interface,https://github.com/bankonme/p2pool-node-status,fork,aatje92/p2pool-node-status,,JavaScript,2014-11-25,2014-09-01,0
 p2pool-scanner,"Mining: Miners, Pools & Stratum",p2pool mining network public node scanner,https://github.com/bankonme/p2pool-scanner,fork,litecoin-project/p2pool-scanner,,,2014-07-23,2013-10-05,0
-p2pool.org,"Mining: Miners, Pools & Stratum",P2Pool.org - Informational site for P2Pool Bitcoin Mining,https://github.com/bankonme/p2pool.org,fork,,,CSS,2016-04-15,2015-08-22,0
+p2pool.org,"Mining: Miners, Pools & Stratum",P2Pool.org - Informational site for P2Pool Bitcoin Mining,https://github.com/bankonme/p2pool.org,fork,Rav3nPL/p2pool.org,,CSS,2016-04-15,2015-08-22,0
 P2PoolExtendedFrontEnd,"Mining: Miners, Pools & Stratum",Extended front end web interface for p2pool,https://github.com/bankonme/P2PoolExtendedFrontEnd,fork,hardcpp/P2PoolExtendedFrontEnd,,,2014-11-25,2014-02-09,0
 php-mpos,"Mining: Miners, Pools & Stratum",MPOS stands for Mining Portal Open Source. A unified mining interface for various Scrypt and SHA256d Crypto-currencies!,https://github.com/bankonme/php-mpos,fork,MPOS/php-mpos,,PHP,2015-09-20,2015-09-11,0
 phpminer,"Mining: Miners, Pools & Stratum",PHPMiner is a web interface for cgminer on linux machines,https://github.com/bankonme/phpminer,fork,prdatur/phpminer,,JavaScript,2015-09-20,2014-04-02,0
@@ -201,44 +201,44 @@ aptly,Live Linux / Secure OS Builds,aptly - Debian repository management tool,ht
 BitSafe,Live Linux / Secure OS Builds,Opensource Debian Live image that provides a safe and friendly environment to manage your bitcoins.,https://github.com/bankonme/BitSafe,fork,rb1205/BitSafe,,JavaScript,2015-08-24,2012-10-10,0
 Broth,Live Linux / Secure OS Builds,Script to cook a live-cd based on Debian and Ubuntu,https://github.com/bankonme/Broth,fork,eXcomm/Broth,,Shell,2016-03-20,2011-06-05,0
 btcLiveTools,Live Linux / Secure OS Builds,Bash script to quickly setup Debian live cd/usb for Bitcoin use,https://github.com/bankonme/btcLiveTools,fork,bitmagi/btcLiveTools,,Shell,2015-08-24,2013-12-30,0
-compiz,Live Linux / Secure OS Builds,OpenGL window and compositing manager,https://github.com/bankonme/compiz,fork,,,Shell,2015-06-22,2014-12-28,0
+compiz,Live Linux / Secure OS Builds,OpenGL window and compositing manager,https://github.com/bankonme/compiz,fork,pld-linux/compiz,,Shell,2015-06-22,2014-12-28,0
 cust-live-deb,Live Linux / Secure OS Builds,Custom Live Debian System,https://github.com/bankonme/cust-live-deb,fork,xuanngo2001/cust-live-deb,,Python,2015-08-24,2015-08-22,0
-CustomDebian,Live Linux / Secure OS Builds,script to build your custom live Debian,https://github.com/bankonme/CustomDebian,fork,,,Shell,2015-08-24,2015-05-01,0
+CustomDebian,Live Linux / Secure OS Builds,script to build your custom live Debian,https://github.com/bankonme/CustomDebian,fork,Oros42/CustomDebian,,Shell,2015-08-24,2015-05-01,0
 debian-live-buildscripts,Live Linux / Secure OS Builds,"This repository contains scripts to build various bootable images (ISO, hybrid, ...) based on debian-live",https://github.com/bankonme/debian-live-buildscripts,fork,bauritcs/debian-live-buildscripts,,Shell,2015-08-24,2014-11-24,0
 debian-live-with-luks,Live Linux / Secure OS Builds,Bash script for Debian live-helper installation on USB and creation of crypted 2nd *persistance* partition,https://github.com/bankonme/debian-live-with-luks,fork,F-Hauri/debian-live-with-luks,,Shell,2015-08-24,2014-04-02,0
 electrum-live-cd-amd64,Live Linux / Secure OS Builds,Live cd based on Debian that boots directly into Electrum. For amd64 arch.,https://github.com/bankonme/electrum-live-cd-amd64,fork,josephbisch/electrum-live-cd-amd64,,Shell,2015-08-24,2013-12-10,0
 gnome-shell-extensions,Live Linux / Secure OS Builds,A collection of extensions for GNOME Shell (forked from previous repo on git.gnome.org),https://github.com/bankonme/gnome-shell-extensions,fork,gcampax/gnome-shell-extensions,upstream archived,JavaScript,2015-06-22,2013-07-16,0
 hacker-laptop,Live Linux / Secure OS Builds,Debian-live setup for hacker laptops,https://github.com/bankonme/hacker-laptop,fork,david415/hacker-laptop,,Shell,2015-08-24,2014-10-31,0
 linux,Live Linux / Secure OS Builds,Linux kernel source tree,https://github.com/bankonme/linux,fork,torvalds/linux,,C,2014-04-15,2014-04-15,0
-linuxdeploy,Live Linux / Secure OS Builds,Install and run GNU/Linux on Android,https://github.com/bankonme/linuxdeploy,fork,,,,2021-01-21,2017-10-05,0
+linuxdeploy,Live Linux / Secure OS Builds,Install and run GNU/Linux on Android,https://github.com/bankonme/linuxdeploy,fork,meefik/linuxdeploy,,,2021-01-21,2017-10-05,0
 live-installer-1,Live Linux / Secure OS Builds,Debian Live Installer,https://github.com/bankonme/live-installer-1,fork,,,HTML,2015-08-24,2012-11-26,0
 live-magic,Live Linux / Secure OS Builds,GTK Debian LiveCD creator,https://github.com/bankonme/live-magic,fork,,,Python,2015-08-24,2011-02-26,0
 livecd-editor,Live Linux / Secure OS Builds,Simple Makefile based LiveCD .iso editor (for debian/ubuntu),https://github.com/bankonme/livecd-editor,fork,dpc/livecd-editor,,Makefile,2015-08-24,2015-06-22,0
 livemixmaker,Live Linux / Secure OS Builds,Create LiveUSB (with persistence) Debian-based images,https://github.com/bankonme/livemixmaker,fork,razee/livemixmaker,,Shell,2015-08-24,2013-07-28,0
-LUKS,Live Linux / Secure OS Builds,secure disk partition,https://github.com/bankonme/LUKS,fork,,,Shell,2014-04-15,2011-11-02,0
+LUKS,Live Linux / Secure OS Builds,secure disk partition,https://github.com/bankonme/LUKS,fork,guardianproject/LUKS,upstream archived,Shell,2014-04-15,2011-11-02,0
 MA-DebianLiveConf,Live Linux / Secure OS Builds,Debian Live Configuration Scripts and Resources for Miner Agent,https://github.com/bankonme/MA-DebianLiveConf,fork,MiWCryptoCurrencyMinerAgent/MA-DebianLiveConf,,Shell,2015-04-05,2014-12-25,0
-niix-linux,Live Linux / Secure OS Builds,build a Debian based Live images,https://github.com/bankonme/niix-linux,fork,,,Python,2015-08-24,2015-07-13,0
+niix-linux,Live Linux / Secure OS Builds,build a Debian based Live images,https://github.com/bankonme/niix-linux,fork,etony/niix-linux,,Python,2015-08-24,2015-07-13,0
 pbi,Live Linux / Secure OS Builds,The PC-BSD PBI module repository,https://github.com/bankonme/pbi,fork,pcbsd/pbi,,Shell,2015-08-30,2014-04-28,0
 privcoin,Live Linux / Secure OS Builds,A debian-live based linux distribution to do bitcoin transactions,https://github.com/bankonme/privcoin,original,,,Shell,2015-08-24,2012-09-14,0
-raspbian-live-build,Live Linux / Secure OS Builds,Builds Raspberry PI disk images using debian's live-build tool and the Raspian apt repository.,https://github.com/bankonme/raspbian-live-build,fork,,,Shell,2015-08-24,2015-01-26,0
+raspbian-live-build,Live Linux / Secure OS Builds,Builds Raspberry PI disk images using debian's live-build tool and the Raspian apt repository.,https://github.com/bankonme/raspbian-live-build,fork,simonpoole1/raspbian-live-build,,Shell,2015-08-24,2015-01-26,0
 razor-qt,Live Linux / Secure OS Builds,,https://github.com/bankonme/razor-qt,fork,Razor-qt/razor-qt,upstream archived,C++,2015-07-15,2014-05-15,0
-tails-greeter,Live Linux / Secure OS Builds,Tails greeter aimed at Debian Live and Rescatux,https://github.com/bankonme/tails-greeter,fork,,,Python,2015-08-24,2014-11-24,0
+tails-greeter,Live Linux / Secure OS Builds,Tails greeter aimed at Debian Live and Rescatux,https://github.com/bankonme/tails-greeter,fork,rescatux/tails-greeter,,Python,2015-08-24,2014-11-24,0
 thermal_daemon,Live Linux / Secure OS Builds,Thermal daemon for IA,https://github.com/bankonme/thermal_daemon,fork,intel/thermal_daemon,,C++,2014-11-22,2014-10-22,0
 Tomb,Live Linux / Secure OS Builds,the Crypto Undertaker,https://github.com/bankonme/Tomb,fork,dyne/tomb,,Shell,2014-04-18,2014-04-04,0
-torouter-live,Live Linux / Secure OS Builds,new debian-live based image build system,https://github.com/bankonme/torouter-live,fork,,,Shell,2015-08-24,2012-12-31,0
+torouter-live,Live Linux / Secure OS Builds,new debian-live based image build system,https://github.com/bankonme/torouter-live,fork,ffiiccuuss/torouter-live,,Shell,2015-08-24,2012-12-31,0
 unetbootin,Live Linux / Secure OS Builds,UNetbootin installs Linux/BSD distributions to a partition or USB drive,https://github.com/bankonme/unetbootin,fork,unetbootin/unetbootin,,C++,2017-08-01,2017-07-29,0
 unix-history-repo,Live Linux / Secure OS Builds,,https://github.com/bankonme/unix-history-repo,fork,dspinellis/unix-history-repo,,C,2015-05-24,2015-05-24,0
 usbkill,Live Linux / Secure OS Builds,« usbkill » is an anti-forensic kill-switch that waits for a change on your USB ports and then immediately shuts down your computer.,https://github.com/bankonme/usbkill,fork,hephaest0s/usbkill,,Python,2015-09-16,2015-09-04,0
 Whonix,Live Linux / Secure OS Builds,"Whonix is an operating system focused on anonymity, privacy and security. It's based on the Tor anonymity network, Debian GNU/Linux and security by isolation. DNS leaks are impossible, and not even malware with root privileges can find out the user's real IP. https://www.whonix.org",https://github.com/bankonme/Whonix,fork,ikipro/aos,,,2014-10-13,2014-10-11,0
 zenity,Live Linux / Secure OS Builds,zenity,https://github.com/bankonme/zenity,fork,GNOME/zenity,,C,2017-08-11,2017-08-05,0
-zfs,Live Linux / Secure OS Builds,ZFS on Linux - the official OpenZFS implementation for Linux.,https://github.com/bankonme/zfs,fork,,,C,2018-09-14,2018-09-13,0
+zfs,Live Linux / Secure OS Builds,ZFS on Linux - the official OpenZFS implementation for Linux.,https://github.com/bankonme/zfs,fork,openzfs/zfs,,C,2018-09-14,2018-09-13,0
 zuluCrypt,Live Linux / Secure OS Builds,zuluCrypt is a front end to cryptsetup and tcplay and it allows easy management of encrypted block devices,https://github.com/bankonme/zuluCrypt,fork,mhogomchungu/zuluCrypt,,C,2015-06-05,2015-06-03,0
 bitmask_client,"Privacy, Tor, Anonymity & Encrypted Comms","Desktop client application for the LEAP platform, supporting encrypted internet proxy, secure email, and secure chat (coming soon). The client is written in Python, runs on Linux, Mac, and Windows, and is licensed under the GPLv3.",https://github.com/bankonme/bitmask_client,fork,leapcode/bitmask_client,,,2014-07-23,2014-07-21,0
-cjdns,"Privacy, Tor, Anonymity & Encrypted Comms",non-hierarchical scaling decentralized network,https://github.com/bankonme/cjdns,fork,,,Assembly,2015-08-24,2014-05-23,0
+cjdns,"Privacy, Tor, Anonymity & Encrypted Comms",non-hierarchical scaling decentralized network,https://github.com/bankonme/cjdns,fork,cjdelisle/cjdns,,Assembly,2015-08-24,2014-05-23,0
 cjdns-openwrt,"Privacy, Tor, Anonymity & Encrypted Comms",,https://github.com/bankonme/cjdns-openwrt,fork,xakep666/cjdns-openwrt,,,2015-08-25,2014-05-30,0
 Convergence,"Privacy, Tor, Anonymity & Encrypted Comms","Secure peer-to-peer DNS resolution and HTTPS authentication for Firefox, without certificate authorities, using the Namecoin blockchain",https://github.com/bankonme/Convergence,fork,namecoin/Convergence,,JavaScript,2015-05-15,2014-11-23,0
 cryptocat,"Privacy, Tor, Anonymity & Encrypted Comms",Easy to use encrypted instant messaging built on modern web technologies.,https://github.com/bankonme/cryptocat,fork,glamrock/cryptocat,,JavaScript,2015-07-05,2015-06-19,0
-dnscrypt-proxy,"Privacy, Tor, Anonymity & Encrypted Comms",A tool for securing communications between a client and a DNS resolver,https://github.com/bankonme/dnscrypt-proxy,fork,,,C,2015-09-18,2015-09-10,0
+dnscrypt-proxy,"Privacy, Tor, Anonymity & Encrypted Comms",A tool for securing communications between a client and a DNS resolver,https://github.com/bankonme/dnscrypt-proxy,fork,ginhom/dnscrypt-proxy,,C,2015-09-18,2015-09-10,0
 docs-1,"Privacy, Tor, Anonymity & Encrypted Comms",Documentation for cjdns and Hyperboria,https://github.com/bankonme/docs-1,fork,hyperboria/docs,,JavaScript,2015-08-24,2015-08-12,0
 foxtrot,"Privacy, Tor, Anonymity & Encrypted Comms",Simple and secure routing based on Bitcoin cryptography.,https://github.com/bankonme/foxtrot,fork,bitpay/foxtrot,,JavaScript,2015-08-24,2014-12-17,0
 gpg4usb,"Privacy, Tor, Anonymity & Encrypted Comms",gpg4usb is an easy to use portable editor to encrypt and decrypt with gnupg. Homepage: http://www.gpg4usb.org,https://github.com/bankonme/gpg4usb,fork,gpg4usb/gpg4usb,upstream archived,C++,2015-09-18,2015-03-16,0
@@ -247,15 +247,15 @@ i2p.i2p,"Privacy, Tor, Anonymity & Encrypted Comms","I2P is an anonymizing netwo
 iOS-OnionBrowser,"Privacy, Tor, Anonymity & Encrypted Comms","An open-source, privacy-enhancing web browser for iOS, utilizing the Tor anonymity network",https://github.com/bankonme/iOS-OnionBrowser,fork,OnionBrowser/OnionBrowser,,Objective-C,2015-08-24,2015-03-20,0
 javascript-crypto-library,"Privacy, Tor, Anonymity & Encrypted Comms",The JavaScript Crypto Library provides web developers with an extensive and efficient set of cryptographic functions. The library aims to obtain maximum execution speed while preserving modularity and reusability. The library is released as open source under a BDS license.,https://github.com/bankonme/javascript-crypto-library,fork,clipperz/javascript-crypto-library,,JavaScript,2015-08-24,2015-03-22,0
 jitsi,"Privacy, Tor, Anonymity & Encrypted Comms",Open Source Video Calls and Chat,https://github.com/bankonme/jitsi,fork,pld-linux/jitsi,,Shell,2015-08-24,2013-03-06,0
-letsencrypt,"Privacy, Tor, Anonymity & Encrypted Comms","This Let's Encrypt repo is an ACME client that can obtain certs and extensibly update server configurations (currently supports Apache on .deb based systems, nginx support coming soon)",https://github.com/bankonme/letsencrypt,fork,,,Python,2015-12-06,2015-12-06,0
+letsencrypt,"Privacy, Tor, Anonymity & Encrypted Comms","This Let's Encrypt repo is an ACME client that can obtain certs and extensibly update server configurations (currently supports Apache on .deb based systems, nginx support coming soon)",https://github.com/bankonme/letsencrypt,fork,certbot/certbot,,Python,2015-12-06,2015-12-06,0
 meshbox,"Privacy, Tor, Anonymity & Encrypted Comms",The Hyperboria peering device,https://github.com/bankonme/meshbox,fork,SeattleMeshnet/meshbox,,Python,2015-09-27,2015-05-17,0
 node-pgp-search,"Privacy, Tor, Anonymity & Encrypted Comms",Search for a PGP key by email address using SKS Key Servers,https://github.com/bankonme/node-pgp-search,fork,xdamman/node-pgp-search,,JavaScript,2015-08-24,2015-07-06,0
 node-Tor,"Privacy, Tor, Anonymity & Encrypted Comms",Javascript implementation of the Tor (or Tor like) anonymizer project (The Onion Router),https://github.com/bankonme/node-Tor,fork,Ayms/node-Tor,,JavaScript,2015-08-24,2015-01-29,0
 onionshare,"Privacy, Tor, Anonymity & Encrypted Comms",Securely and anonymously share a file of any size,https://github.com/bankonme/onionshare,fork,onionshare/onionshare,,Python,2015-11-25,2015-11-21,0
-openpgpjs,"Privacy, Tor, Anonymity & Encrypted Comms",OpenPGP implementation for JavaScript,https://github.com/bankonme/openpgpjs,fork,,,JavaScript,2015-12-10,2015-12-10,0
-openssh,"Privacy, Tor, Anonymity & Encrypted Comms",OpenSSH free Secure Shell (SSH) implementation,https://github.com/bankonme/openssh,fork,,,Shell,2015-08-24,2015-08-17,0
-openssh-wrapper,"Privacy, Tor, Anonymity & Encrypted Comms",Python wrapper around OpenSSH client intended to execute commands on remote servers.,https://github.com/bankonme/openssh-wrapper,fork,,,Python,2015-08-24,2013-04-25,0
-openssl,"Privacy, Tor, Anonymity & Encrypted Comms",TLS/SSL and crypto library,https://github.com/bankonme/openssl,fork,,,C,2016-04-16,2016-04-15,0
+openpgpjs,"Privacy, Tor, Anonymity & Encrypted Comms",OpenPGP implementation for JavaScript,https://github.com/bankonme/openpgpjs,fork,openpgpjs/openpgpjs,,JavaScript,2015-12-10,2015-12-10,0
+openssh,"Privacy, Tor, Anonymity & Encrypted Comms",OpenSSH free Secure Shell (SSH) implementation,https://github.com/bankonme/openssh,fork,pld-linux/openssh,,Shell,2015-08-24,2015-08-17,0
+openssh-wrapper,"Privacy, Tor, Anonymity & Encrypted Comms",Python wrapper around OpenSSH client intended to execute commands on remote servers.,https://github.com/bankonme/openssh-wrapper,fork,NetAngels/openssh-wrapper,,Python,2015-08-24,2013-04-25,0
+openssl,"Privacy, Tor, Anonymity & Encrypted Comms",TLS/SSL and crypto library,https://github.com/bankonme/openssl,fork,openssl/openssl,,C,2016-04-16,2016-04-15,0
 paper_otp,"Privacy, Tor, Anonymity & Encrypted Comms",Paper OTP Code Generator,https://github.com/bankonme/paper_otp,fork,coinkite/paper_otp,,Python,2014-11-18,2014-09-29,0
 password-manager,"Privacy, Tor, Anonymity & Encrypted Comms",Clipperz is an online vault and password manager that knows nothing about you and your data. Everything you submit is locally encrypted by your browser before being uploaded to Clipperz. The encryption key is a passphrase known only to you and Clipperz could never access your data. Clipperz is built upon open proven and trusted encryption algorithms.,https://github.com/bankonme/password-manager,fork,clipperz/password-manager,,JavaScript,2015-08-24,2015-08-21,0
 PHP-Tor-Proxy,"Privacy, Tor, Anonymity & Encrypted Comms",This class can be used to retrieve remote Web pages using the TOR network. It can connect to an HTTP proxy server that accesses the TOR network to communicate with any remote Web server. The class can switch the TOR user identity and use a random browser identity on each request to further obfuscate the Web accesses done by the class.,https://github.com/bankonme/PHP-Tor-Proxy,fork,phpsource/PHP-Tor-Proxy,,HTML,2015-08-24,2011-11-10,0
@@ -263,7 +263,7 @@ privacytools.io,"Privacy, Tor, Anonymity & Encrypted Comms",encryption against g
 python-cjdns,"Privacy, Tor, Anonymity & Encrypted Comms","A python cjdns admin library, with Python 2 and Python 3 support",https://github.com/bankonme/python-cjdns,fork,hyperboria/python-cjdns,,Python,2015-08-24,2015-07-17,0
 RedPhone,"Privacy, Tor, Anonymity & Encrypted Comms",A secure calling app for Android.,https://github.com/bankonme/RedPhone,fork,,,,2014-07-23,2014-03-02,0
 rng-test,"Privacy, Tor, Anonymity & Encrypted Comms",Random Number Generator (RNG) tests,https://github.com/bankonme/rng-test,fork,trezor/rng-test,,,2014-10-18,2013-08-20,0
-secure-chat,"Privacy, Tor, Anonymity & Encrypted Comms",Secure chat. Uses public/private key encryption for communication between client (browser) and server.,https://github.com/bankonme/secure-chat,fork,,,JavaScript,2015-08-24,2013-10-11,0
+secure-chat,"Privacy, Tor, Anonymity & Encrypted Comms",Secure chat. Uses public/private key encryption for communication between client (browser) and server.,https://github.com/bankonme/secure-chat,fork,dhs3000/secure-chat,upstream archived,JavaScript,2015-08-24,2013-10-11,0
 securedrop,"Privacy, Tor, Anonymity & Encrypted Comms",Github repository for the SecureDrop whistleblower platform. Do not submit documents here!,https://github.com/bankonme/securedrop,fork,freedomofpress/securedrop,,,2014-07-23,2014-07-12,0
 subrosa-client,"Privacy, Tor, Anonymity & Encrypted Comms","Secure, end to end encrypted messaging, voice and video chats.",https://github.com/bankonme/subrosa-client,fork,subrosa-io/subrosa-client,,JavaScript,2015-08-24,2015-03-30,0
 subrosa-server,"Privacy, Tor, Anonymity & Encrypted Comms",Server for Subrosa,https://github.com/bankonme/subrosa-server,fork,subrosa-io/subrosa-server,,JavaScript,2015-08-24,2015-05-12,0
@@ -273,11 +273,11 @@ Tor2web,"Privacy, Tor, Anonymity & Encrypted Comms",Tor2web is an HTTP proxy sof
 TorStatus,"Privacy, Tor, Anonymity & Encrypted Comms",,https://github.com/bankonme/TorStatus,fork,eXcomm/TorStatus,,JavaScript,2015-08-24,2012-07-06,0
 tuf,"Privacy, Tor, Anonymity & Encrypted Comms","Like the S in HTTPS, a plug-and-play library for securing a software updater",https://github.com/bankonme/tuf,fork,theupdateframework/python-tuf,,Python,2015-05-27,2015-05-14,0
 tutanota,"Privacy, Tor, Anonymity & Encrypted Comms",Tutanota is the end-to-end encrypted mail client that enables you to communicate securely with anyone.,https://github.com/bankonme/tutanota,fork,tutao/tutanota,,JavaScript,2015-07-01,2015-06-30,0
-unindexed,"Privacy, Tor, Anonymity & Encrypted Comms",:mag_right::grey_question: website that irrevocably deletes itself once indexed,https://github.com/bankonme/unindexed,fork,,,JavaScript,2015-03-22,2015-03-09,0
+unindexed,"Privacy, Tor, Anonymity & Encrypted Comms",:mag_right::grey_question: website that irrevocably deletes itself once indexed,https://github.com/bankonme/unindexed,fork,mroth/unindexed,,JavaScript,2015-03-22,2015-03-09,0
 urs,"Privacy, Tor, Anonymity & Encrypted Comms",Unique Ring Signatures to sign messages anonymously,https://github.com/bankonme/urs,fork,meling/urs,,Go,2015-08-24,2015-08-15,0
-visiprint,"Privacy, Tor, Anonymity & Encrypted Comms",javascript implementation of OpenSSH ramdomart,https://github.com/bankonme/visiprint,fork,,,JavaScript,2015-08-24,2012-05-15,0
+visiprint,"Privacy, Tor, Anonymity & Encrypted Comms",javascript implementation of OpenSSH ramdomart,https://github.com/bankonme/visiprint,fork,andre-d/visiprint,,JavaScript,2015-08-24,2012-05-15,0
 BitExchange,Exchanges & Marketplaces,"Compares the going rate for Bitcoin, Litecoin, Peercoin, and Dashcoin in $USD from 3 different exchanges.",https://github.com/bankonme/BitExchange,fork,SterL/BitExchange,,JavaScript,2015-06-22,2015-05-24,0
-bitsquare,Exchanges & Marketplaces,The decentralized bitcoin exchange,https://github.com/bankonme/bitsquare,fork,,,Java,2016-05-06,2016-05-06,0
+bitsquare,Exchanges & Marketplaces,The decentralized bitcoin exchange,https://github.com/bankonme/bitsquare,fork,bisq-network/bisq,,Java,2016-05-06,2016-05-06,0
 BitWasp,Exchanges & Marketplaces,Open Source Bitcoin Marketplace Software,https://github.com/bankonme/BitWasp,fork,Bit-Wasp/BitWasp,upstream archived,PHP,2015-09-20,2015-04-15,0
 buttercoin,Exchanges & Marketplaces,Opensource Bitcoin Exchange Software,https://github.com/bankonme/buttercoin,fork,buttercoin/buttercoin,,CoffeeScript,2015-09-20,2014-08-14,0
 coinffeine,Exchanges & Marketplaces,P2P and Decentralized Bitcoin Exchange,https://github.com/bankonme/coinffeine,fork,edrevo/coinffeine,,Scala,2015-09-20,2015-09-20,0
@@ -290,11 +290,11 @@ OpenBazaar-Design,Exchanges & Marketplaces,Prototype repository for design/devel
 OpenBazaar-Installer,Exchanges & Marketplaces,"Process for building the OpenBazaar executables on OSX, Linux and Windows",https://github.com/bankonme/OpenBazaar-Installer,fork,OpenBazaar/OpenBazaar-Installer,,,2015-08-24,2015-08-15,0
 OpenBazaar-Server,Exchanges & Marketplaces,Server daemon for communication between client and OpenBazaar network,https://github.com/bankonme/OpenBazaar-Server,fork,OpenBazaar/OpenBazaar-Server,upstream archived,Python,2015-08-24,2015-08-22,0
 OpenExchange,Exchanges & Marketplaces,Open source cryptocurrency exchange,https://github.com/bankonme/OpenExchange,fork,sb-/OpenExchange,,Python,2015-08-27,2014-12-27,0
-peatio,Exchanges & Marketplaces,"An open-source, white label cryptocurrency exchange",https://github.com/bankonme/peatio,fork,,,Ruby,2015-09-20,2015-08-29,0
+peatio,Exchanges & Marketplaces,"An open-source, white label cryptocurrency exchange",https://github.com/bankonme/peatio,fork,hpyhacking/peatio,,Ruby,2015-09-20,2015-08-29,0
 PHP-btce-api,Exchanges & Marketplaces,BTC-e API Class,https://github.com/bankonme/PHP-btce-api,fork,tf-redfree/PHP-btce-api,,PHP,2014-05-13,2013-11-29,0
 wlox,Exchanges & Marketplaces,"Fully functional multi-currency Bitcoin exchange, adaptable to other cryptocurrencies.",https://github.com/bankonme/wlox,fork,wlox/wlox,,,2015-04-28,2015-03-24,0
-yagna,Exchanges & Marketplaces,An open platform and marketplace for distributed computations,https://github.com/bankonme/yagna,fork,,,,2021-03-17,2021-03-16,0
-bitid,Namecoin & Blockchain DNS / Identity,Bitcoin Authentication Open Protocol,https://github.com/bankonme/bitid,fork,,,,2016-04-12,2016-02-08,0
+yagna,Exchanges & Marketplaces,An open platform and marketplace for distributed computations,https://github.com/bankonme/yagna,fork,somerandomusername73/yagna,,,2021-03-17,2021-03-16,0
+bitid,Namecoin & Blockchain DNS / Identity,Bitcoin Authentication Open Protocol,https://github.com/bankonme/bitid,fork,bitid/bitid,,,2016-04-12,2016-02-08,0
 blockchain-id,Namecoin & Blockchain DNS / Identity,Specifications for blockchain ID,https://github.com/bankonme/blockchain-id,fork,stacks-network/stacks,,,2015-11-28,2015-10-15,0
 blockchain-resolver,Namecoin & Blockchain DNS / Identity,Resolve DNS Entries from Blockchain-based Domains,https://github.com/bankonme/blockchain-resolver,original,,,Python,2015-05-11,2015-04-06,1
 DyName,Namecoin & Blockchain DNS / Identity,VECLabs DyName: Namecoin Dynamic DNS Client,https://github.com/bankonme/DyName,fork,JeremyRand/DyName,,Python,2015-05-17,2014-09-08,0
@@ -309,13 +309,13 @@ BitcoinArmory,Bitcoin Wallets,Python-Based Bitcoin Software,https://github.com/b
 breadwallet,Bitcoin Wallets,breadwallet - bitcoin wallet,https://github.com/bankonme/breadwallet,fork,fabianfabian/zincwallet,,,2014-10-18,2014-10-10,0
 BTCReceive,Bitcoin Wallets,Lightweight Android Bitcoin Receive-Only Application,https://github.com/bankonme/BTCReceive,fork,ksedgwic/BTCReceive,,,2014-10-18,2014-05-01,0
 coinomi-android,Bitcoin Wallets,Coinomi wallet for Android,https://github.com/bankonme/coinomi-android,fork,FuzzyBearBTC/coinomi-android,,Java,2015-08-01,2015-07-30,0
-coinpunk,Bitcoin Wallets,"Open source, self-hosted DIY Bitcoin wallet service",https://github.com/bankonme/coinpunk,fork,,,JavaScript,2015-04-01,2014-07-19,0
+coinpunk,Bitcoin Wallets,"Open source, self-hosted DIY Bitcoin wallet service",https://github.com/bankonme/coinpunk,fork,kyledrake/coinpunk,,JavaScript,2015-04-01,2014-07-19,0
 cold-storage,Bitcoin Wallets,A collection of scripts to safely store bitcoin offline,https://github.com/bankonme/cold-storage,original,,,,2014-07-29,2014-01-19,3
 cryptonotewallet,Bitcoin Wallets,,https://github.com/bankonme/cryptonotewallet,fork,cryptonotefoundation/cryptonotewallet,,C++,2015-09-01,2015-04-30,0
-darkwallet,Bitcoin Wallets,Your keys. Your privacy. Your sovereignty.,https://github.com/bankonme/darkwallet,fork,,,JavaScript,2015-08-01,2014-05-16,0
+darkwallet,Bitcoin Wallets,Your keys. Your privacy. Your sovereignty.,https://github.com/bankonme/darkwallet,fork,darkwallet/darkwallet,,JavaScript,2015-08-01,2014-05-16,0
 DashcoinWalletGUI,Bitcoin Wallets,wallet GUI for Dashcoin,https://github.com/bankonme/DashcoinWalletGUI,fork,pwstegman/DashcoinWalletGUI,,C++,2015-06-22,2015-01-25,0
 electrum,Bitcoin Wallets,Electrum; Bitcoin thin client,https://github.com/bankonme/electrum,fork,spesmilo/electrum,,,2014-10-18,2014-10-10,0
-electrum-dash,Bitcoin Wallets,Electrum DASH,https://github.com/bankonme/electrum-dash,fork,,,Python,2016-04-13,2016-03-16,0
+electrum-dash,Bitcoin Wallets,Electrum DASH,https://github.com/bankonme/electrum-dash,fork,ibbtco/electrum-dash,,Python,2016-04-13,2016-03-16,0
 electrum-server,Bitcoin Wallets,Electrum server,https://github.com/bankonme/electrum-server,fork,spesmilo/electrum-server,upstream archived,Python,2015-02-14,2013-01-30,0
 feathercoin-wallet,Bitcoin Wallets,Android Feathercoin Wallet App,https://github.com/bankonme/feathercoin-wallet,fork,hank/feathercoin-wallet,,Java,2015-06-22,2013-10-06,0
 FreeWallet,Bitcoin Wallets,FreeWallet is an open source mobile wallet which supports Bitcoin and Counterparty,https://github.com/bankonme/FreeWallet,fork,jdogresorg/freewallet-mobile,,JavaScript,2017-10-06,2017-07-06,1
@@ -337,8 +337,8 @@ wally,Bitcoin Wallets,Bitcoin SPV wallet client,https://github.com/bankonme/wall
 Autotip,"Bitcoin Core, Libraries & Tools",Decentralized Cryptocurrency Microtiping Platform,https://github.com/bankonme/Autotip,fork,priestc/Autotip,,JavaScript,2015-08-24,2015-05-13,0
 bip39,"Bitcoin Core, Libraries & Tools",JavaScript implementation of Bitcoin BIP39: Mnemonic code for generating deterministic keys,https://github.com/bankonme/bip39,fork,coinkite/bip39,,JavaScript,2014-11-18,2014-10-21,0
 bitcoin,"Bitcoin Core, Libraries & Tools",Bitcoin Core integration/staging tree,https://github.com/bankonme/bitcoin,fork,bitcoin/bitcoin,,TypeScript,2014-04-15,2014-04-14,0
-bitcoin-abc,"Bitcoin Core, Libraries & Tools",,https://github.com/bankonme/bitcoin-abc,fork,,,C++,2017-08-06,2017-08-02,0
-Bitcoin-Address-Utility,"Bitcoin Core, Libraries & Tools","Generates Bitcoin addresses, converts between hex/address and public/private keys.",https://github.com/bankonme/Bitcoin-Address-Utility,fork,,,C#,2016-05-08,2016-04-08,0
+bitcoin-abc,"Bitcoin Core, Libraries & Tools",,https://github.com/bankonme/bitcoin-abc,fork,Bitcoin-ABC/bitcoin-abc,,C++,2017-08-06,2017-08-02,0
+Bitcoin-Address-Utility,"Bitcoin Core, Libraries & Tools","Generates Bitcoin addresses, converts between hex/address and public/private keys.",https://github.com/bankonme/Bitcoin-Address-Utility,fork,casascius/Bitcoin-Address-Utility,,C#,2016-05-08,2016-04-08,0
 bitcoin-lib-php,"Bitcoin Core, Libraries & Tools","PHP libraries implementing bitcoin key functions, as well as BIP32 and electrum.",https://github.com/bankonme/bitcoin-lib-php,fork,Bit-Wasp/bitcoin-lib-php,,PHP,2015-02-28,2015-02-20,0
 bitcoin-multisig,"Bitcoin Core, Libraries & Tools",Javascript Bitcoin Multi Signature Address Script,https://github.com/bankonme/bitcoin-multisig,fork,OutCast3k/bitcoin-multisig,,HTML,2015-08-24,2015-05-25,0
 bitcoin-php,"Bitcoin Core, Libraries & Tools",Bitcoin library for PHP,https://github.com/bankonme/bitcoin-php,fork,dryphp/bitcoin.php,,PHP,2014-05-13,2013-06-16,0
@@ -359,7 +359,7 @@ btcwire,"Bitcoin Core, Libraries & Tools",Implements the bitcoin wire protocol -
 CCSS,"Bitcoin Core, Libraries & Tools",The CryptoCurrency Security Standard,https://github.com/bankonme/CCSS,fork,CryptoConsortium/CCSS,,HTML,2015-08-27,2015-06-26,0
 coinjoin.js,"Bitcoin Core, Libraries & Tools",Javascript module with coinjoin implementation compatible with bitcoinjs-lib,https://github.com/bankonme/coinjoin.js,fork,darkwallet/coinjoin.js,,JavaScript,2015-08-24,2014-10-25,0
 coinwidget.com,"Bitcoin Core, Libraries & Tools",The Bitcoin and Litecoin Donation Button,https://github.com/bankonme/coinwidget.com,fork,scottycc/coinwidget.com,,PHP,2015-06-22,2013-07-12,0
-cosign-old,"Bitcoin Core, Libraries & Tools",A secure command-line tool for advanced bitcoin transactions,https://github.com/bankonme/cosign-old,fork,,,JavaScript,2015-08-24,2014-02-24,0
+cosign-old,"Bitcoin Core, Libraries & Tools",A secure command-line tool for advanced bitcoin transactions,https://github.com/bankonme/cosign-old,fork,jgarzik/txtool,upstream archived,JavaScript,2015-08-24,2014-02-24,0
 EasyBitcoin-PHP,"Bitcoin Core, Libraries & Tools",A simple class for making calls to Bitcoin's API using PHP.,https://github.com/bankonme/EasyBitcoin-PHP,fork,aceat64/EasyBitcoin-PHP,upstream archived,,2014-08-28,2014-07-16,0
 gitian-builder,"Bitcoin Core, Libraries & Tools",Build packages in a secure deterministic fashion inside a VM,https://github.com/bankonme/gitian-builder,fork,dashpay/gitian-builder,upstream archived,,2014-10-01,2014-09-25,0
 kryptoradio,"Bitcoin Core, Libraries & Tools",Bitcoin serialization and broadcasting tool (and more!),https://github.com/bankonme/kryptoradio,fork,koodilehto/kryptoradio,,,2014-09-30,2014-09-30,0
@@ -399,7 +399,7 @@ litecoin.org,"Altcoins, Privacy Coins & Other Chains",Litecoin.org Project websi
 MaruCoin,"Altcoins, Privacy Coins & Other Chains",Cryptocurrency,https://github.com/bankonme/MaruCoin,fork,MaruCoinOfficial/MaruCoin,,C,2015-08-24,2014-05-16,0
 maxcoin,"Altcoins, Privacy Coins & Other Chains",The main source tree for the Max Coin cryptocurrency,https://github.com/bankonme/maxcoin,fork,Max-Coin/maxcoin,,C++,2015-08-27,2014-09-16,0
 mist,"Altcoins, Privacy Coins & Other Chains",Mist browser,https://github.com/bankonme/mist,fork,cryptocurrent/mist,,JavaScript,2016-06-29,2016-06-28,0
-monero-gui,"Altcoins, Privacy Coins & Other Chains","Monero: the secure, private, untraceable cryptocurrency",https://github.com/bankonme/monero-gui,fork,,,QML,2018-01-18,2018-01-17,0
+monero-gui,"Altcoins, Privacy Coins & Other Chains","Monero: the secure, private, untraceable cryptocurrency",https://github.com/bankonme/monero-gui,fork,monero-project/monero-gui,,QML,2018-01-18,2018-01-17,0
 monero-wallet-generator,"Altcoins, Privacy Coins & Other Chains",Self contained offline javascript Monero wallet generator,https://github.com/bankonme/monero-wallet-generator,fork,moneromooo-monero/monero-wallet-generator,,HTML,2016-06-06,2016-01-07,1
 monetaryunitj,"Altcoins, Privacy Coins & Other Chains",monetaryunitj,https://github.com/bankonme/monetaryunitj,fork,HashEngineering/quarkcoinj,,Java,2015-08-01,2015-04-19,0
 MUE-Src,"Altcoins, Privacy Coins & Other Chains",MonetaryUnit Core,https://github.com/bankonme/MUE-Src,fork,Roverok/MUE-Src,,C++,2015-07-31,2015-06-21,0
@@ -416,12 +416,12 @@ vericoin,"Altcoins, Privacy Coins & Other Chains",A Proof-of-Stake-Time Currency
 Worldcoin,"Altcoins, Privacy Coins & Other Chains",Worldcoin source tree,https://github.com/bankonme/Worldcoin,fork,Worldcoin-Project/Worldcoin,,,2015-06-22,2014-11-09,0
 zcash,"Altcoins, Privacy Coins & Other Chains",zcash,https://github.com/bankonme/zcash,fork,zcash/zcash,upstream archived,C++,2016-01-20,2016-01-20,0
 zerocash,"Altcoins, Privacy Coins & Other Chains",Zerocash protocol implementation for bitcoin.,https://github.com/bankonme/zerocash,fork,marmolejo/zerocash,,C++,2015-09-20,2015-08-26,0
-zksync,"Altcoins, Privacy Coins & Other Chains",zkSync: trustless scaling and privacy engine for Ethereum,https://github.com/bankonme/zksync,fork,,,,2021-03-22,2021-03-21,0
+zksync,"Altcoins, Privacy Coins & Other Chains",zkSync: trustless scaling and privacy engine for Ethereum,https://github.com/bankonme/zksync,fork,matter-labs/zksync,,,2021-03-22,2021-03-21,0
 angular-qrcode,General Dev Tools & Frameworks,QR Code elements for AngularJS.,https://github.com/bankonme/angular-qrcode,fork,monospaced/angular-qrcode,upstream archived,,2014-09-26,2014-08-21,0
 backbone,General Dev Tools & Frameworks,"Give your JS App some Backbone with Models, Views, Collections, and Events",https://github.com/bankonme/backbone,fork,jashkenas/backbone,,JavaScript,2015-02-07,2015-02-05,0
 bookshelf-encrypted-fields,General Dev Tools & Frameworks,Encrypted fields plugin for Bookshelf.js,https://github.com/bankonme/bookshelf-encrypted-fields,fork,ripple/bookshelf-encrypted-fields,upstream archived,JavaScript,2015-08-27,2015-07-29,0
 boost,General Dev Tools & Frameworks,Super-project for modularized Boost,https://github.com/bankonme/boost,fork,boostorg/boost,,HTML,2015-04-01,2015-04-01,0
-CHIP-SDK,General Dev Tools & Frameworks,,https://github.com/bankonme/CHIP-SDK,fork,,,Ruby,2015-08-17,2015-08-03,0
+CHIP-SDK,General Dev Tools & Frameworks,,https://github.com/bankonme/CHIP-SDK,fork,phoenhix/CHIP-SDK,,Ruby,2015-08-17,2015-08-03,0
 chrome-connect,General Dev Tools & Frameworks,Chrome FTP/SSH Extension based on FireFTP and FireSSH,https://github.com/bankonme/chrome-connect,fork,taalmahret/chrome-connect,,,2015-08-24,2012-04-22,0
 cpp-netlib,General Dev Tools & Frameworks,"The C++ Network Library Project -- cross-platform, standards compliant networking library.",https://github.com/bankonme/cpp-netlib,fork,trezor-graveyard/cpp-netlib,,,2014-10-18,2014-08-11,0
 diaspora,General Dev Tools & Frameworks,Distributed and contextual social networking,https://github.com/bankonme/diaspora,fork,diaspora/diaspora,,Ruby,2015-02-07,2015-02-05,0
@@ -439,12 +439,12 @@ gradle,General Dev Tools & Frameworks,"Adaptable, fast automation for all",https
 gui2py,General Dev Tools & Frameworks,Simple and powerful GUI framework for agile development,https://github.com/bankonme/gui2py,fork,reingart/gui2py,,Python,2015-06-10,2014-12-09,0
 heroku-buildpack-ruby,General Dev Tools & Frameworks,Heroku's Ruby Buildpack for Cedar,https://github.com/bankonme/heroku-buildpack-ruby,fork,heroku/heroku-buildpack-ruby,,,2014-09-26,2014-01-21,0
 ionic,General Dev Tools & Frameworks,Advanced HTML5 Mobile App Framework. A beautiful front-end framework for developing hybrid mobile apps in HTML5. Best friends with AngularJS.,https://github.com/bankonme/ionic,fork,ionic-team/ionic-framework,,JavaScript,2015-08-24,2014-11-13,0
-jade-server,General Dev Tools & Frameworks,a basic file server for jade,https://github.com/bankonme/jade-server,fork,,,JavaScript,2015-09-16,2014-02-17,0
+jade-server,General Dev Tools & Frameworks,a basic file server for jade,https://github.com/bankonme/jade-server,fork,ded/jade-server,,JavaScript,2015-09-16,2014-02-17,0
 jansson,General Dev Tools & Frameworks,"C library for encoding, decoding and manipulating JSON data",https://github.com/bankonme/jansson,fork,akheron/jansson,,C,2016-07-31,2016-06-27,0
 javascript-style-guide,General Dev Tools & Frameworks,JavaScript Style Guide,https://github.com/bankonme/javascript-style-guide,fork,ripple/javascript-style-guide,upstream archived,,2015-08-27,2015-08-19,0
-motion,General Dev Tools & Frameworks,"Motion, a software motion detector.",https://github.com/bankonme/motion,fork,,,C,2017-11-04,2017-11-02,0
+motion,General Dev Tools & Frameworks,"Motion, a software motion detector.",https://github.com/bankonme/motion,fork,Motion-Project/motion,,C,2017-11-04,2017-11-02,0
 node-torrent,General Dev Tools & Frameworks,"Fully featured torrent reader, writer, and hash checker for node.",https://github.com/bankonme/node-torrent,fork,fent/node-torrent,,JavaScript,2015-08-24,2015-06-08,0
-OpenCL-Headers,General Dev Tools & Frameworks,Khronos OpenCL-Headers,https://github.com/bankonme/OpenCL-Headers,fork,,,C,2016-04-14,2016-02-09,0
+OpenCL-Headers,General Dev Tools & Frameworks,Khronos OpenCL-Headers,https://github.com/bankonme/OpenCL-Headers,fork,KhronosGroup/OpenCL-Headers,,C,2016-04-14,2016-02-09,0
 openface,General Dev Tools & Frameworks,Face recognition with Google's FaceNet deep neural network.,https://github.com/bankonme/openface,fork,eXcomm/openface,,Lua,2015-10-27,2015-10-26,0
 PHit,General Dev Tools & Frameworks,PHp extensIon generaTor,https://github.com/bankonme/PHit,fork,bjori/PHit,,PHP,2015-08-24,2014-08-11,0
 php-svn-helpers,General Dev Tools & Frameworks,Helper scripts to checkout the php-src repository from github.,https://github.com/bankonme/php-svn-helpers,fork,phpsource/php-svn-helpers,,Shell,2015-08-24,2010-04-24,0
